@@ -1,3 +1,219 @@
+#1. Mateo, 8 años, consulta por cuatro días de vómito, dolor abdominal y decaimiento, precedidos una semana antes por fiebre y rinorrea. La madre refiere que hoy inició con oliguria. Está afebril, FC 148/min, FR 36/min, PA 98/62 mmHg y SatO2 93 % al aire ambiente. Presenta pulsos débiles, extremidades frías, llenado capilar de 4 segundos, hepatomegalia de 4 cm, galope y crépitos bibasales, sin ingurgitación yugular. El ECG muestra taquicardia sinusal, bajo voltaje y alteraciones inespecíficas del ST-T; la troponina está elevada y el POCUS sugiere hipocinesia global del ventrículo izquierdo, sin derrame pericárdico significativo. ¿Cuál es la conducta inicial más adecuada?
+#A. Administrar solución salina 20 mL/kg en bolo, repetir según la perfusión y considerar egreso si está estable.
+#B. Administrar oxígeno, iniciar monitorización continua, evitar bolos rutinarios, gestionar soporte vasoactivo y trasladar urgentemente a cuidado intensivo pediátrico.
+#C. Administrar inmunoglobulina intravenosa 2 g/kg y completar la infusión antes de solicitar el traslado.
+#D. Iniciar ibuprofeno y colchicina y continuar manejo ambulatorio con control por cardiología pediátrica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSXSPLXkn3FQKR5eTluo7bNAdldlfIdq8Dt2A_cIY1n808?width=1976&height=1280
+
+#2. Valentina, 4 meses, consulta por ocho días de fiebre diaria. Recibió cefalexina por posible infección urinaria, aunque el urocultivo fue negativo. Presenta irritabilidad, exantema polimorfo, labios eritematosos y conjuntivitis bilateral no exudativa, sin adenopatías ni cambios en las extremidades. Tiene Hb 9,4, leucocitos 17.800, plaquetas 512.000, PCR 9,6 mg/dL, VSG 68, albúmina 2,8, ALT 84 y piuria. El ecocardiograma muestra función ventricular conservada y coronarias con puntajes Z menores de 2. ¿Cuál es la conducta más adecuada?
+#A. Descartar enfermedad de Kawasaki porque no reúne cuatro criterios clínicos y las coronarias son normales.
+#B. Repetir el ecocardiograma en 48–72 horas e iniciar tratamiento únicamente si aparece dilatación coronaria.
+#C. Hospitalizar e iniciar inmunoglobulina intravenosa y aspirina, considerando intensificación antiinflamatoria por su alto riesgo coronario.
+#D. Cambiar a ceftriaxona por probable pielonefritis parcialmente tratada y repetir el urocultivo después de completar siete días.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSvtZmSAXBTTJ9b46khNLVHAf5jRUb1o5WZuEWXuM4X80E?width=2456&height=1600
+ 
+#3. Mariana, 9 años, llevada a consulta por sus padres por cuadro clínico de dos semanas de evolución de lesiones cutáneas iniciadas en el tronco y extendidas rápidamente a la región proximal de las extremidades. Un mes antes presentó fiebre y odinofagia que resolvieron sin antibióticos. Niegan antecedentes familiares relevantes. Al examen físico se observan pápulas eritematosas de 3–8 mm de diámetro, redondeadas, bien delimitadas, cubiertas por una escama fina blanquecina y distribuidas simétricamente en tronco y segmentos proximales de las extremidades. ¿Cuál es el diagnóstico más probable?
+#A. Pitiriasis rosada
+#B. Psoriasis en gotas
+#C. Tiña corporal diseminada
+#D. Pitiriasis liquenoide aguda
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS3IkUVS6OIT4AhIg1KdbB1AYxJ4rW2InVkq_I5BbBrQOg?width=2456&height=1600
+
+#4. Samuel, 3 meses, llevado a su consulta por la madre quien refiere diez días de lesiones cutáneas acompañadas de irritabilidad y despertares frecuentes, especialmente durante la noche. Su madre ha observado que durante esos episodios se frota repetidamente las manos y los pies contra la ropa y refiere que ella también comenzó con prurito nocturno, aunque aún no identifica lesiones en su piel. Al examen se observan pápulas eritematosas, algunas vesículas y pequeños nódulos excoriados en tronco, axilas, palmas y plantas, con extensión al cuero cabelludo. Recibió hidrocortisona tópica durante cinco días, con disminución transitoria del eritema, pero continuaron apareciendo lesiones. ¿Cuál es la conducta más adecuada?
+#A. Aplicar permetrina al 5 % desde el cuello hasta los pies una sola noche y tratar únicamente a la madre si desarrolla lesiones.
+#B. Aplicar permetrina al 5 % en toda la superficie corporal, incluido cuero cabelludo, repetirla en una semana y tratar simultáneamente a convivientes y contactos estrechos.
+#C. Administrar ivermectina oral en dosis única de 200 μg/kg
+#D. Continuar el corticoide tópico y observar, porque el compromiso palmoplantar orienta principalmente a dermatitis atópica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ6xG36zj-YQYfQS-nUNw6jAZu4UdKXgWPuBfM2bxpIPEA?width=2456&height=1600
+
+#5. Mateo, 13 años. Llevado a consulta por un mes de tos, sibilancias y dificultad respiratoria durante cuatro o cinco días por semana, con mayor intensidad al correr. No presenta síntomas nocturnos ni exacerbaciones previas. Tiene dermatitis atópica y rinoconjuntivitis crónica. Al examen físico se auscultan sibilancias espiratorias aisladas. La espirometría muestra FEV1 de 82% del predicho y relación FEV1/FVC disminuida; después de salbutamol, el FEV1 aumenta 14 % y 310 mL. El FeNO es de 52 ppb. Nunca ha recibido tratamiento controlador. Además de educación, técnica inhalatoria, plan de acción y manejo de la rinitis, ¿cuál es el tratamiento inicial preferido?
+#A. Budesonida-formoterol a dosis baja como mantenimiento diario y como inhalador de rescate.
+#B. Budesonida-formoterol a dosis baja únicamente cuando presente síntomas o antes del ejercicio.
+#C. Corticoide inhalado a dosis baja diariamente y salbutamol como rescate.
+#D. Salbutamol a demanda y montelukast diario
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ2tt0O_qg8TIZ_dP-kLOVgAfZdyuXVFaalHHH5LMlNcM8?width=2456&height=1600
+
+#1. Mujer de 36 años consulta a urgencias por cinco días de fiebre, escalofríos y poliartralgias intensas de inicio simétrico en tobillos y muñecas, con progresión a rodillas y codos. Desde el día anterior presenta un exantema macular en el tronco. Regresó hace siete días a Bogotá después de viajar al piedemonte del Meta. Al examen tiene temperatura de 39,2 °C, presión arterial de 128/84 mmHg, frecuencia cardiaca de 106/min y frecuencia respiratoria normal. En ambas muñecas y tobillos se observa aumento de volumen, calor local, dolor a la palpación y limitación dolorosa de la movilidad. También presenta un exantema macular parcheado en el tronco. Labs: Hb 12.5, leucocitos de 3.100, plaquetas de 96.000, ALT de 221 y AST de 178.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Fiebre amarilla
+#B. Dengue
+#C. Chikunguña
+#D. Síndrome de Reiter
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR0BevejWGrTrg1Yodx7qYoAUzElbKHfbgCRzHHJBn-FDM?width=2456&height=1600
+
+#2. Hombre de 47 años acude a consulta de control del adulto por hipertensión diagnosticada tres años atrás. Está asintomático. Durante el último año ha requerido intensificación progresiva del tratamiento y actualmente recibe amlodipino, hidroclorotiazida, losartań y metoprolol. Al examen físico presenta TA de 125/71 mmHg, FC de 89 lpm. El resto la exploración es normal. Labs: Na+ 140 mEq/L, K+ 3,8 mEq/L y Cr 0,9 mg/dL.
+¿Cuál es el estudio más apropiado para realizar a continuación?
+#A. Cortisol libre en orina de 24 horas
+#B. Ecodoppler de arterias renales
+#C. Relación aldosterona/actividad de renina plasmática 
+#D. No requiere realizar estudios adicionales
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQk6tcMd1zHQrNqnsA9EWiFAZtZIy-3X6BrYUAqhSF6CZY?width=2456&height=1600
+ 
+#3. Mujer de 68 años consulta por disnea progresiva con pequeños esfuerzos de dos meses de evolución. Recientemente comenzó a dormir con una almohada adicional y niega otros síntomas. Tiene hipertensión tratada con valsartán/amlodipino y antecedente de tabaquismo intenso, suspendido hace siete años. TA 128/74 mmHg, FC 89/min y SatO₂ 95 % al aire ambiente. El examen cardiopulmonar es normal. Hb 9,8 g/dL y Cr 0,8 mg/dL. La Rx de tórax no muestra alteraciones y el ECG está en ritmo sinusal.
+¿Cuál de las siguientes conductas es la más indicada en este momento?
+#A. Suspender valsartan, iniciar ARNI, iSGLT2 y carveridol
+#B. Solicitar troponinas ultrasensibles
+#C. Ecocardiografía de esfuerzo
+#D. Medir péptido natriurético tipo B
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTTJXJa2YHESaf9vStmUPYfAUtjrEm41nsHIBltlJZ2Oro?width=1234&height=1600
+
+#4. Mujer de 62 años ingresa a reanimación por palpitaciones súbitas y sensación inminente de desmayo. Tiene antecedentes de cardiopatía isquémica, hipertensión y ablación previa por WPW. PA 78/46 mmHg, FC 205/min, FR 20/min y SatO₂ 89 %. Presenta pulsos palpables, palidez y llenado capilar prolongado. El ECG evidencia taquicardia ventricular monomórfica. ¿Cuál es el manejo más adecuado?
+#A. Administrar adenosina en bolo rápido
+#B. Realizar desfibrilación no sincronizada
+#C. Realizar cardioversión eléctrica sincronizada inmediata
+#D. Administrar amiodarona IV e iniciar infusión
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSLlgcpycdqQIGf0qYdIf7rASUh8yLoRUYwPhePR9EwOmM?width=1236&height=1600
+
+#5. Hombre de 65 años con hipertensión y ERC, TFGe de 42 mL/min, acude a control. Recibe telmisartán, amlodipino, dapaglifozina y atorvastatina. TA 152/83 mmHg, FC 70/min y examen físico normal. Laboratorios: Cr 1,7 mg/dL, K⁺ 5,1 mEq/L y relación albúmina/creatinina urinaria de 110 mg/g. Con respecto al manejo de su hipertensión, ¿Cuál es el tratamiento adicional más apropiado según las KDGO/ACC-AHA?
+#A. Eplerenona
+#B. Clortalidona
+#C. Finerenona
+#D. Carveridol
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSacNd9DrZ1RKDEtTzUvby-AZjZHbZS5Ldy0A97dv6bHpE?width=2472&height=1600
+
+#1. Varón de 29 años, sin antecedentes de interés, es llevado a urgencias por presentar agitación súbita durante su turno de trabajo. Su acompañante refiere que es Jefe de cocina y afirmaba que revolucionaría la industria gastronómica y exigía ser nombrado socio del restaurante. Al ser confrontado, comenzó a gritar y lanzar utensilios. Se encuentra inquieto e hipervigilante, habla rápidamente y en voz alta y expresa ideas de grandiosidad. Signos vitales: PA 160/94 mmHg y FC 108/min. Está diaforetico. A la exploración se evidencia midriasis bilateral, sin evidencia de nistagmus.
+¿Cuál es el diagnóstico más probable?
+#A. Episodio maníaco
+#B. Intoxicación por fenciclidina
+#C. Trastorno de ideas delirantes con contenido de grandeza
+#D. Intoxicación por cocaina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSIYdRo_v9RTICdAUucmwUlAW65uP6gi9Y8j4J8mp3WkaI?width=2472&height=1600
+
+#2. Mujer de 26 años es llevada a urgencias tambaleándose después de asistir a una fiesta. Se muestra temerosa, responde de forma vaga y por momentos parece reaccionar a estímulos internos y habla sin un interlocutor visible. SV: T 38 °C y PA 140/89 mmHg. Las pupilas son isocóricas y reactivas a la luz y presenta nistagmo rotatorio. Durante la toma de muestras desarrolla agitación progresiva con conducta agresiva.
+¿Cuál es el manejo farmacológico inicial más indicado para esta paciente?
+#A. Naloxona
+#B. Haloperidol más midazolam
+#C. Fomepizol
+#D. Midazolam
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTi88kwyi78T4J0QvmBcIa0AeprqxxPpTC2ezc-viUGCMA?width=2472&height=1600
+
+#3. Mujer de 31 años con antecedente de trastorno afectivo bipolar tipo I y varias hospitalizaciones por episodios de manía. Hace tres semanas requirió una nueva hospitalización por un episodio depresivo grave, durante la cual se modificó su esquema farmacológico de base. Refiere adecuada adherencia y mejoría de los síntomas afectivos. Consulta por fiebre, malestar general, dolor cutáneo y molestias orales y oculares de dos días de evolución. T 38,2 °C, TA 108/68 mmHg, FC 102/min y FR 18/min. Presenta máculas eritematovioláceas dolorosas en la cara y el tronco superior, hiperemia conjuntival y erosiones dolorosas en la mucosa oral.
+¿Cuál de los medicamentos incorporados recientemente es la causa más probable de este cuadro?
+#A. Quetiapina
+#B. Lamotrigina
+#C. Lurasidona
+#D. Olanzapina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRfl4J_tg-RQKhwmzC-XRJtAccSrxMzj7Sr9b7vDfCrOFU?width=2472&height=1600
+
+#4. Mujer de 42 años, auxiliar administrativa, consulta por cefalea opresiva diaria, insomnio, fatiga y dificultad para concentrarse. Recientemente dejó de asistir a los partidos semanales de voleibol recreativo de su comunidad. Consume como máximo dos cervezas cada dos noches, cantidad que no ha cambiado durante el último año, y niega consumo de tabaco o sustancias ilícitas. No refiere otros síntomas y no toma medicamentos. El examen físico no muestra alteraciones.
+¿Cuál de las siguientes es la conducta más apropiada?
+#A. Aplicar el cuestionario AUDIT-C
+#B. Aplicar el cuestionario PHQ-9
+#C. Iniciar tratamiento antidepresivo con sertraline
+#D. Prescribir melatonina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTOb7zLCp6QRJ0-XR65XEACAaonJjSjL0RoP8GI8vCDS4Y?width=2492&height=1600
+
+#5. Gestante de 34 años, G2P1, con 21 semanas de gestación, sin comorbilidades y sin vacunación reciente con Tdap, consulta al control prenatal para saber si debe vacunarse ahora contra la tosferina. Con base en el ajuste del esquema nacional de vacunación adoptado en Colombia en noviembre de 2025, ¿cuál es la conducta indicada?
+#A. Aplicar la Tdap a partir de la semana 26
+#B. Aplicar la Tdap en el ultimo trimestre
+#C. Aplicar la Tdap a partir de la semana 28
+#D. Aplicar la Tdap ahora, pues está indicada desde la semana 20
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT97rJtTshbRq9HEHzFKrRcAeUfdA5e_mGczmiBKm5aEP4?width=1978&height=1280
+
+#1. Femenina de 23 años consulta por episodios recurrentes de desconexión, mirada fija hacia la derecha, torción cefálica ipsilateral y movimientos repetitivos de masticación de 1 a 2 minutos de duración, precedidos por miedo súbito y seguidos de somnolencia, confusión breve y amnesia del evento. Niega fiebre, cefalea, consumo de sustancias o uso de medicamentos. Signos vitales, examen cardiopulmonar y neurológico normales. La RM cerebral evidencia atrofia hipocampal izquierda.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Crisis de ausencia
+#B. Epilepsia del lóbulo frontal
+#C. Epilepsia del lóbulo temporal
+#D. Encefalitis herpética
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS_keWstj5jQ6vAcxvaDMRMAdcL98swd-MNnZfJjd-ROQE?width=1978&height=1280
+
+#2. Femenina de 33 años, recientemente hospitalizada por ideación suicida. Tiene antecedente de epilepsia y trastorno bipolar tipo 2. Actualmente recibe ácido valproico, levetiracetam, lamotrigina y quetiapina. No presenta otras condiciones de importancia.
+¿Cuál de los siguientes medicamentos debe suspenderse en el contexto agudo de esta paciente?
+#A. Quetiapina
+#B. Ácido valproico
+#C. Levetiracetam
+#D. Lamotrigina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQZ-nbMhlPPTpCvIGKUj7mlAebDvT19itN8C6HZ-7EhKS4?width=988&height=1280
+
+#3. Una mujer de 32 años, con 39 semanas de gestación, es llevada a cesárea de urgencia por bradicardia fetal persistente. Debido a una contraindicación para la anestesia neuroaxial, se decide administrar anestesia general mediante una secuencia rápida de intubación. ¿Cuál de las siguientes afirmaciones es la más adecuada?
+#A. El videolaringoscopio disminuye el riesgo de broncoaspiración durante la inducción al reducir el número de intentos.
+#B. El videolaringoscopio aumenta la probabilidad de éxito de la intubación en el primer intento y mejora la visualización glótica, por lo que se recomienda como dispositivo inicial en la mayoría de las pacientes obstétricas que requieren anestesia general.
+#C. El uso de videolaringoscopia elimina la necesidad de realizar una secuencia rápida de intubación.
+#D. El videolaringoscopio reemplaza el uso de dispositivos supraglóticos en caso de falla de la intubación.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQKmLPGXzvLQbP32c6n1qCzAVGyBf338FAZxyW8X0y4u0U?width=2470&height=1600
+
+#4. Mujer de 67 años consulta por dolor súbito y constante en la pierna derecha de 2 días de evolución. Tiene antecedentes de diabetes tipo 2, enfermedad arterial periférica y dislipidemia mixta. Recibe metformina, empaglifozina, atorvastatina, cilostazol y aspirina. Al examen físico presenta FC 110/min e irregular. La extremidad inferior derecha está fría y moteada, con ausencia de pulsos poplíteo y distales. Conserva la sensibilidad y la movilidad pasiva, pero el dolor limita la movilidad activa. El EKG muestra fibrilación auricular.
+¿Cuál es la conducta inicial más adecuada?
+#A. Angiografía arterial
+#B. Iniciar apixabán
+#C. Iniciar heparina no fraccionada
+#D. Trombólisis con alteplase
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT0gIVNGPhGSIJ0J_lJ2MEDAd7LfaeOmlwZ_p5BDn-ki6E?width=2470&height=1600
+
+#5. Hombre de 66 años consulta por dolor en la pantorrilla derecha que limita la marcha. Tiene antecedentes de enfermedad arterial periférica, hipertensión arterial y dislipidemia. Recientemente completó un programa de ejercicio supervisado, con mínima mejoría de los síntomas. Recibe aspirina, atorvastatina, losartán y amlodipino. Al examen físico, los signos vitales son normales y se encuentran disminuidos los pulsos femoral, poplíteo y pedios derechos. Ecocardiograma TT normal con FEVI conservada.
+¿Cuál de los siguientes es el tratamiento adicional más apropiado?
+#A. Pentoxifilina
+#B. Clopidogrel
+#C. Cilostazol
+#D. Warfarina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSlo34AGR_YSawkJgAsW50AAY5hKmikx3YE9dvOxBPrB3I?width=1232&height=1600
+
+#1. Masculino de 12 años consulta acompañado de su padre por la aparición progresiva de áreas circulares de alopecia en el cuero cabelludo, asociadas a eritema, descamación periférica y prurito leve. El cuadro inició hace aproximadamente cinco semanas y no ha mejorado con el uso de champús ni productos capilares convencionales. Luego de tomar las muestras para cultivo micológico, ¿cuál de las siguientes sería la mejor opción terapéutica?
+#A. Terbinafina oral.
+#B. Itraconazol oral.
+#C. Terbinafina tópica dos veces al día durante cuatro semanas.
+#D. Ketoconazol tópico como monoterapia.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSBzNPLBhunTK8LNwMWf5WhASuVIQT2ZbvRoctje5OE7n4?width=2470&height=1600
+
+#2. Gestante de 27 años, primigesta, con embarazo de 32 semanas y controles prenatales adecuados, consulta por prurito intenso asociado a placas eritematosas urticariformes que iniciaron alrededor del ombligo hace una semana. Las lesiones han progresado hacia el abdomen, muslos y miembros superiores, sin compromiso facial. Al examen físico se observan múltiples placas eritematosas y algunas ampollas tensas sobre base eritematosa.
+¿Cuál es el diagnóstico más probable?
+#A. Erupción atópica del embarazo.
+#B. Penfigoide gestacional.
+#C. Impétigo herpetiforme.
+#D. Colestasis intrahepática del embarazo.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ0XGWP5zMkR55b4MFDBbtGASrUnaCVnTALIIlTN8cP_do?width=2470&height=1600
+ 
+#3. Mujer de 64 años consulta por dolor en el hombro izquierdo de cinco semanas de evolución, especialmente al elevar el brazo, vestirse o colocar objetos en lugares altos. No presenta dolor localizado a la palpación. Durante la exploración se reproduce el dolor al abducir el hombro entre 60° y 120°, tanto de forma activa como pasiva. La maniobra de Jobe es dolorosa, mientras que la prueba del brazo caído es negativa. Conserva movilidad completa y fuerza muscular normal. Se sospecha una lesión del manguito rotador.
+¿Cuál de los siguientes tendones está probablemente comprometido?
+#A. Tendón del subescapular.
+#B. Tendón del supraespinoso.
+#C. Tendón del infraespinoso.
+#D. Tendón del redondo menor.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQjh6n-yta5Q5LrOzkiF3BvAe1O0-eZyZazH7GW3YyjYwE?width=2470&height=1600
+ 
+#4. Mujer de 64 años consulta por dolor en el hombro izquierdo de cinco semanas de evolución, especialmente al elevar el brazo, vestirse o colocar objetos en lugares altos. No presenta dolor localizado a la palpación. Durante la exploración se reproduce el dolor al abducir el hombro entre 60° y 120°, tanto de forma activa como pasiva. La maniobra de Jobe es dolorosa, mientras que la prueba del brazo caído es negativa. Conserva movilidad completa y fuerza muscular normal. Se sospecha una lesión del manguito rotador.
+¿Cuál de las siguientes conductas es la más apropiada en este momento?
+#A. Solicitar ecografía del hombro izquierdo.
+#B. Iniciar fisioterapia.
+#C. Realizar infiltración subacromial con glucocorticoide.
+#D. Remitir a ortopedia para valoración quirúrgica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQjh6n-yta5Q5LrOzkiF3BvAe1O0-eZyZazH7GW3YyjYwE?width=2470&height=1600
+
+#5. Hombre de 58 años, con diagnóstico reciente de hipertensión, a quien se le realiza un electrocardiograma.
+https://1drv.ms/i/c/2cc078be4a32d93b/IQTBL77gWbofSacaRO9kyLhGAWZDN-G3GRRf571FSnArD8c?width=1600&height=756
+¿Cuál de las siguientes alteraciones se identifica en el trazado?
+#A. Bloqueo de rama derecha.
+#B. Hipertrofia ventricular izquierda.
+#C. Bloqueo A-V de primer grado.
+#D. Bloqueo de rama izquierda.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRHXa14RHxIQKDxCCJKl8MkAf6Z26ufL6PkTRXrYDrsbns?width=1232&height=1600
+
 #1. Valentina, 6 años, está hospitalizada por neumonía adquirida en la comunidad y recibe ampicilina intravenosa desde hace 48 horas. Persiste febril y presenta dolor pleurítico derecho, aunque está hemodinámicamente estable, con saturación de 94 % al aire ambiente y sin signos de dificultad respiratoria. En la radiografía se evidencian una consolidación basal derecha y un derrame pleural que ocupa aproximadamente un tercio del hemitórax. No se observan neumatoceles ni cavitaciones. En los laboratorios se evidencian 18.500 leucocitos y la PCR continúa elevada. ¿Cuál es la conducta más apropiada para caracterizar la complicación y orientar el manejo?
 #A. Realizar ecografía torácica para determinar el tamaño y la complejidad del derrame
 #B. Solicitar tomografía contrastada de tórax para descartar empiema y necrosis pulmonar
