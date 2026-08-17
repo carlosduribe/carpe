@@ -1,3 +1,178 @@
+#1. Valentina, 6 años, está hospitalizada por neumonía adquirida en la comunidad y recibe ampicilina intravenosa desde hace 48 horas. Persiste febril y presenta dolor pleurítico derecho, aunque está hemodinámicamente estable, con saturación de 94 % al aire ambiente y sin signos de dificultad respiratoria. En la radiografía se evidencian una consolidación basal derecha y un derrame pleural que ocupa aproximadamente un tercio del hemitórax. No se observan neumatoceles ni cavitaciones. En los laboratorios se evidencian 18.500 leucocitos y la PCR continúa elevada. ¿Cuál es la conducta más apropiada para caracterizar la complicación y orientar el manejo?
+#A. Realizar ecografía torácica para determinar el tamaño y la complejidad del derrame
+#B. Solicitar tomografía contrastada de tórax para descartar empiema y necrosis pulmonar
+#C. Insertar inmediatamente un tubo de tórax por tratarse de un derrame moderado
+#D. Continuar el antibiótico sin estudios adicionales y reevaluar después de completar 72 horas
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS16lrhtt_VTrK6_luGGaT7Ab5bRM5K9me3I3VC3uLBhbY?width=1974&height=1280
+
+#2. Julián, 11 años, consulta por una fractura desplazada de radio y cúbito. Tras la reducción cerrada e inmovilización, permanece sin déficit neurovascular y puede continuar manejo ambulatorio, pero refiere dolor 8/10 pese a acetaminofén e ibuprofeno administrados en urgencias. No tiene enfermedad respiratoria ni antecedente de consumo de sustancias. Se anticipa dolor intenso durante las primeras 48–72 horas. ¿Cuál es la prescripción ambulatoria más apropiada?
+#A. Continuar acetaminofén e ibuprofeno, añadir un opioide de liberación inmediata a la menor dosis eficaz por tres días
+#B. Formular acetaminofén con codeína por cinco días, porque Julián es mayor de 10 años y no tiene enfermedad pulmonar
+#C. Suspender los analgésicos no opioides e iniciar oxicodona de liberación prolongada como monoterapia por tres días
+#D. Mantener únicamente acetaminofén e ibuprofeno, porque los opioides están contraindicados para el manejo ambulatorio pediátrico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQILKMLN9e7TYoFqtvwwfqbAUSw5w5yBxivIpUdBC4hmYw?width=2468&height=1600
+
+#3. Andrés, 9 años, pesa 30 kg, con antecedente de alergia confirmada al marañón, ingiere accidentalmente una galleta que lo contiene. Diez minutos después presenta tos persistente, disfonía, sensación de opresión faríngea, sibilancias y un episodio de vómito. Está ansioso, con FR 30 rpm, SatO2 92% al aire ambiente, FC 125/min y PA 105/68 mmHg. No tiene urticaria, angioedema ni eritema. ¿Cuál es la conducta inicial más apropiada?
+#A. Administrar adrenalina 0.01 mg/kg intramuscular en la cara anterolateral del muslo
+#B. Administrar salbutamol inhalado y reservar la adrenalina para hipotensión o urticaria
+#C. Administrar antihistamínico y corticoide intravenosos, con observación de la respuesta
+#D. Administrar adrenalina intravenosa en bolo por el compromiso simultáneo de vía aérea y respiración
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSLg4iFcnnCTLtOhZQBhVInAShdJ3JMzp5V4RSQFcCrOHc?width=2468&height=1600
+
+#4. Emiliano, 12 años, pesa 36 kg, presenta una quemadura eléctrica de alto voltaje mientras manipulaba un cable industrial. Tiene quemaduras profundas en ambas manos y el antebrazo derecho, correspondientes al 12% de la superficie corporal. Está hemodinámicamente estable, con pulsos distales conservados, pero presenta coluria, mioglobinuria y creatina cinasa elevada. Tras iniciar reanimación con cristaloides, mantiene un gasto urinario de 0.7 mL/kg/h durante dos horas. ¿Cuál es la conducta más apropiada?
+#A. Mantener la infusión actual, porque en niños mayores de 30 kg la meta es ≥0,5 mL/kg/h
+#B. Aumentar progresivamente el cristaloide para alcanzar un gasto urinario de 1–1,5 mL/kg/h
+#C. Administrar un bolo rápido de 20 mL/kg y mantener una meta de 2–3 mL/kg/h
+#D. Iniciar manitol y bicarbonato de manera rutinaria, sin modificar la infusión de cristaloide
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTVTOiXsHx0Q51L08mGpIQ6ARRDDxwznKFcyKW1r9hMGhE?width=1232&height=1600
+
+#5. Mateo, 3 años, previamente sano, es traído por su abuela porque ha notado una masa intermitente en el ombligo, visible cuando llora o se ríe. Refieren que a veces se queja si le tocan la zona, sin otra sintomatología adicional. Al examen físico se palpa una protuberancia umbilical blanda, reducible, de aproximadamente 1 cm de diámetro, sin cambios en la piel ni signos de incarceración.
+¿Cuál es la conducta más adecuada en este paciente?
+#A. Programar cirugía urgente por el dolor ocasional
+#B. Observar hasta los 4–5 años, dado que es reducible y pequeña
+#C. Iniciar analgesia oral e interconsulta con cirugía pediátrica en 24 horas
+#D. Indicar cirugía ambulatoria por el tamaño del defecto
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTDXC7hcbuVT49lUOt6IdBAAQgi1UBZ96mft8L2MzYF_Hc?width=1236&height=1600
+
+#1. Femenina de 68 años consulta por dolor persistente y progresivo en fosa iliaca izquierda, de tres días de evolución, asociado con náuseas y múltiples episodios de vómitos. Una colonoscopia realizada por tamizase de cancer colorrectal hace dos años mostró diverticulosis. Presenta T 37,6 °C, FC 101 lpm y dolor a la palpación en el abdomen inferior izquierdo, sin signos de irritación. Las: Leucocitos 16.000/mm3. La TC de abdomen y pelvis muestra engrosamiento de la pared del colon sigmoide y estriación de la grasa pericólica, sin abscesos ni aire extraluminal.
+¿Cuál de las siguientes es la conducta más apropiada?
+#A. Antibióticos IV y programar cirugía urgente
+#B. Hospitalizar en piso e iniciar antibióticos IV
+#C. Dar de alta con seguimiento ambulatorio estrecho
+#D. Dar de alta con seguimiento ambulatorio estrecho y antibiótico oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSeThmkryj-RZpUoBR7uQSzAdLkuC19k_fYPAjlUTNFulU?width=1976&height=1280
+ 
+#2. Femenina de 46 años consulta por una masa en la región anterior del cuello. Niega antecedentes de radiación en región cervical o historia familiar de cáncer de tiroides. Al examen físico se evidencia un nódulo firme en el lóbulo tiroideo izquierdo, no doloroso. Se realiza una ecografía tiroidea con evidencia de un nódulo sólido hipoecoico de 13 mm, con márgenes irregulares y microcalcificaciones presentes. Se indica una TSH la cual se encuentra suprimida con una T4 libre elevada.
+¿Cuál es la conducta más adecuada en este caso?
+#A. Programar lobectomía diagnóstica
+#B. Realizar punción con aguja fina del nódulo
+#C. Solicitar gammagrafía tiroidea
+#D. Indicar únicamente seguimiento ecográfico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSjo28NzjtnQaqKkRjVd5giAVay5aM44j8j4amDNQVHaVQ?width=990&height=1280
+
+#3. Masculino de 70 años consulta por fiebre, dolor perineal, disuria y aumento de la frecuencia urinaria de un día de evolución. Tiene antecedente de hiperplasia prostática benigna y no recibe medicamentos. Presenta T 38,7 °C, TA 100/62 mmHg, FC 105 lpm y FR normal. No se observa secreción uretral ni dolor escrotal a la palpación. El uroanálisis con tira reactiva es positivo para esterasa leucocitaria y nitritos, y la tinción de Gram de orina muestra bacilos gramnegativos. El urocultivo está pendiente. No se realiza tacto rectal.
+¿Cuál es la conducta terapéutica más adecuada?
+#A. Ceftazidima IV
+#B. Ciprofloxacino oral
+#C. Amoxicilina VO
+#D. Ceftriaxona IM y doxiciclina oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR9gME8qTX4R6RqCBHc-e1tAWcEEvbhiPP_crUkqbNhamI?width=2470&height=1600
+ 
+#4. Masculino de 49 años consulta por cervicobraquialgia derecha. Refiere que el dolor se extiende desde la cara posterior del brazo, antebrazo hasta el dedo medio. El dolor empeora al girar el cuello y al cargar peso con el brazo afectado. Sus signos vitales son normales. Al examen físico la fuerza para la extensión del codo es 4/5 en el miembro superior derecho, la sensibilidad se encuentra disminuida en el antebrazo derecho y dedo medio. El reflejo tricipital está ausente y la maniobra de Spurling es positiva. Se solicita una resonancia magnética cervical.
+¿Cuál de las siguientes raíces nerviosas explica mejor los hallazgos clínicos del paciente?
+#A. C8
+#B. C7
+#C. C5
+#D. C6
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSOauAm8TSyTZSHex4-brMKAW1nvjaxELUJ4HqG2ZHNDDM?width=1234&height=1600
+
+#5. Masculino de 67 años, trabajador de una bodega, consulta por dolor en el hombro derecho que comenzó hace varias semanas y empeora al colocar objetos en estantes elevados. No refiere traumatismos recientes. No presenta dolor a la palpación distal al borde lateral del acromion ni sobre la articulación acromioclavicular. La fuerza y la sensibilidad están conservadas, y el hombro presenta movilidad pasiva completa. La elevación pasiva anterior del brazo, con el hombro en rotación interna y el pulgar dirigido hacia el suelo, reproduce el dolor a partir de los 60 grados y lo intensifica al elevar el brazo por encima de la cabeza.
+¿Cuál sería la causa más probable del cuadro clínico?
+#A. Capsulitis adhesiva
+#B. Artrosis acromioclavicular
+#C. Lesión del manguito rotador
+#D. Radiculopatía cervical
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSjrA-BI6lWSoOnS-4V5OzwAU5iKjJMCJUzT8ZX0Tlow0A?width=2470&height=1600
+
+#1. Mujer de 30 años, nulípara, sin antecedentes ginecológicos relevantes, consulta en el contexto de un control rutinario, donde se realiza tamizaje conjunto con citología y prueba de detección de ADN del virus papiloma humano (VPH). La prueba resulta positiva para VPH de alto riesgo, genotipo 31, con citología concomitante negativa. Sus citologías anteriores han sido normales. Este es su primer tamizaje con VPH.
+¿Cuál sería la conducta adecuada según la guía colombiana?
+#A. Remitir a colposcopia y biopsia de inmediato
+#B. Realizar una prueba de ADN VPH en 12 meses
+#C. Realizar una prueba de ADN VPH en 18 meses
+#D. Tanto B como C son correctas
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTFpwPrk5iGToM0egDUS30zAYoUM57sjKf_YLlTLkiwsf8?width=988&height=1280
+
+#2. Femenina de 30 años, con embarazo de ocho semanas, consulta a urgencias por náuseas y vómitos persistentes. Niega fiebre, dolor lumbar o síntomas irritativos urinarios. Durante la valoración se realiza un uroanálisis, cuya tira reactiva resulta positiva para nitritos y esterasa leucocitaria.
+¿Cuál es la conducta más adecuada?
+#A. Iniciar ciprofloxacino oral
+#B. Iniciar nitrofurantoina oral
+#C. Solicitar urocultivo
+#D. No realizar estudios adicionales ni iniciar tratamiento antibiótico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTv5jaGMDZGS5ENBYwFHpT1AfuMTW3c0JTWPBC_zAr6c8I?width=1972&height=1280
+ 
+#3. Mujer de 27 años, G3P2, con 38 semanas de gestación. Consulta por amniorrea y contracciones regulares y dolorosas cada 2 min. Se observa un grupo de vesículas claras con base eritematosa en el labio menor derecho, irregulares, confluentes y muy dolorosas. Tiene 8 cm de dilatación y estación 0.
+¿Cuál es la mejor conducta?
+#A. Cesarea
+#B. Iniciar Aciclovir vía oral 
+#C. Iniciar tocolisis y administrar esteroides
+#D. Iniciar Valaciclovir IV
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRDvHvdZAHlTrHas9u4XGxAAY8oMz8q_jPAEyn8SWYrSqw?width=2472&height=1600
+
+#4. Femenina de 24 años, con embarazo de 10 semanas y en tratamiento únicamente con ácido fólico, consulta a urgencias por disnea de inicio súbito y dolor torácico pleurítico. Presenta T 37,7 °C, TA 140/78 mmHg, FC 90 lpm, FR 24 rpm y SatO₂ del 95 % con aire ambiente. El examen cardiopulmonar es normal y no hay signos de trombosis venosa profunda. La radiografía de tórax no muestra alteraciones y la angio-TC de tórax evidencia un defecto de llenado en una rama segmentaria de la arteria pulmonar derecha.
+¿Cuál de los siguientes es el tratamiento más adecuado?
+#A. Rivaroxabán
+#B. Enoxaparina
+#C. Dabigatrán
+#D. Heparina no fraccionada seguida de warfarina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQzMsy0PKf8SK92qNUhvW-1ASdXOtdcnlQ7dTdUXY60uQY?width=2472&height=1600
+
+#5. Mujer de 31 años, G3P2, con 28 semanas de gestación, acude a control prenatal tardío; refiere episodio febril autolimitado con exantema maculopapular no pruriginoso hace semanas. Sin antecedentes relevantes. Al examen, altura uterina menor a la esperada y FCF 157 lpm. La ecografía fetal evidencia ventriculomegalia bilateral, calcificaciones intracraneales en ganglios basales y unión sustancia gris–blanca, hepatoesplenomegalia, ascitis y peso fetales estimado < p5 para la edad gestacional.
+¿Cuál es la causa más probable del cuadro clínico fetal descrito?
+#A. Virus varicela-zóster
+#B. Parvovirus B19
+#C. Toxoplasma gondii
+#D. Virus herpes simple
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS0BlmP3rw1TLS968k4HygYAUQkbLIVg9Gt_YQrY84xfis?width=2472&height=1600
+
+#1. Hombre de 75 años, consulta al servicio de urgencias por dolor lumbar con irradiación bilateral a las piernas y retención urinaria de dos días de evolución. Añade dificultad progresiva para subir escaleras en los últimos días. Tiene antecedente de cáncer de próstata. Al examen físico, los signos vitales son normales. Presenta disminución bilateral de los reflejos aquíleos y rotulianos, debilidad bilateral para la dorsiflexión y la flexión plantar, así como debilidad leve pero objetivable de los principales grupos musculares de las piernas. Resto del examen físico es normal.
+¿Cuál es el manejo adecuado para este paciente?
+#A. Realizar radiografía lumbar
+#B. Ordenar resonancia magnética lumbar sin contraste
+#C. Iniciar relajante muscular oral y ordenar reposo en cama durante 24 horas
+#D. Ordenar resonancia magnética lumbar contrastada
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTGy864lH7YR4siTxp4kRXJAbB2tKTR8ZFTxZAY73sJuFA?width=2472&height=1600
+
+#2. Mujer de 65 años acude a consulta para chequeo general. Tiene antecedente de hipertensión en manejo con telmisartán, y refiere tener múltiples parejas sexuales sin uso adecuado de preservativo. Niega síntomas. El examen físico es normal. Trae resultados de un panel serológico para hepatitis B que muestra: HBsAg negativo, anti-HBs positivo, anti-HBc IgG positivo y HBeAg negativo.
+¿Cuál es la interpretación de los resultados del panel serológico para hepatitis B?
+#A. Inmunización previa contra hepatitis B
+#B. Infección crónica por hepatitis B
+#C. Infección aguda por hepatitis B
+#D. Infección previa por hepatitis B
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQhTNnfW-YbTIXqkk--DeJJAed013vi540Gf-UZq7okbEo?width=1232&height=1600
+
+#3. Varón de 41 años. Consulta al servicio de urgencias por 48 horas de fiebre objetiva asociada a mialgias generalizadas tras haber realizado un viaje a amazonas. Toman gota gruesa en la que documentan formas parasitarias de P. falciparum y P. vivax. Examen físico: frecuencia cardiaca 89/min, presión arterial 120/61 mmHg. Laboratorios: hemoglobina de 13 g/dl. Hematocrito 39%, plaquetas de 250.000mm3, creatinina de 0.8 mg/dl.
+#A. Cloroquina durante tres días más primaquina durante catorce días
+#B. Arteméter-lumefantrina durante tres días más primaquina durante catorce días
+#C. Cloroquina durante tres días más una dosis única de primaquina
+#D. Arteméter-lumefantrina durante tres días más una dosis única de primaquina 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSxmla8tKWVSL8p2QQzjwp-AbZAGrbnmH4FbRjkzH8wn0s?width=1236&height=1600
+
+#4. Masculino de 55 años se encuentra en un restaurante, cuando de forma súbita se lleva sus manos al cuello mientras se encontraba comiendo un trozo de carne. El paciente mantiene los ojos abiertos, se levante de la silla, pero no puede hablar, emitir sonidos o toser. El paciente presenta ahora un tinte cianótico peribucal. Usted está presente en el lugar.
+¿Cuál de las siguientes conductas es adecuada en este momento?
+#A. Iniciar maniobras de RCP inmediatamente
+#B. Iniciar la maniobra de Heimlich
+#C. Pedir al paciente que respire profundamente por la nariz y trate de toser con fuerza
+#D. Dar cinco palmadas en la espalda, seguidas de cinco compresiones abdominales
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQEzrArOOGDSJYJabyMRCi8AZLb5k8r0T9IN48FV_QM0rw?width=2470&height=1600
+
+#5. Se plantearon durante los meses de enero a diciembre de 2021 un estudio donde se seleccionaron de 500 pacientes diagnosticados con hipertensión arterial mediante un muestreo aleatorio sistemático de consulta externa. Las pacientes fueron evaluados mediante una monitoreo ambulatorio de presión arterial (MAPA), y respondieron a un cuestionario de calidad de vida, síntomas generales adherencia terapéutica.
+¿Qué tipo de estudio epidemiológico se ha realizado?
+#A. Serie de casos
+#B. Estudio transversal
+#C. Estudio de cohorte
+#D. Estudio de casos y controles
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQjeEoC1VA-TZ-2ROEuli2VASxtW1dLZI44RmRwlGukiuo?width=1234&height=1600
+
 #1. Femenina de 32 años acude a consulta de control luego de que, durante el estudio de un dolor epigástrico intermitente de 3 meses de evolución, se identificara incidentalmente una lesión hepática de 3 cm en una ecografía abdominal. El dolor cedió espontáneamente y la vesícula biliar no mostró alteraciones. Usa anticonceptivos orales combinados desde hace varios años. Los signos vitales y el examen físico son normales. Se ordenó resonancia magnética con contraste, la cual reporta muestra lesión hepática de 3 cm con realce nodular periférico y llenado progresivo centrípeto del contraste.
 ¿Cuál es el diagnóstico más probable de esta lesión hepática?
 #A. Carcinoma hepatocelular
