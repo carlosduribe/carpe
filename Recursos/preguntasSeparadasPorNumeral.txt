@@ -1,3 +1,177 @@
+#1. Masculino de 55 años se encuentra hospitalizado en contexto de una probable endocarditis infecciosa. Un ecocardiograma transtorácico evidenció una válvula aórtica con una vegetación móvil de 0.5 cm, por lo que se inició manejo empírico con vancomicina y ceftriaxona. No tiene antecedentes de importancia. Signos vitales: Temp. de 38°C, PA de 110/68 mmHg y FC de 95 lpm. La auscultación cardiaca revela un soplo sistólico de grado 3/6 en borde esternal superior derecho. En dos muestras de hemocultivos se ha detectado Streptococcus gallolyticus. ¿Cuál de las siguientes pruebas diagnosticas se encuentra indicada?
+#A. Realizar una colonoscopia.
+#B. Realizar una radiografía dental.
+#C. Realizar un PET-SCAN.
+#D. Realizar un ecocardiograma transesofágico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQvKTzd2ajfR58wJrE3mJvLAVVG3bSgUSecX-vDZxiiu4Y?width=2470&height=1600
+
+#2. Masculino de 48 años acaba de ser diagnosticado con una enfermedad tromboembólica del miembro inferior derecho. No tiene antecedentes de cáncer, inmovilizaciones o síntomas importantes. La ecografía de compresión de la extremidad evidencia un trombo de 2 cm en la vena tibial posterior que se encuentra a 2 mm de la vena poplítea. Según estos hallazgos, ¿Cuál es el manejo adecuado para este paciente?
+#A. Iniciar anticoagulación oral.
+#B. Indicar filtro de vena cava.
+#C. Indicar tromboaspiración.
+#D. Realizar ecografía seriada en 2 semanas y revalorar.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS42Qwsv3rQSJftuNBphzIVAS-dfE6WrAHZUmJChZ8-DzE?width=2470&height=1600
+
+#3. Femenina de 28 años consulta por disuria, polaquiuria y tenesmo vesical desde hace 3 días. Niega fiebre, escalofríos, dolor lumbar o flujo vaginal. No tiene antecedentes de importancia y niega episodios previos similares. Sus signos vitales son normales. Al examen físico hay leve dolor suprapúbico sin sensibilidad en ángulo costovertebral o abdomen. El uroanálisis es positivo para esterasa leucocitaria y nitritos. ¿Cuál es la conducta adecuada para esta paciente?
+#A. Iniciar cefazolina 1 gr IV cada 8 horas por 5 días.
+#B. Iniciar nitrofurantoina 100 mg VO cada 12 horas por 5 días.
+#C. Iniciar trimetoprim-sulfametoxazol 160/800 mg VO cada 12 horas por 3 días.
+#D. Realizar urocultivo e iniciar fosfomicina 3 gr VO dosis única.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQU8arEfjb_SpQJm1hg0AUsAZXXqvca2rrcoqbpOjJ5cKk?width=2470&height=1600
+
+#4. Femenina de 68 años, posmenopaúsica, consulta en contexto de cuadro clínico de 3 días de evolución caracterizado por disuria, polaquiuria, urgencia miccional y dolor suprapúbico. Niega fiebre, escalofríos, náuseas, vómitos o dolor lumbar. Niega hospitalizaciones o uso reciente de antibióticos. Signos vitales: PA de 128/76 mmHg, FC de 78 lpm, FR de 16 rpm y Temp. de 36°C. El examen físico es normal. El uroanálisis reporta esterasa leucocitaria positiva, nitritos positivos y bacteriuria. La creatinina sérica es de 1.6 mg/dL para una TFG de 38 mL/min/1,73m2. Se obtiene un urocultivo antes del tratamiento. ¿Cuál es el manejo antibiótico empírico adecuado?
+#A. Nitrofurantoína 100 mg VO cada 6 – 8 horas.
+#B. Fosfomicina 3 gr VO dosis única.
+#C. Cefazolina 2 gr IV cada 8 horas.
+#D. Ciprofloxacina 500 mg VO cada 12 horas por 7 días.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR4rVFnH8EsSLFxvYnjnpkRAQ8MLZbWeSuKk-x8jSlEKiM?width=2470&height=1600
+
+#5. Mujer de 27 años, previamente sana, consulta a urgencias por tres días de diarrea sanguinolenta y dolor abdominal tipo cólico. Refiere que dos días antes del inicio de los síntomas asistió a una reunión familiar en la que consumió distintos alimentos preparados de forma casera. Niega fiebre. Al examen: T 36,7 °C, PA 110/70 mmHg, FC 104 lpm. Abdomen con dolor difuso a la palpación, sin signos de irritación peritoneal. Laboratorios: Hto 25 %, leucocitos 16.200/mm³, plaquetas 28.000/mm³ y creatinina 2,5 mg/dL. En el frotis de sangre periférica se observan esquistocitos.
+¿Cuál de los siguientes microorganismos es la causa más probable del cuadro?
+#A. Campylobacter jejuni
+#B. Escherichia coli
+#C. Norovirus
+#D. Giardia lamblia
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT1cz8ylqGCS6v5ib9Xf2OOAf86R76JLTPzfP_T6yQR39w?width=2470&height=1600
+
+#1.  Valentina, 10 años, tiene leucemia linfoblástica aguda y recibió quimioterapia hace 8 días. Consulta por temperatura axilar de 38,7 °C, odinofagia, tres deposiciones líquidas y dolor abdominal difuso. Tiene ulceras orales extensas que impiden la alimentación. Está alerta, con presión arterial normal, pulsos amplios, llenado capilar de 2 segundos y lactato de 1,4 mmol/L; el RAN es de 180. Se toman hemocultivos y se solicita tomografía abdominal. 
+¿Cuál es el esquema antibiótico empírico inicial más apropiado según la guía colombiana?
+#A. Piperacilina/tazobactam IV
+#B. Cefepime IV
+#C. Meropenem más vancomicina IV
+#D. Cefepime más vancomicina IV
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSlYqEZ879oTYOP5C1ESLZXAaZNa0wxUxdUyc5oNIuh3bg?width=2470&height=1600
+
+#2. Martín, 2 años, es llevado a un centro de primer nivel por fiebre y tos de tres días. Desde la entrada se observa decaído, con la mirada perdida y llanto débil; presenta aleteo nasal, retracciones generalizadas, quejido y extremidades moteadas. Al examen físico: FC 168 lpm, FR 18 rpm, SatO2 78% al aire ambiente. Tiene vía aérea permeable, con respiración superficial e irregular, pulsos periféricos débiles, llenado capilar de 5 segundos y respuesta únicamente al dolor. 
+¿Cómo debe clasificarse inicialmente y cuál es la conducta inmediata más apropiada?
+#A. Paciente potencialmente inestable con dificultad respiratoria; administrar oxígeno por cánula nasal, solicitar radiografía de tórax y reevaluar después de los estudios.
+#B. Paciente inestable con falla respiratoria aislada; iniciar nebulización con salbutamol y completar el examen físico antes de intervenir la circulación.
+#C. Paciente inestable con falla cardiopulmonar; activar el equipo de reanimación, asistir la ventilación con bolsa-mascarilla y oxígeno, y continuar simultáneamente la evaluación e intervención ABCDE.
+#D. Paciente inestable en paro cardiorrespiratorio; iniciar inmediatamente compresiones torácicas por la alteración de la conciencia y la debilidad de los pulsos periféricos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSqyOzR_LyGSrzUjJnu0Df9AWn8qmaUL0SZPrUbxi5TK6k?width=2470&height=1600
+
+#3.  Mateo, 10 meses, consulta por ocho horas de episodios súbitos de llanto inconsolable, palidez y flexión de las piernas, separados por intervalos en los que parece tranquilo. Ha presentado cuatro vómitos y dos deposiciones líquidas, por lo que inicialmente se consideró gastroenteritis. Durante la última hora expulsó moco mezclado con sangre. Está somnoliento, pero despierta al estímulo; FC 142/min, llenado capilar de 3 segundos y abdomen blando, sin defensa ni signos de irritación peritoneal. La ecografía abdominal muestra una estructura de anillos concéntricos en “diana” en el cuadrante superior derecho, con flujo mural conservado y sin líquido libre. 
+¿Cuál es la conducta más apropiada?
+#A. Solicitar coprocultivo, iniciar hidratación oral y observar la evolución, porque la diarrea precedió al sangrado.
+#B. Solicitar tomografía abdominal e iniciar antibiótico intravenoso antes de definir el tratamiento.
+#C. Suspender la vía oral, obtener acceso venoso, corregir la hipovolemia y realizar reducción neumática con disponibilidad quirúrgica.
+#D. Llevarlo inmediatamente a laparotomía exploratoria por la presencia de sangre y moco en las deposiciones.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSgVlo8vJhJRrL7IfRIflHKAXgKMhOFua0xGeP-BxnzXHc?width=2470&height=1600
+
+#4.  Valentina, 8 meses, consulta por siete días de fiebre diaria de hasta 39,4 °C. Presenta conjuntivitis bilateral no purulenta y labios eritematosos y fisurados, sin exantema, adenopatías ni cambios en las extremidades. Recibió cefalexina por sospecha de infección bacteriana, sin mejoría. Tiene PCR de 8,2 mg/dL, VSG de 68, leucocitos 17.200, hemoglobina 9,8, plaquetas 510.000, albúmina 2,8, ALT L y 18 leucocitos por campo en orina, con urocultivo negativo. El ecocardiograma inicial muestra arterias coronarias sin dilatación. 
+¿Cuál es la conducta más apropiada?
+#A. Continuar observación hasta que aparezcan más manifestaciones clínicas, porque el ecocardiograma normal descarta compromiso coronario.
+#B. Administrar inmunoglobulina intravenosa y ácido acetilsalicílico.
+#C. Iniciar ceftriaxona por infección urinaria parcialmente tratada y repetir los reactantes inflamatorios después de 48 horas. 
+#D. Administrar metilprednisolona como monoterapia por probable síndrome inflamatorio multisistémico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQrYMzK4wfASZQz_fFDwqoKAcG88r53fS6CdO5Zoad6PMU?width=2470&height=1600
+
+#5.  Jerónimo, 8 años, con antecedente de asma y baja adherencia al tratamiento controlador, consulta por disnea progresiva de 12 horas. Recibió seis puff de salbutamol en casa, sin mejoría sostenida. Está sentado e inclinado hacia adelante, agitado y responde con palabras aisladas. Presenta FC 146/min, FR 38/min, SpO2 de 88% al aire ambiente, retracciones generalizadas y espiración prolongada. A la auscultación se encuentra entrada de aire marcadamente disminuida, con escasas sibilancias. 
+¿Cuál es la conducta inicial más apropiada? 
+#A. Interpretar la disminución de las sibilancias como respuesta al salbutamol, administrar oxígeno y observar antes de repetir el broncodilatador.
+#B. Solicitar radiografía de tórax y gasometría arterial antes de administrar nuevos medicamentos, para descartar una complicación y cuantificar la hipoxemia.
+#C. Administrar oxígeno controlado, salbutamol en esquema de crisis, bromuro de ipratropio y corticoide sistémico; considerar tempranamente sulfato de magnesio intravenoso, con monitorización y reevaluación estrechas.
+#D. Realizar intubación orotraqueal inmediata, porque el tórax silencioso demuestra agotamiento respiratorio irreversible
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQUn1Rmq7lNR5ZpdPPG2xd5AWJO6C52snFYNOCM0-r_wlQ?width=2470&height=1600
+
+#1. Hombre de 52 años consulta por 8 días de dolor en la región anterior del cuello, acompañado de palpitaciones, aumento en el número de deposiciones, temblor y pérdida de 3 kg. Al examen presenta FC 108/min, temblor fino distal y dolor marcado a la palpación de la glándula tiroides. No tiene exoftalmos ni retracción palpebral. Los estudios muestran TSH <0,01 µU/mL, T4 libre elevada, VSG y PCR elevadas. La gammagrafía tiroidea muestra captación de yodo radiactivo <1%.
+¿Cuál es el manejo inicial más apropiado?
+#A. Iniciar tratamiento antitiroideo y control sintomático con betabloqueador.
+#B. Administrar glucocorticoides y tratamiento antitiroideo.
+#C. Iniciar antiinflamatorio no esteroideo y betabloqueador.
+#D. Iniciar tratamiento antitiroideo y posteriormente realizar tratamiento definitivo con yodo radiactivo.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRy3F1lZR7TSIsi9xwULKcVAbs8-YdXKKVS40ijJFzy8SI?width=2470&height=1600
+ 
+#2. Hombre de 35 años consulta por agitación, fiebre y temblor luego del consumo de cocaína. Como antecedente, recibe tratamiento farmacológico serotoninérgico por un trastorno depresivo. Presenta T 39 °C, FC 112/min y PA 152/80 mmHg. Se encuentra diaforético y con pupilas dilatadas. La exploración neuromuscular evidencia clonus bilateral e hiperreflexia, y el peristaltismo está aumentado.
+¿Cuál de los siguientes diagnósticos explica mejor el cuadro clínico?
+#A. Toxidrome antimuscarínico
+#B. Síndrome serotoninérgico
+#C. Síndrome neuroléptico maligno
+#D. Hipertermia maligna
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRjmySV6AyDTJvLYUvNImqwAXARDib-jv44VK4IFQPqL74?width=2470&height=1600
+
+#3. Mujer de 66 años, con antecedente de tabaquismo de 20 paquetes-año, consulta por tos de un mes de evolución. Como parte del abordaje se realiza una tomografía de tórax, que evidencia por primera vez una opacidad en vidrio esmerilado de 7 mm, sin componente sólido, localizada en el lóbulo superior derecho. En el examen físico, los signos vitales y el resto de los hallazgos son normales.
+¿Cuál de las siguientes es la conducta más apropiada a continuación según las recomendaciones de la Fleischner Society?
+#A. Realizar PET/TC
+#B. No realizar estudios adicionales
+#C. Repetir tomografía de tórax en 2 años
+#D. Repetir tomografía de tórax en 6 a 12 meses
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTF_3ORMCjYRZuwlG-KeHnyAYbwg1sLnok8OrPRrpV9xX0?width=2470&height=1600
+
+#4. Femenina de 46 años es diagnosticada con infección por VIH durante el estudio de pérdida de peso. La carga viral es de 175.000 copias/mL y el recuento de CD4 es de 89 células/µL. Se inicia terapia antirretroviral. ¿Cuál de los siguientes tratamientos adicionales está indicado?
+#A. No es necesario realizar tratamiento adicional
+#B. Isoniazida
+#C. Azitromicina
+#D. Trimetoprim-sulfametoxazol
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSZLODJzx54RrMPOiuYn6DcAUzl70h7WkXW5-oK9gQUuA4?width=1236&height=1600
+
+#5. Masculino de 26 años, previamente sano y asintomático, consulta para revisar los resultados de un tamizaje para hepatitis B realizado durante una valoración de rutina. El examen físico normal. Los estudios muestran HBsAg negativo, anti-HBc negativo y anti-HBs positivo.
+¿Cuál de las siguientes es la conducta más apropiada en esta paciente?
+#A. Solicitar ecografía hepática
+#B. Tranquilizar al paciente y no realizar intervenciones adicionales
+#C. Solicitar carga viral para virus hepatitis B
+#D. Iniciar tratamiento antiviral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRmee3bW9chRJFPg17L6QGMAco2neqiJmCR4YTf0gDOKEQ?width=1236&height=1600
+
+#1. Mujer de 62 años con cirrosis alcohólica complicada con ascitis consulta por dolor y distensión abdominal. Recibe furosemida y espironolactona. Está afebril, hemodinámicamente estable, alerta y orientada, sin asterixis; presenta abdomen distendido, onda ascítica positiva y dolor difuso a la palpación. Creatinina: 1,6 mg/dL. La ecografía muestra hígado de superficie irregular y ascitis. Se realiza paracentesis con extracción de 3,5 L de líquido ascítico, con 900 leucocitos/μL y 40% de neutrófilos (360 PMN/μL); cultivo pendiente. Ademas de iniciar antibióticos,  ¿Cuál de las siguientes intervenciones debe añadirse al tratamiento de esta paciente?
+#A. Lactulosa
+#B. Albúmina IV
+#C. Furosemida IV
+#D. Norfloxacino 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSeESsfVO4OQZQADzUGDgVHAWLZKfGpeCbAPejz8S-OfjI?width=1236&height=1600
+
+#2. Varón de 70 años, físicamente activo, presenta dolor progresivo de rodilla izquierda de 2 años de evolución, acompañado de edema después de caminatas largas y chasquidos articulares. Las pruebas de McMurray y Thessaly son positivas y la fuerza muscular de las extremidades inferiores está conservada.
+¿Cuál es la conducta inicial más apropiada?
+#A. Programar para cirugía artroscopica
+#B. Inmovilización de la rodilla
+#C. Fisioterapia
+#D. Resonancia magnética de rodilla
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRwHghR3iPrSqXBxVQsaJ6zAZtfUoSeSfqUhvSdSe_vMuQ?width=2470&height=1600
+ 
+#3. Varón de 54 años consulta por 4 meses de episodios de dolor, parestesias y palidez de los dedos índice y medio de la mano derecha, desencadenados por exposición al frío (p. ej., manipular alimentos congelados) y que mejoran con el calentamiento. No presenta síntomas en la mano contralateral ni en los pies. Tiene antecedente de tabaquismo de 25 paquetes-año. Al examen se observan palidez distal, dos pequeñas úlceras en la punta del índice derecho y telangiectasias aisladas en el dorso de ambas manos.
+¿Cuál es el siguiente paso más apropiado?
+#A. Solicitar TSH
+#B. Ordenar arteriografia
+#C. Realizar ecocardiograma TT
+#D. Solicitar anticuerpos antinucleares
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRm9aylQWWCQY-Q27TzKKSWAf-nnGhJq90a11J4Wj17crE?width=2470&height=1600
+
+#4. Investigadores seleccionan mujeres sanas de 40 años o más y las clasifican según su patrón alimentario habitual en dieta tradicional colombiana o dieta occidental. Posteriormente, realizan seguimiento a ambos grupos para comparar la incidencia de enfermedad cardiovascular.
+¿Qué tipo de estudio describe mejor este diseño?
+#A. Estudio de casos y controles
+#B. Estudio cuasiexperimental pre-post
+#C. Estudio ecológico
+#D. Cohorte prospectiva
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRMlinmIK69T7WcG8iuJk5BATK1HP1j9LXyVnfeUoRhyiQ?width=2470&height=1600
+ 
+#5. Un estudio evalúa una nueva vacuna para prevenir herpes zóster en adultos mayores de 60 años. Durante 3 años de seguimiento, el 4% de los pacientes vacunados desarrolló herpes zóster, en comparación con el 9% de los no vacunados.
+¿Cuál es el número necesario a vacunar para prevenir un caso de herpes zóster?
+#A. 10
+#B. 15
+#C. 20
+#D. 25
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTfSrocluwHS6LQHXevKlA-AX_ywd5mGkcuwwk5S9ttF3M?width=1236&height=1600
+
 #1. Mateo, 8 años, consulta por cuatro días de vómito, dolor abdominal y decaimiento, precedidos una semana antes por fiebre y rinorrea. La madre refiere que hoy inició con oliguria. Está afebril, FC 148/min, FR 36/min, PA 98/62 mmHg y SatO2 93 % al aire ambiente. Presenta pulsos débiles, extremidades frías, llenado capilar de 4 segundos, hepatomegalia de 4 cm, galope y crépitos bibasales, sin ingurgitación yugular. El ECG muestra taquicardia sinusal, bajo voltaje y alteraciones inespecíficas del ST-T; la troponina está elevada y el POCUS sugiere hipocinesia global del ventrículo izquierdo, sin derrame pericárdico significativo. ¿Cuál es la conducta inicial más adecuada?
 #A. Administrar solución salina 20 mL/kg en bolo, repetir según la perfusión y considerar egreso si está estable.
 #B. Administrar oxígeno, iniciar monitorización continua, evitar bolos rutinarios, gestionar soporte vasoactivo y trasladar urgentemente a cuidado intensivo pediátrico.
