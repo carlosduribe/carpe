@@ -1,3 +1,217 @@
+#1. Lucas, 7 años y 24 kg, sin antecedente de epilepsia, presenta una crisis tónico clónica generalizada de 35 minutos. Durante el traslado recibió midazolam intranasal 5 mg; al ingreso, aún convulsionando, se administró lorazepam IV 2,4 mg y posteriormente levetiracetam IV 1.440 mg. La glucemia es normal. Persiste con actividad tónico clónica, hipoxemia y pérdida de los reflejos protectores, por lo que se intuba utilizando rocuronio. Tras la relajación muscular desaparecen los movimientos, pero Mateo continúa inconsciente y no se dispone inmediatamente de electroencefalograma. ¿Cuál es la conducta más adecuada? 
+#A. Administrar una tercera dosis de lorazepam y reevaluar la respuesta clínica
+#B. Iniciar fosfenitoína IV y esperar su efecto antes de escalar el tratamiento
+#C. Administrar un bolo de midazolam, iniciar infusión continua y monitorización electroencefalográfica urgente
+#D. Realizar tomografía cerebral antes de administrar nuevos anticonvulsivantes
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT6u6CC2b9qSoZ7WveEsax-ATXjoiFeldSf2F1Kg_sYct4?width=2472&height=1600
+
+#2. Luciana, de 3 meses, nacida a término y con ganancia ponderal limítrofe, es llevada a urgencias por dos episodios de 20 segundos de cianosis central, hipotonía y alteración del estado de consciencia, ambos mientras estaba siendo alimentada con tetero. Se recuperó espontáneamente. Al examen físico, signos vitales normales, sin alteraciones. Durante una toma supervisada presenta tos, atragantamiento y desaturación transitoria hasta 88%. ¿Cuál es la conducta más adecuada?
+#A. Solicitar evaluación especializada de la alimentación y videofluoroscopia de la deglución por sospecha de aspiración
+#B. Clasificar como BRUE de alto riesgo, hospitalizar y realizar estudios infecciosos, neurológicos y metabólicos amplios
+#C. Considerar reflujo gastroesofágico como causa de los episodios e iniciar omeprazol
+#D. Solicitar electroencefalograma como primera prueba para descartar crisis epilépticas
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT6SaVeQt0gSarzoBd-M4VcAcD87dYnePDR2Ox6_nYAt28?width=2472&height=1600
+
+#3. Mariana, 15 años y 58 kg, con diagnóstico previo de migraña con aura, consulta por cefalea pulsátil frontotemporal de 9 horas de evolución, intensidad 9/10, acompañada de fotofobia, fonofobia, náuseas y cuatro episodios eméticos. Antes del dolor presentó luces centelleantes bilaterales durante 20 minutos, idénticas a las de episodios anteriores y ya resueltas. Tomó ibuprofeno 600 mg y utilizó naratriptán durante la primera hora, sin mejoría. Está alerta, afebril, normotensa, con mucosas húmedas, llenado capilar normal y examen neurológico, fondo de ojo y marcha sin alteraciones. ¿Cuál es el manejo farmacológico inicial más adecuado en urgencias?
+#A. Metoclopramida en infusión durante 15–30 minutos y reevaluación clínica
+#B. Metoclopramida IV y ketorolaco y bolo de solución salina 20 mL/kg
+#C. Ácido valproico IV por tratarse de una crisis refractaria acompañada de aura
+#D. Sulfato de magnesio IV para acortar el aura y potenciar el efecto analgésico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQvR16KVbMjSafMV447tKq9Aez3i1LL7f40z31G6f5CMBo?width=2472&height=1600
+
+#4. Miguel, 7 meses, continúa recibiendo lactancia materna y alimentación complementaria. Consulta por pobre ganancia ponderal, sin otra sintomatología asociada. Actualmente pesa 3,8 kg; el puntaje Z de peso para la longitud es −2,6 DE, el perímetro braquial mide 116 mm y no presenta edema. Está alerta, normotérmico, sin signos de deshidratación, hipoglucemia ni infección, y acepta con agrado la fórmula terapéutica lista para el consumo que se le ofrece. La madre comprende las indicaciones, vive cerca del hospital y puede acudir a controles. ¿Cuál es la conducta inicial más adecuada?
+#A. Iniciar manejo ambulatorio con FTLC porque está estable, acepta el alimento terapéutico y cuenta con seguimiento
+#B. Hospitalizar, evaluar enfermedades asociadas e iniciar rehabilitación cautelosa con F-75 y apoyo de la lactancia
+#C. Hospitalizar e iniciar inmediatamente F-100 a metas completas de rehabilitación nutricional
+#D. Continuar ambulatoriamente con alimentación familiar fortificada y micronutrientes, sin fórmula terapéutica
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRW3fDmmy-DS4x49UDaVsPNAQ4aqyQNQvovrWuvQdMvYzk?width=2472&height=1600
+
+#5. Tomás, 8 años, con esquema de vacunación incompleto, consulta por un exantema de 24 horas de evolución. Cinco días antes su madre notó unas adenopatías dolorosas retroauriculares y occipitales; posteriormente presentó febrícula, odinofagia leve, rinorrea y discreta hiperemia conjuntival. El exantema comenzó en la cara y se extendió al tronco y las extremidades durante el mismo día; está constituido por máculas y pápulas rosadas, finas, no confluentes y sin textura áspera. En el paladar blando se observan pequeñas máculas eritematosas. ¿Cuál es el diagnóstico más probable?
+#A. Sarampión
+#B. Rubéola
+#C. Escarlatina
+#D. Eritema infeccioso
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRDjHsMx_RMSYz7y0BuXwDPAVyXMDaIt_hWTJu_yC5EZYs?width=2472&height=1600
+
+#1. Masculino de 66 años es evaluado nuevamente luego del estudio inicial de una fiebre recurrente de hasta 38,4 °C, presente desde hace seis semanas. No presenta otros síntomas, ha mantenido su peso estable y ha continuado realizando sus compromisos. Signos vitales: T 38,1 °C, PA 120/75 mmHg, FC 81 lpm y FR 17 rpmLaboratorios: VSG 9 mm/h, hematocrito 41%, leucocitos 5600/µL con diferencial normal y plaquetas 379.000/µL; fosfatasa alcalina, LDH, función hepática y renal normales. ELISA para VIH no reactivo, hemocultivos negativos, prueba de Mantoux negativo y Rx de torax sin alteraciones. TAC de abdomen y pelvis normal. El paciente se encuentra clínicamente estables sin hallazgos anormales al examen físico. 
+¿Cuál es el manejo adecuado en este contexto? 
+#A. Iniciar antibióticos empíricos de amplio espectro
+#B. Iniciar corticoides sistémicos y evaluar la respuesta
+#C. Programar para biopsia de medula ósea 
+#D. Solo observación 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQXqwFbrAS2TI4in_CRF6iZAauo89s8eCTA0ZJ9_5olPT4?width=2472&height=1600
+
+#2. Masculino de 60 años es valorado por un cuadro clínico de 2 meses de evolución caracterizado por dificultad para deglutir alimentos sólidos. Refiere sensación intermitente de que la comida se queda atascada en la garganta, tos durante la ingesta, regurgitación nasal ocasional de alimentos y dificultad para deglutir sus medicamentos. Niega pérdida de peso. Tiene antecedente de enfermedad por reflujo gastroesofágico. Los signos vitales y el examen físico se encuentran dentro de límites normales. El hemograma y el perfil metabólico completo no muestran alteraciones. Cuenta con una endoscopia de vías digestivas altas realizada hace un año, sin hallazgos patológicos. ¿Cuál de las siguientes pruebas se encuentra indicada? 
+#A. Realizar una nueva endoscopia de vías digestivas altas.
+#B. Indicar dieta liquida por 2 meses y revalorar.
+#C. Realizar una videofluoroscopia.
+#D. Realizar TAC cervical contrastada.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTpdkPuYRXkS4UxsXVVmAerAVYILmu1L3AA9ZrMZwzYHdg?width=1234&height=1600
+
+#3. Masculino de 24 años, previamente sano, consulta por dolor torácico pleurítico de inicio súbito en el hemitórax derecho, asociado a disnea persistente en reposo. Es fumador ocasional. Signos vitales: TA de 119/72 mmHg, FC de 108 lpm, FR de 24 rpm y SatO2 de 93% con oxigeno ambiente. Al examen físico se observa disminución de la expansión del hemitórax derecho, las vibraciones vocales están disminuidas ipsilateral, hay hipersonoridad a la percusión y disminución del murmullo vesicular. No hay evidencia de ingurgitación yugular. 
+¿Cuál es el diagnostico más probable? 
+#A. Neumonía adquirida en la comunidad.
+#B. Derrame pleural derecho.
+#C. Neumotórax espontaneo primario.
+#D. Tromboembolismo pulmonar. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTWlv3D_inxTrKtAxrQ6x48AZUECq5QHnmHKNiWGxI96NU?width=1236&height=1600
+
+#4. Mujer de 26 años, sin antecedentes relevantes, consulta por dolor ocular y sensación de boca seca de 1 año de evolución. Desde hace 1 mes presenta fatiga y dolor articular de características inflamatorias. Fue valorada por oftalmología, donde se realizó test de Schirmer con resultado de 3 mm/5 min, por lo que inició manejo con gotas lubricantes. Al examen físico presenta inyección conjuntival bilateral, disminución de la producción de saliva y dolor en articulaciones metacarpofalángicas e interfalángicas proximales. Paraclínicos: VSG 44 mm/h, factor reumatoide 28 U/mL, ANA y anti-CCP negativos, crioglobulinas positivas y anti-Ro/SSA y anti-La/SSB positivos. ¿Cuál es el diagnóstico más probable?
+#A. Lupus eritematoso sistémico. 
+#B. Síndrome de Sjögren.
+#C. Artritis reumatoide.
+#D. Síndrome antifosfolípidos. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSmkt9vtVmhRbxCB7cegdVhAQGHzvdNuddHXINe6AZmf74?width=2468&height=1600
+
+#5. Femenina de 60 años consulta al presentar lesiones cutáneas dolorosas en los senos. Tiene antecedente de fibrilación auricular de reciente diagnostico con alto riesgo trombótico por lo que su médico internista le inició Warfarina hace 2 días. Al examen físico se evidencian placas necróticas de gran tamaño en ambos senos, con bordes bien delimitados y un halo eritematovioláceo periférico. ¿Cuál es el diagnostico más probable? 
+#A. Deficiencia de proteína C
+#B. Síndrome antifosfolípido
+#C. Púrpura trombocitopénica trombótica.
+#D. Cáncer de mama.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSz4Ed-YrsURZo2KprhWXDSASsoAeRkAu78UpzT5gyv2b4?width=1236&height=1600
+
+#1. Mujer de 28 años consulta por 2 días de dolor vulvar y disuria, sin polaquiuria ni dolor lumbar. Es sexualmente activa y ha tenido varias parejas nuevas en los últimos meses. Refiere malestar general y fiebre intermitente reciente. Al examen presenta úlceras superficiales agrupadas y dolorosas en el labio menor izquierdo, con eritema circundante y adenopatías inguinales dolorosas. El uroanálisis muestra 5–7 leucocitos por campo y 1–2 eritrocitos por campo.
+¿Cuál es el agente etiológico más probable?
+#A. Treponema pallidum
+#B. Virus herpes simple
+#C. Haemophilus ducreyi
+#D. Chlamydia trachomatis
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQmHgTFyL6HT4DAkB8hD1yWASNPGGKXOJwItUSET5EA_eY?width=2470&height=1600
+
+#2. Mujer de 28 años consulta tras notar de forma incidental una masa vulvar indolora durante el aseo personal. Es sexualmente activa y utiliza preservativo como método anticonceptivo. Niega fiebre, secreción vaginal o dolor local. Al examen se observa una masa quística de 3 cm, móvil, blanda e indolora, de coloración similar a la piel, localizada a las 8 en punto en la base del labio mayor derecho.
+¿Cuál de las siguientes es la conducta más apropiada para esta paciente?
+#A. Incisión y drenaje de la lesión
+#B. Iniciar antibióticos IV 
+#C. Biopsia de la lesión 
+#D. Observación y manejo expectante
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRSbvC7wqd-RIGkkiYtmpGVARTMMs5yrfIASS1BVNxAU_w?width=1234&height=1600
+
+#3. Mujer de 30 años, G3P2, con embarazo de 26 semanas, trae a consulta resultado de su  citología. El embarazo ha transcurrido sin complicaciones, y sus citologías previas han sido normales. Al examen, el útero es grávido con altura uterina acorde a su edad gestacional. La citología reporta lesión intraepitelial escamosa de alto grado (HSIL).
+¿Cuál es la conducta más adecuada a continuación?
+#A. Repetir citología en el posparto
+#B. Remitir para colposcopia
+#C. Programar para escisión electroquirúrgica con asa (LEEP), ya que el embarazo contraindica la colposcopia 
+#D. Solicitar test de ADN VPH para definir conducta 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQQ1zyykYAMRIM42oDmgQRxAYXsD57at6y2Dff_nOzVMBU?width=2472&height=1600
+
+#4. Mujer de 82 años, residente de un hogar geriátrico, es llevada a urgencias por una semana de sangrado vaginal rojo brillante y dolor pélvico. Su cuidador refiere que recientemente se niega a bañarse y a salir de su habitación. Al examen presenta vulva edematosa y dolorosa, con laceración friable en el periné posterior; la vagina es seca y pálida y el cuello uterino estenótico. La ecografía TV muestra útero pequeño con endometrio de 2 mm, sin masas anexiales.
+¿Cuál es la conducta más adecuada a continuación?
+#A. Realizar biopsia de la lesión perineal
+#B. Realizar tamizaje para abuso sexual
+#C. Iniciar corticoides tópicos 
+#D. Realizar biopsia endometrial bajo visión histeroscopica
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSWz4Xc2dA9SJ_X9XbQyWl1AcEktPT-sDX27Pwf8Baon8M?width=1234&height=1600
+
+#5. Femenina de 31 años consulta por fiebre alta, cefalea intensa, vómito y diarrea acuosa de  más de un día de evolución. Se encuentra en el cuarto día de la menstruación y refiere uso prolongado de tampones. Examen físico: T 39.2 °C, TA 85/50 mmHg y FC 120 lpm, regular. Está somnolienta, diaforética, con mucosas secas y exantema macular eritematoso difuso que compromete palmas y plantas. No presenta rigidez nucal. Labs: leucocitos 22.000/mm³ con 87% de neutrófilos.
+¿Cuál de los siguientes es el tratamiento más apropiado para este paciente?
+#A. Ceftriaxona + clindamicina 
+#B. Vancomicina + clindamicina 
+#C. Penicilina + metronidazol
+#D. Ceftriaxona
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ5TrZOBB4PRqYbTeOx02GyATLDDZOWwuGKaIHr3ShTcPA?width=2472&height=1600
+
+#1. Niña de 7 años, cursando cuarto grado, presenta bajo desempeño específicamente en actividades escritas. Se observan letras irregulares, dificultad para mantener la alineación, trazos desorganizados y presión excesiva al escribir, lo que genera frustración y rechazo de estas tareas. Su lenguaje oral es fluido y resuelve correctamente ejercicios matemáticos cuando se le plantean de manera verbal, pero comete múltiples errores al expresarlos por escrito. La evaluación neurológica, visual y auditiva no muestra alteraciones y su capacidad intelectual es normal. ¿Cuál es el diagnóstico más probable?
+#A. Déficit de atención
+#B. Disgrafía
+#C. Retraso del desarrollo
+#D. Dislexia
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQScOzh8XLydRp2Xu58t7KyfAYeHPSU8p-oSINk1GDRDfMg?width=2472&height=1600
+
+#2. Niño de 3 años, es traído a consulta por dolor en oído derecho de 3 días de evolución. Previamente sano, con esquema de vacunación completo. Al examen físico presenta T 38.5, resto de signos vitales estable, hiperemia conjuntival con secreción purulenta, además de una membrana timpánica derecha eritematosa, opaca y abombada, sin otorrea. El oído contralateral es normal. 
+¿Cuál es el tratamiento antibiótico inicial más adecuado para este paciente?
+#A. Amoxicilina
+#B. Amoxicilina-clavulanato
+#C. Ceftriaxona
+#D. Claritromicina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSk4MK-1XqSRLp5MAnYjxxGASbAp9hvwJIyCgeAPeUc3jw?width=1230&height=1600
+
+#3. Lactante de 4 meses consulta por fiebre persistente en las últimas horas, acompañada de irritabilidad y disminución de la ingesta. Como antecedentes, nació a término, se encontraba previamente sano y tiene vacunación completa para la edad. Al ingreso está alerta y reactivo, febril a 39 °C, con perfusión adecuada y sin foco infeccioso al examen. Se obtiene uroanálisis mediante cateterismo vesical, con leucocituria (+++), nitritos positivos y bacteriuria abundante; presenta elevación moderada de reactantes de fase aguda, con creatinina normal. Existe adecuada posibilidad de adherencia y control ambulatorio según la madre. 
+¿Cuál es el manejo más apropiado?
+#A. Dar egreso con antibiótico oral y control ambulatorio estrecho
+#B. Iniciar antibiótico oral y reevaluar la necesidad de hospitalización a las 48 horas
+#C. Hospitalizar e iniciar antibioticoterapia intravenosa empírica
+#D. Realizar ecografía renal antes de definir el tratamiento antibiótico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRgkY8ep9izSZ916WH0CQ8jATPFIZivQNEyrQyUpyGdkxs?width=2470&height=1600
+
+#4. Niño de 9 meses, hospitalizado por infección urinaria, con urocultivo obtenido por cateterismo que reportó >100.000 UFC/mL de E. coli pansensible. Actualmente recibe manejo antibiótico intravenoso, con adecuada evolución clínica. Durante la hospitalización, la ecografía renal evidencia leve dilatación pielocalicial derecha y asimetría del tamaño renal. ¿Qué estudio de imagen adicional solicitaría durante la hospitalización?
+#A. Gammagrafía renal con DMSA
+#B. Ningún estudio adicional
+#C. Cistouretrografía miccional
+#D. Repetir ecografía renal para confirmar los hallazgos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQdxBGfuFKXT54CLbWl7FLEAY6-YFvGwx1wxe1LyfETOp0?width=1236&height=1600
+
+#5. Niño de 8 años es llevado a consulta por seis semanas de rigidez matinal bilateral de las manos, asociada a episodios de cojera, con mejoría de los síntomas durante el día. Al examen presenta edema, eritema y dolor a la movilización de cuatro articulaciones metacarpofalángicas de ambas manos y de la rodilla derecha. Los estudios muestran anemia normocítica normocrómica leve y VSG elevada. 
+¿Cuál es el diagnóstico más probable?
+#A. Artritis reactiva postinfecciosa
+#B. Artritis idiopática juvenil poliarticular
+#C. Lupus eritematoso sistémico
+#D. Artritis idiopática juvenil oligoarticular
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSyCYf4S48rSqZETOlI8y-2AeB70B8M6aVu1kThY-gQWkU?width=1236&height=1600
+
+#1. Mujer de 19 años consulta por dolor progresivo en el muslo derecho de más de un año de evolución, inicialmente presente solo al correr, luego al caminar distancias cortas y, durante las últimas tres semanas, incluso en reposo. No ha mejorado con acetaminofén ni ibuprofeno. Tiene antecedente de enfermedad de células falciformes y hospitalizaciones previas por crisis dolorosas, aunque refiere que este dolor es diferente. Al examen presenta dolor y limitación de la flexión, extensión y rotación de la cadera derecha, con leve cojera; los pulsos distales y reflejos osteotendinosos son normales. Labs: Hb 10,9 g/dL, Hto 32%, VCM 89 fL, leucocitos 7.600/mm³, plaquetas 390.000/mm³, reticulocitos 6%, VSG 12 mm/h y PCR 0,3 mg/dL.
+¿Cuál de las siguientes condiciones explica major el cuadro clínico de esta paciente?
+#A. Artritis séptica de la cadera
+#B. Osteonecrosis de la cabeza femoral
+#C. Deslizamiento de la epífisis femoral proximal
+#D. Artritis reactiva de la cadera
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTIsND_MIONQL6_UytxNJbLAfPP1DBl2paPWjWc86O0jaM?width=2472&height=1600
+
+#2. Mujer de 27 años consulta para valoración de profilaxis preexposición al VIH (PrEP). Refiere uso de drogas inyectables y comparte agujas y otros implementos de inyección. Tiene una pareja sexual, VIH negativa, y utiliza preservativo regularmente. El examen físico y los signos vitales son normales. Estudios: prueba combinada de antígeno/anticuerpos VIH-1/2 de cuarta generación negativa, anticuerpos contra antígeno de superficie de hepatitis B positivos, HBsAg negativo y anticuerpos contra hepatitis C negativos. Prueba de embarazo negativa. Se brinda consejería sobre uso consistente de preservativo y material de inyección estéril, y se remite al programa de adicción. 
+¿Cuál de las siguientes es la conducta adicional más apropiada?
+#A. Tenofovir alafenamida 
+#B. Tenofovir alafenamida, emtricitabina y darunavir. 
+#C. Tenofovir disoproxil fumarato y emtricitabina.
+#D. No se requiere manejo adicional.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRURpMFD4HDQ7hIUy27PekTAVnVS6yrR42J3mgobl2dqqE?width=1234&height=1600
+
+#3. Mujer de 79 años acude a consulta porque tiene programada la extracción de un molar. Como antecedente relevante, hace seis meses fue sometida a reemplazo valvular aórtico por estenosis aórtica grave sintomática. Tiene antecedente de debates tipo 2 e hipertensión, en tratamiento con losartan, clortalidona, aspirina y atorvastatina, metformina y empaglifozina. Presenta PA 125/78 mmHg y FC 71 lpm. Murmullo vesicular conservado, ruidos cardiacos rítmicos. Con relación a la profilaxis de endocarditis, ¿Cuál de las siguientes es la estrategia de manejo más adecuada? 
+#A. Claritromicina
+#B. Amoxicilina
+#C. Clindamicina
+#D. No requiere profilaxis antibiótica 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSt9dWUbeLMS4y3TwPYXMCzAYcJikUSucIa6HTrShdXYQU
+
+#4. Mujer de 73 años consulta por dolor intenso y persistente en el tobillo derecho secundario a una crisis reciente de gota, con mejoría parcial durante los últimos 3 días tras automedicarse con naproxeno. Tiene antecedente diabetes tipo 2 y enfermedad renal crónica estadio G3b, en tratamiento con losartán, amlodipino, alopurinol, linagliptina, empaglifozina, rosuvastatina. Presenta PA 140/81 mmHg y FC 81 lpm. Al examen se evidencia dolor moderado a la palpación del tobillo derecho, con discreto eritema, aumento de temperatura local y limitación de la movilidad por dolor, sin edema importante. Labs: TFG estimada de 34 mL/min/1,73 m². 
+¿Cuál de las siguientes es la conducta más apropiada a continuación?
+#A. Suspender alopurinol y naproxeno.
+#B. Suspender naproxeno y continuar alopurinol.
+#C. Suspender naproxeno, continuar alopurinol e iniciar etoricoxib.
+#D. Continuar sin cambios el tratamiento actual.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTgss7mperqQpHMgSl2PxHqAWb0pEcEOpfk8l-D4qupT5k?width=1234&height=1600
+
+#5. Hombre de 69 años consulta por historial de dos meses de disnea al subir escaleras o caminar varias cuadras, sin síntomas en reposo. Tiene hipertensión y fibrilación auricular paroxística, en tratamiento con apixabán, enalapril y clortalidona. Presenta PA 150/88 mmHg e IMC de 36 kg/m². No hay ingurgitación yugular, el murmullo vesicular está conservado y se ausculta S4 sin soplos. BNP 205 pg/mL. EKG: ritmo sinusal y criterios de hipertrofia ventricular izquierda. Ecocardiograma: FEVI 57%, hipertrofia ventricular izquierda, aurícula izquierda dilatada y presión sistólica estimada del ventrículo derecho. No hay evidencia de obstrucción del tracto de salida en reposo o con maniobras provocadoras.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Miocardiopatía hipertrófica obstructiva
+#B. Disnea de origen no cardiogénico 
+#C. Insuficiencia cardíaca con fracción de eyección preservada
+#D. Cor pulmonare
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRhLolpBaQ5S4FYoHA8GiQPAc0xhHn3s4DR9NAgyP3Zysw?width=2466&height=1600
+
 #1. Masculino de 55 años se encuentra hospitalizado en contexto de una probable endocarditis infecciosa. Un ecocardiograma transtorácico evidenció una válvula aórtica con una vegetación móvil de 0.5 cm, por lo que se inició manejo empírico con vancomicina y ceftriaxona. No tiene antecedentes de importancia. Signos vitales: Temp. de 38°C, PA de 110/68 mmHg y FC de 95 lpm. La auscultación cardiaca revela un soplo sistólico de grado 3/6 en borde esternal superior derecho. En dos muestras de hemocultivos se ha detectado Streptococcus gallolyticus. ¿Cuál de las siguientes pruebas diagnosticas se encuentra indicada?
 #A. Realizar una colonoscopia.
 #B. Realizar una radiografía dental.
