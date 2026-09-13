@@ -1,3 +1,216 @@
+#1. Luciana, 9 meses, es llevada a consulta por episodios de dos meses de evolución consistentes en contracciones breves del cuello y de ambas extremidades superiores, con flexión de la cabeza y abducción de los brazos. Los movimientos aparecen en salvas, principalmente al despertar o cuando la niña se emociona, sin pérdida de conciencia ni somnolencia posterior. Su neurodesarrollo y examen neurológico son normales. Se realiza videoEEG en vigilia, durante el cual se registra una de las salvas sin cambios epileptiformes ictales; el trazado de fondo también es normal. ¿Cuál es el diagnóstico y la conducta más adecuados?
+#A.  Síndrome de espasmos epilépticos infantiles; iniciar tratamiento con vigabatrina.
+#B.  Mioclonías benignas del lactante; explicar su naturaleza no epiléptica y realizar seguimiento clínico sin tratamiento anticrisis.
+#C.  Mioclonías benignas neonatales del sueño; tranquilizar a la familia y suspender estudios adicionales.
+#D.  Epilepsia mioclónica de la infancia; iniciar tratamiento anticrisis y seguimiento por neurología.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSUitlxiHEITJ0xPCx4WmtJAU-HvroOYTm-oyeQxQNxdQ4?width=2470&height=1600
+
+#2. Samuel, 7 años, consulta por lesiones purpúricas palpables y simétricas en miembros inferiores y glúteos, artralgias en ambos tobillos y dolor abdominal leve. Una semana antes presentó una infección respiratoria alta. Se encuentra hemodinámicamente estable, sin edema ni sangrado gastrointestinal. El hemograma muestra plaquetas normales; la creatinina, el uroanálisis y la relación proteína/creatinina urinaria son normales, y no tiene hipertensión. Se diagnostica vasculitis por IgA y mejora con manejo sintomático. ¿Cuál es la conducta más adecuada respecto al riesgo de compromiso renal?
+#A.  Dar de alta sin controles renales adicionales, porque el uroanálisis y la presión arterial iniciales son normales.
+#B.  Solicitar biopsia renal y valoración por nefrología
+#C.  Iniciar prednisolona profiláctica durante dos semanas para prevenir el desarrollo posterior de nefritis.
+#D.  Realizar seguimiento clínico, de presión arterial y uroanálisis seriado durante al menos seis meses, con controles más frecuentes al inicio.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTHZy-w7_xcRJoSnyXIAY5HAcTzwEdSwMSJdyC1BBqbUGU?width=2470&height=1600
+
+#3. Samuel, 9 años, se encuentra en recuperación después de una cirugía abdominal. Presenta expresión facial de dolor, postura antálgica, llanto y dificultad para movilizarse; califica el dolor en 8/10. Recibió acetaminofén y dipirona sin mejoría suficiente. Está
+hemodinámicamente estable, respira espontáneamente y tiene acceso intravenoso permeable. ¿Cuál es la estrategia analgésica más apropiada?
+#A.  Administrar codeína oral, porque su menor potencia disminuye el riesgo de depresión respiratoria.
+#B.  Administrar tramadol antes de considerar un opioide potente, siguiendo obligatoriamente una estrategia de tres peldaños.
+#C.  Continuar únicamente dipirona y acetaminofén hasta completar sus intervalos de dosificación, antes de escalar el tratamiento.
+#D.  Iniciar morfina intravenosa titulada, mantener la analgesia no opioide y administrar dosis adicionales según la respuesta clínica y los efectos adversos, con monitorización estrecha.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSeTiX3A40FToTOt3U3qxIWAVxKCrYCfaMMvUMMFKxHK3E?width=2470&height=1600
+
+#4. Juliana, 9 años, consulta por siete episodios de dolor abdominal durante los últimos ocho meses. El dolor es periumbilical, intenso, dura entre 6 y 18 horas y le impide asistir al colegio. Durante las crisis presenta palidez, anorexia, náuseas y uno o dos vómitos, pero no cefalea. Entre los episodios recupera por completo su actividad habitual. Ha mantenido su peso y velocidad de crecimiento; el examen abdominal es normal. En algunas ocasiones el dolor aparece antes de actividades escolares, pero también se ha presentado durante fines de semana y vacaciones. ¿Cuál es el diagnóstico más probable?
+#A.  Síndrome de intestino irritable.
+#B.  Síndrome de vómito cíclico.
+#C.  Dolor abdominal funcional no especificado.
+#D.  Migraña abdominal.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT4J6SQ0fHsTaPmcSNp6_4sAcawfiR_YNklphqoGQeNCzM?width=2470&height=1600
+
+#5. Emiliano, 8 meses, nació a término, tiene crecimiento adecuado y desarrollo neurológico normal. Se mantiene sentado con apoyo, controla la cabeza y lleva objetos a la boca. Desde los 6 meses recibe únicamente papillas licuadas y homogéneas. Tampoco le han ofrecido huevo, pescado ni maní por temor a que desarrolle alergia. ¿Cuál es la recomendación más apropiada?
+#A.  Mantener las papillas homogéneas hasta la aparición de los molares e introducir los alimentos alergénicos después del primer año.
+#B.  Progresar ahora a texturas grumosas y sólidos blandos seguros e introducir huevo bien cocido y maní en una presentación apropiada para la edad, manteniendo su consumo regular.
+#C.  Introducir alimentos grumosos después de los 10 meses y ofrecer pequeñas porciones de maní entero para estimular la masticación.
+#D.  Mantener las texturas homogéneas, pero administrar una exposición única a cada alimento alergénico para inducir tolerancia.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSORWDdsC8ySrXKKxLNGSB-AXd7zs0jT1evwiu_SiL_ZI8?width=1234&height=1600
+
+#1. Hombre de 58 años consulta porque desde hace más de 12 horas presenta fiebre y dolor persistente en ecuadrante superior derecho. Refiere episodios previos similares después de consumir alimentos grasos, aunque de menor intensidad y con resolución espontánea en pocas horas. Tiene obesidad y refiere que ha estado en el programa con alimentación y ejercicio. Signos vitales: T 38,2 °C, PA 132/78 mmHg, FC 105/min. A la exploración física, la palpación profunda del hipocondrio derecho desencadena dolor e interrupción brusca de la inspiración. Labs: leucocitos 14.200, FA 96, ALT/AST 82/50, BT 1,1 y amilasa 165. La ecografía muestra engrosamiento de la pared vesicular y cálculos en la vesícula. 
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Cólico biliar
+#B. Colecistitis aguda
+#C. Pancreatitis aguda 
+#D. Colangitis aguda
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSmIkeB0EXxQb933THpZc4tASQuagdebpwMGqY_1teYFnc?width=2472&height=1600
+
+#2. Hombre de 58 años consulta a urgencias por dolor escrotal izquierdo de 24 horas de evolución, de inicio gradual y progresivo. Niega fiebre, disuria o traumatismo reciente. Como antecedente relevante, fue sometido a biopsia prostática transrectal 8 días antes. Al examen presenta leve aumento de volumen y dolor a la palpación del hemiescroto izquierdo, con mejoría al elevarlo y reflejo cremastérico conservado. Se solicita uroanálisis.
+¿Cuál de las siguientes es la conducta más apropiada?
+#A. Ecografía Doppler para definir conducta 
+#B. Ceftriaxona IM + levofloxacino oral
+#C. Levofloxacino oral
+#D. Ceftriaxona IM + doxicicilina oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS31g1XiqNZTrJHnh1kWDTFAbjJrDtRPg1z3m2gK6xOseE?width=2472&height=1600
+
+#3. Hombre de 63 años consulta por siete meses de disnea progresiva y tos seca; debe detenerse para respirar cuando camina a su propio ritmo en terreno plano. Niega cualquier otro síntoma. IPA 40 paq/año y continúa fumando varios cigarrillos al día. Examen físico: SatO2 93 % al aire ambiente, murmullo vesicular disminuido en ambos campos. La espirometría posbroncodilatador muestra VEF₁ del 65 % del predicho y VEF₁/CVF de 0,61; la radiografía de tórax evidencia aumento del diámetro anteroposterior y aplanamiento diafragmático. 
+¿Cuál de los siguientes es el tratamiento más apropiado?
+#A. LAMA 
+#B. LAMA + LABA 
+#C. LABA + ICS
+#D. LAMA + LABA + ICS
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQkG1XDrs8eS6aC22GGMIfYAZ3BvxvorKfIGGTRNZ_p0cE?width=1234&height=1600
+
+#4. Varón de 63 años, remitido a consulta de cardiología por historial de disnea, la cual se presenta con actividades habituales y edema leve en miembros inferiores, sin ortopnea ni disnea paroxística nocturna. Tiene antecedente de insuficiencia cardíaca con FEVI preservada diagnosticada recientemente, obesidad e hipertensión; recibe losartán, hidroclorotiazida, furosemida, tirzepatida y empagliflozina. Al examen presenta PA 116/66 mmHg, IMC 32 kg/m², sin ingurgitación yugular y edema bilateral leve, con examen cardiopulmonar normal. El ecocardiograma muestra FEVI de 56%, dilatación auricular izquierda y disfunción diastólica. Basados en las nuevas actualizaciones de la guía ESC 2026, ¿cuál de los siguientes tratamientos es el más apropiado añadir en este paciente?
+#A. Carveridol 
+#B. Finerenona
+#C. Digoxina
+#D. Sacubitrilo/valsartán
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSIHMAduN-RSLZCNmHVzLqqAS3xGm1DLL04Fr_e_knj5gM?width=2472&height=1600
+
+#5. Mujer de 24 años consulta por dismenorrea intensa que interfiere con sus actividades habituales. Presenta ciclos regulares, con sangrado de tres días y dolor predominante durante los primeros dos días, sin cambios en el patrón durante los últimos años. Niega otra sintomatología. Refiere escasa mejoría con ibuprofeno. No ha iniciado vida sexual ni desea un embarazo actualmente. El examen físico es normal. 
+¿Cuál de las siguientes es la conducta terapéutica más adecuada?
+#A. Agonista de la GnRH
+#B. DIU de cobre 
+#C. Anticonceptivo oral combinado
+#D. Acetaminofén + codeína
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSfEjJjJ38EQbLND7M3nNsDASYaqOZ_2a5cwOBlNIVbuuE?width=2472&height=1600
+
+#1. Niña de 9 años es llevada a urgencias por cuatro días de dolor progresivo en la pierna izquierda y cojera, asociado desde hace 48 horas con fiebre, fatiga e hiporexia. El dolor es localizado, de intensidad 8/10 y no mejora con ibuprofeno ni reposo. Niega traumatismos, previamente era sana y tiene vacunación completa. Presenta T 39,2 °C, PA 104/68 mmHg, FC 130 lpm y FR 24 rpm. Al examen se evidencia dolor óseo focal, eritema y aumento de la temperatura sobre el fémur distal izquierdo. Se toman hemocultivos. 
+¿Cuál es el microorganismo con mayor probabilidad de aislarse?
+#A. Streptococcus pyogenes
+#B. Pseudomonas aeruginosa
+#C. Staphylococcus aureus
+#D. Salmonella spp
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ5kZZAP2UlQq1vW00k-lghAUgEFkBnlefx4FFcXAb4mvs?width=2472&height=1600
+
+#2. Adolescente de 13 años consulta por dos días de enrojecimiento ocular y dolor con aumento de volumen en la rodilla derecha, sin traumatismo. Tres semanas antes había presentado diarrea no sanguinolenta, dolor abdominal y fiebre; el coprocultivo aisló C. jejuni y recibió azitromicina, con resolución completa. Los signos vitales son normales. Al examen presenta inyección conjuntival bilateral sin secreción y leve tumefacción de la rodilla derecha, con pequeño derrame y dolor a la movilización pasiva, sin calor ni eritema. ¿Cuál es el siguiente paso más adecuado en el manejo?
+#A. Realizar artrocentesis, cultivar el líquido articular e iniciar antibióticos intravenosos.
+#B. Indicar reposo absoluto, descarga de peso y valoración por ortopedia.
+#C. Administrar un AINE y brindar manejo de soporte.
+#D. Administrar prednisona y remitir a reumatología.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTwcQj9Zb8aQIiimOLYlMeTATKLsbtdsoR2Btt_uyFVwQE?width=2472&height=1600
+
+#3. Recién nacida a término de tres días, con peso de 3250 g y parto vaginal sin complicaciones, presenta desde las 36 horas de vida dificultad para alimentarse, taquipnea y cianosis con escasa respuesta al O₂ al 100 %, sin fiebre ni signos de infección. Al examen: FC 158 lpm, FR 68 rpm y SatO₂ de 81 % al aire ambiente y 84 % con oxígeno; se ausculta soplo sistólico eyectivo en foco pulmonar y segundo ruido único e intenso, con pulsos femorales simétricos. La radiografía muestra cardiomegalia y aumento de la trama vascular pulmonar. ¿Cuál es el diagnóstico más probable?
+#A. Atresia tricuspídea.
+#B. Comunicación interventricular amplia.
+#C. Transposición de las grandes arterias.
+#D. Tetralogía de Fallot.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS9NBncLtaORaLAtukQ5FBrAetZ0Xx0QbSnQTi86T5sIaQ?width=2472&height=1600
+
+#4. Adolescente de 14 años, previamente sano, consulta por disminución gradual e indolora de la agudeza visual del ojo izquierdo, sin mejoría con el parpadeo ni con los cambios de iluminación. Presenta agudeza visual de 20/20 en el ojo derecho y 20/80 en el izquierdo, que mejora a 20/25 con el agujero estenopeico. La lámpara de hendidura muestra cámara anterior clara, sin células ni flare, presión intraocular normal y fondo de ojo sin alteraciones. ¿Cuál es el diagnóstico más probable?
+#A. Uveítis anterior.
+#B. Glaucoma agudo.
+#C. Desprendimiento de retina.
+#D. Defecto refractivo.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTA7PWKxAZnQaftWX_IgR3mAUsZOGa7LSFxUOeeXcuZH6s?width=2472&height=1600
+
+#5. Adolescente de 16 años, previamente sana, consulta por sacudidas breves y repetidas de ambos miembros superiores al despertar, que ocasionalmente le hacen soltar objetos. Refiere además episodios de desconexión breve y una crisis tónico-clónica generalizada tres meses antes. El examen neurológico es normal y el EEG interictal muestra complejos generalizados de poliespigas y ondas. Ante la sospecha de epilepsia mioclónica juvenil, ¿cuál de los siguientes medicamentos debe evitarse por el riesgo de exacerbar las crisis?
+#A. Fenitoína.
+#B. Lamotrigina.
+#C. Ácido valproico.
+#D. Levetiracetam.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTNowOyTFleQ5FDlqWBw9CBAfL3zO6J0VYTpmtMNdhPPzg?width=1234&height=1600
+
+#1. Mujer de 63 años que consulta por prurito y ardor vulvar intensos de varios meses de evolución, sin mejoría con lubricantes tópicos. Refiere dolor que impide la penetración vaginal. Tiene antecedente de hipotiroidismo primario tratado con levotiroxina y diabetes mellitus tipo 1 en manejo con esquema basal-bolo. Los tamizajes para neoplasias se encuentran al día y sin hallazgos anormales. Al examen físico se observa piel vulvar delgada, seca y blanquecina, con placas, pérdida de los labios menores, retracción del capuchón del clítoris y excoriaciones bilaterales.
+¿Cuál es el diagnóstico más probable?
+#A. Síndrome genitourinario de la menopausia
+#B. Liquen plano vulvar
+#C. Liquen escleroso
+#D. Candidiasis vulvovaginal 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRVoe9Pc2OjR58dfkUT-5t9AWRLcPACvCKz3C98AjLqE7Y?width=2466&height=1602
+
+#2. Mujer de 63 años que consulta por prurito y ardor vulvar intensos de varios meses de evolución, sin mejoría con lubricantes tópicos. Refiere dolor que impide la penetración vaginal. Tiene antecedente de hipotiroidismo primario tratado con levotiroxina y diabetes mellitus tipo 1 en manejo con esquema basal-bolo. Los tamizajes para neoplasias se encuentran al día y sin hallazgos anormales. Al examen físico se observa piel vulvar delgada, seca y blanquecina, con placas, pérdida de los labios menores, retracción del capuchón del clítoris y excoriaciones bilaterales.
+¿Cuál es el tratamiento más adecuado? 
+#A. Terapia tópica con estrógenos 
+#B. Terapia antifúngica oral 
+#C. Terapia tópica con corticoides 
+#D. Crioterapia 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRVoe9Pc2OjR58dfkUT-5t9AWRLcPACvCKz3C98AjLqE7Y?width=2466&height=1602
+
+#3. Mujer de 18 años consulta por lesiones vulvares presentes desde hace tres meses, indoloras y sin prurito. Dejó de rasurarse al notar que aumentaban en número y tamaño. Tiene actividad sexual con una sola pareja y utiliza preservativo de forma constante. Al examen se observan múltiples lesiones rosadas o de color piel, que varían desde pápulas lisas y aplanadas hasta lesiones exofíticas con aspecto de coliflor. 
+¿Cuál de las siguientes es la causa más probable de estas lesiones?
+#A. VPH, genotipo 16
+#B. VPH, genotipo 45
+#C. T. pallidum
+#D. VPH, genotipo 6
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTm5Ni2dk1IRI_MmI48wE35ATvQywzWGkYm3D7X9YXFD1U?width=1234&height=1602
+
+#4. Mujer de 28 años, G2P2, consulta a control a las dos semanas de un parto por cesarea de una recién nacida femenina. Niega cualquier sintomatología. Está interesada en un método anticonceptivo ideal. Refiere que, antes de este embarazo presentaba menstruaciones progresivamente más abundantes, las cuales ocasionaban anemia ferropénica manejada con hierro oral sin adherencia. Actualmente está en lactancia materna exclusiva. El examen físico es normal.
+¿Cuál de los siguientes es el anticonceptivo que recomendaría a esta paciente?
+#A. DIU de levonorgestrel
+#B. No requiere ningún método, pues la lactancia exclusiva actúa como método anticonceptivo temporal
+#C. Anticonceptivo oral combinado
+#D. Implante subdérmico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSq-jFx_DmMR6OgJoCNZ6RlAW-KNAp9fpLvWoPAh4x_n9k?width=1236&height=1602
+
+#5. Mujer de 21 años, evaluada en consulta, quien refiere haber presentado en los últimos 2 años solo tres episodios de sangrado menstrual considerados “normales”, con múltiples episodios de manchado intermenstrual; niega otros antecedentes de interés. Refiere uso frecuente de cera para la remoción de vello en mentón, tórax y cara interna de los muslos. Al examen físico presenta IMC de 32 kg/m² y comedones abiertos y cerrados, además de pápulas inflamatorias, distribuidos en rostro y tronco superior. La LH está levemente elevada y la FSH es normal.
+¿Qué complicación puede sufrir la paciente si no se trata?
+#A. Osteoporosis
+#B. Cáncer endometrial
+#C. Cáncer de cuello uterino
+#D. Cáncer de mama
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRIk__7GlAsQ4nWN4pkW2UqAaBsYCEWVTNeQ7950njwEhs?width=2472&height=1602
+
+#1. Femenina de 74 años consulta por disnea progresiva, edema de miembros inferiores, tos productiva y fiebre desde hace 3 días. Tiene antecedente de insuficiencia cardiaca con FEVI preservada. Una radiografía de tórax evidencia un infiltrado basal derecho asociado a derrame pleural ipsilateral. Se realiza una toracocentesis: proteínas séricas 7,0 g/dL, proteínas pleurales 2,6 g/dL, LDH sérica 240 U/L y LDH pleural 110 U/L. El líquido es claro, con pH 7,43, glucosa 102 mg/dL y predominio mononuclear. ¿Cuál es el diagnostico más probable? 
+#A. Derrame paraneumónico complicado
+#B. Empiema pleural.
+#C. Derrame pleural secundario a insuficiencia cardiaca.
+#D. Derrame pleural maligno. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSghoNnyvO3TYuHgj3SMDAGAbahREGonxYNDSTrTSy0SB4?width=1236&height=1602
+
+#2. Masculino de 76 años se hospitaliza en contexto de exacerbación de EPOC e infección respiratoria presentando una movilidad marcadamente reducida al ingreso. Tiene antecedente de enfermedad renal crónica avanzada con CrCl de 18 Ml/MIN. No presenta sangrado activo, sus plaquetas se encuentran en 185.000/uL, INR de 1.1, sin antecedentes de hemorragias importantes. ¿Cuál es la estrategia más adecuada para la tromboprofilaxis?
+#A. Enoxaparina a dosis profiláctica estándar: 40 mg s.c/día
+#B. Heparina no fraccionada subcutánea
+#C. Rivaroxabán a dosis profiláctica
+#D. Únicamente compresión neumática intermitente
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSfaWsVh3uxTIyVRhyQsdCMAX8jUJJDHnL521FtpdfUZrA?width=2472&height=1602
+
+#3. Mujer de 71 años es evaluada en urgencias después de que un control rutinario mostrara un INR de 8,1. Niega sangrado, epistaxis o aparición de equimosis. Tiene antecedente de reemplazo valvular mitral con prótesis mecánica y recibe warfarina como único medicamento. Al examen físico presenta PA 124/68 mmHg, FC 78 lpm, FR 16 rpm y SatO₂ 98% al aire ambiente, sin hallazgos relevantes. Se decide suspender temporalmente la warfarina.
+¿Cuál de las siguientes es la conducta más apropiada a continuación?
+#A. Administrar concentrado de complejo protrombínico de 4 factores
+#B. Revertir la anticoagulación con andexanet alfa
+#C. Seguimiento con monitorización del INR sin intervención adicional
+#D. Administrar vitamina K por vía oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQqC8pMVXv7TZHL3MQqbgbcAXMuxi_nERTe_FK1KKiqUv8?width=2472&height=1602
+
+#4. Masculino de 68 años es llevado a urgencias por un cuadro de vértigo intenso de inicio súbito, diplopía, disartria y dificultad para la marcha, con posterior deterioro progresivo del nivel de la conciencia. Al examen físico se encuentra con somnolencia profunda, pupilas isocóricas reactivas, alteración de los movimientos oculares conjugados, disartria marcada y tetraparesia.  No presenta afasia ni desviación conjugada de la mirada hacia un hemisferio. La neuroimagen inicial no muestra hemorragia. Se sospecha compromiso del tronco encefálico con afectación de la formación reticular activadora ascendente. ¿Cuál es el síndrome neurovascular más probable?
+#A. Síndrome de la arteria cerebral media izquierda.
+#B. Síndrome de Wallenberg.
+#C. Síndrome de circulación posterior por oclusión de la arteria basilar.
+#D. Síndrome lacunar motor puro
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSZV6OkvmHjSbA8IBwNRoJXAdOJKxV4yaLtsnI6H_lhW-M?width=2472&height=1602
+
+#5. Mujer de 58 años, dedicada a la pesca, consulta por una lesión dolorosa y persistente en el labio inferior de aproximadamente 7 semanas de evolución, inicialmente descamativa y posteriormente ulcerada. Niega tabaquismo y no refiere antecedentes de importancia. Al examen presenta una lesión papular de 10 × 8 mm, queratósica y con ulceración central, ubicada en el bermellón izquierdo. No se observan lesiones en lengua ni mucosa oral y no hay adenopatías regionales palpables.
+¿Cuál de las siguientes entidades explica mejor estos hallazgos?
+#A. Estomatitis aftosa 
+#B. Carcinoma escamocelular
+#C. Carcinoma basocelular
+#D. Herpes labial
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSFY9b8FSf2TJSF6cdgm4XDAfe0iu3dRVSGDatqpg1uXsU?width=2472&height=1602
+
 #1. Juan Esteban, 8 años, previamente sano, llevado a urgencias por 24 horas de dolor escrotal izquierdo de inicio gradual, sin antecedente traumático. Al examen físico se encuentra estable, presenta testículo izquierdo en posición normal, reflejo cremastérico presente y dolor localizado predominantemente en el polo superior testicular. El signo de Prehn es positivo. No se evidencia el signo del punto azul. El uroanálisis es normal. La ecografía Doppler muestra testículos de tamaño y ecogenicidad conservados, con flujo vascular bilateral presente. Se observa una estructura ovoide de 6 mm adyacente al polo superior del testículo izquierdo, avascular, con discreto aumento del flujo periférico y engrosamiento reactivo del epidídimo. ¿Cuál es el diagnóstico y la conducta más apropiados?
 #A.  Epididimitis bacteriana aguda; iniciar cefalexina por 7–10 días.
 #B.  Torsión testicular intermitente; realizar exploración quirúrgica urgente debido a que la presencia de flujo arterial no excluye torsión.
