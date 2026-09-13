@@ -1,3 +1,217 @@
+#1. Juan Esteban, 8 años, previamente sano, llevado a urgencias por 24 horas de dolor escrotal izquierdo de inicio gradual, sin antecedente traumático. Al examen físico se encuentra estable, presenta testículo izquierdo en posición normal, reflejo cremastérico presente y dolor localizado predominantemente en el polo superior testicular. El signo de Prehn es positivo. No se evidencia el signo del punto azul. El uroanálisis es normal. La ecografía Doppler muestra testículos de tamaño y ecogenicidad conservados, con flujo vascular bilateral presente. Se observa una estructura ovoide de 6 mm adyacente al polo superior del testículo izquierdo, avascular, con discreto aumento del flujo periférico y engrosamiento reactivo del epidídimo. ¿Cuál es el diagnóstico y la conducta más apropiados?
+#A.  Epididimitis bacteriana aguda; iniciar cefalexina por 7–10 días.
+#B.  Torsión testicular intermitente; realizar exploración quirúrgica urgente debido a que la presencia de flujo arterial no excluye torsión.
+#C.  Torsión del apéndice testicular; indicar manejo conservador con analgesia/antiinflamatorio, reposo y soporte escrotal.
+#D.  Orquiepididimitis viral; indicar manejo sintomático y solicitar serología para virus de parotiditis.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQvkUudMvsHQIlI51BdNL47AU2-1SicAKRP2c09DFtpooc?width=2472&height=1600
+
+#2. Sofía, 8 meses, previamente sana, consulta por fiebre de 39°C de 24 horas de evolución, sin síntomas respiratorios y gastrointestinales. Al examen físico se encuentra activa, hidratada, con adecuada perfusión, tolera la vía oral y no se identifica foco infeccioso. Ante la sospecha de infección del tracto urinario se obtiene una muestra de orina mediante bolsa recolectora. El uroanálisis reporta esterasa leucocitaria positiva, nitritos positivos y leucocituria. ¿Cuál es la conducta más apropiada?
+#A.  Confirmar el diagnóstico de infección urinaria e iniciar antibiótico empírico, dado que la presencia simultánea de esterasa leucocitaria y nitritos positivos establece el diagnóstico.
+#B.  Solicitar urocultivo de la misma muestra obtenida mediante bolsa recolectora e iniciar tratamiento si presenta crecimiento >100.000 UFC/mL de un único microorganismo.
+#C.  Obtener una nueva muestra mediante cateterismo vesical o punción suprapúbica para realizar urocultivo antes de iniciar el tratamiento antibiótico.
+#D.  Repetir únicamente el uroanálisis mediante cateterismo vesical y solicitar urocultivo solo si persisten la esterasa leucocitaria o los nitritos positivos.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQhUCj3F_JtRI-GMbh6TG6kAbmZYg0F2_Z32OMoQA9X8Qk?width=2472&height=1600
+
+#3. Mariana, 11 años, previamente sana, consulta a urgencias por 3 semanas de fatiga, astenia, adinamia y pérdida de aproximadamente 4 kg. Su madre refiere que durante este período la ha notado con menor energía, síntomas que la familia había atribuido a la separación de sus padres ocurrida hace 2 semanas. Al interrogatorio dirigido refiere poliuria, polidipsia y nicturia. Desde hace 12 horas presenta dolor abdominal, náuseas y deterioro progresivo del estado general. Al ingreso se encuentra somnolienta pero despertable, con mucosas secas, llenado capilar de 3 segundos, FC 132 lpm y respiración profunda y rápida. Glucemia capilar: 468 mg/dL. Gases venosos: pH 7,08, HCO₃ 7 mmol/L. Cetonemia positiva. Ionograma pendiente. Luego de asegurar el ABC, establecer acceso vascular y monitorización, ¿cuál es la conducta inicial más apropiada?
+#A.  Iniciar insulina regular IV a 0,05–0,1 U/kg/h y administrar posteriormente cristaloide isotónico, dado que la interrupción temprana de la cetogénesis constituye el objetivo inicial del tratamiento.
+#B.  Administrar cristaloide isotónico 10–20 mL/kg durante 20–30 minutos, continuar la reposición hídrica calculada e iniciar la infusión de insulina aproximadamente una hora después, al obtener resultado del ionograma.
+#C.  Administrar cristaloide isotónico 10–20 mL/kg durante 20–30 minutos y, al terminar la expansión inicial, iniciar insulina regular IV a 0,1 U/kg/h mientras se esperan los resultados de los estudios de laboratorio.
+#D.  Administrar cristaloide isotónico 10–20 mL/kg y continuar únicamente con reposición hídrica hasta lograr glucemia <250 mg/dL; posteriormente iniciar insulina para corregir la cetosis residual.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRn-ZPBW5DCT4c7VIb0bv0cAbARLeg22wYFQslJCsbO11U?width=2472&height=1600
+
+#4. Luciana, 7 años y 3 meses, es llevada a consulta porque desde hace aproximadamente 6 meses su madre ha notado crecimiento progresivo de las mamas. En los últimos 3 meses ha presentado además aparición de vello púbico y olor axilar. Niega cefalea, alteraciones visuales, convulsiones, secreción vaginal o sangrado genital. No recibe medicamentos y niegan exposición conocida a estrógenos exógenos. Al revisar la curva de crecimiento se evidencia que pasó del percentil 50 al 75 de talla durante el último año, con velocidad de crecimiento de 8,5 cm/año. Al examen presenta mamas Tanner III y vello púbico Tanner II, sin manchas café con leche ni hallazgos neurológicos anormales. La edad ósea es de 9 años. ¿Cuál es la conducta más apropiada?
+#A.  Considerar telarquia prematura aislada y realizar seguimiento clínico cada 4–6 meses, ya que entre los 7 y 8 años se recomienda observación antes de realizar estudios hormonales.
+#B.  Considerar adrenarquia prematura y solicitar únicamente 17-hidroxiprogesterona y sulfato de dehidroepiandrosterona, dado que presenta vello púbico y olor axilar antes de los 8 años.
+#C.  Sospechar pubertad precoz central e iniciar la evaluación hormonal con LH basal mediante ensayo ultrasensible; si esta es baja pese a persistir alta sospecha clínica, considerar posteriormente una prueba de estimulación con GnRH o un análogo de GnRH.
+#D.  Solicitar prueba de estimulación con GnRH o un análogo de GnRH como estudio hormonal inicial, junto con resonancia magnética cerebral, debido a que todo desarrollo puberal progresivo antes de los 8 años requiere descartar una lesión del sistema nervioso central.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQuBf60LedPQJmzyAILJZwwAQRbsrU2IefJft8xNc7QffA?width=2472&height=1600
+
+#5. Emiliano, 4 años, consulta por lesiones pruriginosas recurrentes desde los 8 meses de edad. Su madre refiere exacerbaciones frecuentes, principalmente en pliegues antecubitales y poplíteos. Durante la última semana presenta mayor prurito nocturno y eritema, sin fiebre, secreción, costras melicéricas ni otros síntomas. Al examen se observan placas eritematosas, xeróticas y excoriadas en pliegues antecubitales y poplíteos, que comprometen aproximadamente el 6% de la superficie corporal. En la cara presenta únicamente xerosis leve. La madre aplica crema hidratante una vez al día, pero evita los corticoides tópicos porque le preocupa que “adelgacen la piel”. ¿Cuál es la conducta más apropiada para el manejo del brote actual?
+#A.  Intensificar el uso de emolientes varias veces al día y evitar inicialmente los corticoides tópicos, reservándolos para lesiones que no mejoren después de 1–2 semanas de hidratación intensiva.
+#B.  Indicar un corticoide tópico de potencia apropiada para las áreas afectadas durante el brote, asociado a uso regular y abundante de emolientes, explicando a la familia que el riesgo de efectos adversos es bajo cuando se utiliza correctamente.
+#C.  Iniciar tacrolimus tópico como primera elección en todas las áreas afectadas, dado que permite controlar la inflamación sin el riesgo de atrofia cutánea asociado a los corticoides.
+#D.  Indicar antihistamínico oral sedante en la noche como tratamiento principal del brote y continuar únicamente emolientes durante el día, dado que el control del prurito interrumpe el ciclo prurito-rascado.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSIbjZ7tUl-Tb4GvI78NVNAAQGCgujM3gG8KQ2TkvN455E?width=2472&height=1600
+
+#1. Femenina de 74 años es llevada a urgencias al presentar un cuadro de pérdida transitoria del estado de conciencia mientras se encontraba haciendo una fila en el banco. Previo al episodio refiere sudoración, visión borrosa y mareo.  Pierde la conciencia durante 30 segundos durante el cual presenta un periodo de rigidez y sacudidas simétricas. Tiene recuperación rápida del estado basal. Signos vitales: PA de 136/76 mmHg en decúbito y 130/72 mmHg tras 3 minutos de bipedestación, FC de 72 lpm, FR de 18 rpm y SatO2 del 98%. El examen físico y electrocardiograma es normal. Se determina un puntaje de Sheldon de (-5) y EGSYS de (-2). 
+¿Cuál es el diagnostico más probable? 
+#A. Crisis tónico clónica generalizada.
+#B. Síncope de origen cardiogénico.
+#C. Síncope por hipotensión ortostática. 
+#D. Síncope vasovagal. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRJgSQqUTONRLkbFQvWqWz8AfyqH98miJXxkcRoRcfQ9wU?width=1236&height=1600
+
+#2. Masculino de 68 años es llevado a urgencias por deterioro progresivo de su nivel de conciencia. Al examen físico el paciente permanece con los ojos cerrados, no responde al llamado verbal ni a órdenes simples. Ante un estímulo doloroso intenso abre brevemente los ojos, emite sonidos incomprensibles y retira la extremidad estimulada. Al suspender el estímulo vuelve a quedar sin respuesta. ¿Cuál es el nivel de conciencia de este paciente?
+#A. Alerta.
+#B. Somnolencia.
+#C. Estupor.
+#D. Coma.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ6tM6yW-dAT69NGGea0144AXAQpRfla2UK-PRPmWZObGY?width=2472&height=1600
+
+#3. Femenina de 64 años ingreso a UCI por shock séptico secundario a pielonefritis. En urgencias recibió 1000 mL de cristaloides y se inició noradrenalina para mantener una PAM de 65 mmHg. Al reevaluarla presenta PA de 85/60 mmHg, FC de 104 lpm y un llenado capilar de 5 segundos. Se realiza una prueba dinámica de respuesta a fluidos la cual resulta positiva. Según ANDROMEDA -SHOCK 2 ¿Cuál es la conducta más adecuada?
+#A. Aumentar la dosis de noradrenalina hasta alcanzar una PAM de 80 mmHg.
+#B. Administrar un reto de 500 mL de líquidos en 30 minutos y reevaluar el llenado capilar.
+#C. Iniciar dobutamina a 5 µg/kg/min.
+#D. Realizar un ecocardiograma antes de cualquier intervención.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQvRsi8QSx3T4GPTaz2t5EfAfmAXrA9vuPBH9v1f4NDLXU?width=1236&height=1600
+
+#4. Masculino de 68 años consulta para control ambulatorio. Tiene antecedentes de diabetes tipo 2, hipertensión y enfermedad renal crónica, en tratamiento con metformina, empagliflozina y losartán. La empagliflozina fue iniciada 18 meses antes, cuando su TFG era de 34 mL/min/1,73 m². Actualmente se encuentra clínicamente estable, sin vómitos, diarrea, hipotensión ni datos de lesión renal aguda. Los laboratorios muestran creatinina de 3,2 mg/dL, TFG estimada de 18 mL/min/1,73 m², potasio de 4,7 mEq/L y HbA1c de 7,4%. ¿Qué modificaciones deben realizarse en el tratamiento farmacológico?
+#A. Suspender metformina y empagliflozina.
+#B. Continuar metformina y suspender empagliflozina.
+#C. Suspender metformina y continuar empagliflozina.
+#D. Continuar ambos medicamentos sin modificaciones.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQYA_HO_2d9Q7rKHfbkNnq0Afvq8sAFBCPgcqTM0WW_W8M?width=1236&height=1600
+
+#5. Masculino de 67 años consulta con disnea progresiva de esfuerzo, ortopnea y edema de miembros inferiores de 3 semanas de evolución. Tiene antecedente de hipertensión y enfermedad coronaria. Sus signos vitales son normales. Al examen físico hay evidencia de ingurgitación yugular, crepitantes pulmonares bibasales y edema bilateral de miembros inferiores con fóvea. Se realiza un ecocardiograma que muestra dilatación ventricular izquierda con FEVI de 46%. Según la Sociedad Europea de Cardiología en su guía 2026. ¿Cómo se debe clasificar la insuficiencia cardiaca de este paciente?
+#A. Insuficiencia cardiaca con fracción de eyección reducida.
+#B. Insuficiencia cardiaca con fracción de eyección preservada.
+#C. Insuficiencia cardiaca con fracción de eyección levemente reducida.
+#D. Insuficiencia cardiaca con fracción de eyección mejorada.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTLD17gZE6UTIcFmQvxhPwNAZYEmAUue7WfKdrZVC-UIwU?width=1236&height=1600
+
+#1. Femenina de 43 años, previamente sana, consulta por sensación de plenitud ótica e hipoacusia del oído derecho de 2 días de evolución. Semanas atrás presentó un cuadro gripal que resolvió por completo. Al examen se encuentra en buen estado general, con otoscopia sin alteraciones. La prueba de Rinne es positiva bilateralmente y Weber lateraliza hacia el oído izquierdo. La audiometría no muestra brecha aéreo-ósea y evidencia disminución auditiva del oído derecho en más de 3 frecuencias.
+¿Cuál es el diagnóstico más probable?
+#A. Hipoacusia conductiva derecha 
+#B. Enfermedad de Ménière 
+#C. Hipoacusia neurosensorial súbita derecha
+#D. Hipoacusia mixta
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSLjjOCJd20Toq5GUPrYNZRAVsOXmPgZI63oQ8WaH3YqJg?width=1236&height=1600
+
+#2. Femenina de 43 años, previamente sana, consulta por sensación de plenitud ótica e hipoacusia del oído derecho de 2 días de evolución. Semanas atrás presentó un cuadro gripal que resolvió por completo. Al examen se encuentra en buen estado general, con otoscopia sin alteraciones. La prueba de Rinne es positiva bilateralmente y Weber lateraliza hacia el oído izquierdo. La audiometría no muestra brecha aéreo-ósea y evidencia disminución auditiva del oído derecho en más de 3 frecuencias.
+¿Cuál es la conducta y/o tratamiento indicado para este caso?
+#A. Corticoides sistémicos en ciclo corto y resonancia magnética cerebral contrastada
+#B. Esteroides intratimpánicos y resonancia magnética cerebral simple
+#C. TAC simple de oído
+#D. Dieta baja en sodio, limitar alcohol y cafeína, e iniciar tiazida más supresor vestibular
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSLjjOCJd20Toq5GUPrYNZRAVsOXmPgZI63oQ8WaH3YqJg?width=1236&height=1600
+
+#3. Hombre de 29 años consulta por dos días de dolor progresivo en la región posterior del talón izquierdo, de tipo ardor, que empeora al caminar y mejora con el reposo. Refiere caminar aproximadamente 4 km al día y niega traumatismo. Al examen presenta dolor localizado 4 cm por encima del calcáneo, sin edema ni eritema; la dorsiflexión y flexión plantar están conservadas y el signo de Thompson es negativo. ¿Cuál es el diagnóstico más probable?
+#A. Entesitis
+#B. Tendinopatía aquílea
+#C. Bursitis calcánea subcutánea
+#D. Enfermedad de Sever
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTx2hr6tK7pTIxt05nhCkdsAdqHtrS2Bwis6fEj_8I_vhw?width=2470&height=1600
+
+#4. Hombre de 38 años consulta por aumento de volumen en el codo derecho de una semana de evolución, con molestia leve. Desde hace varias semanas realiza ejercicios intensos que incluyen flexiones y levantamiento de pesas. Niega trauma o fiebre. Al examen presenta una tumefacción focal y fluctuante de 3 cm sobre el olécranon, levemente dolorosa, sin calor, eritema ni lesiones cutáneas, con movilidad articular conservada. ¿Cuál es la conducta más apropiada?
+#A. Inyección intraarticular con corticoides
+#B. Hemograma y artrocentesis del codo 
+#C. Radiografía del codo con proyecciones especificas 
+#D. Vendaje compresivo, terapia local con hielo y analgesia 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQUCHw8MmbPQowqLI92LFDYAbOw8TWHRXWt3BTgPNDpS0g?width=2470&height=1600
+
+#5. Escolar de 12 años es valorada tras una caída durante una actividad deportiva. En el estudio radiográfico del hombro izquierdo se identifica, como hallazgo incidental, una lesión radiolúcida bien delimitada, con un fino borde esclerótico en la metáfisis proximal del húmero, sin evidencia de fractura. Niega dolor previo, aumento de volumen en la zona o síntomas constitucionales. 
+¿Cuál es el diagnóstico más probable?
+#A. Tumor de células gigantes
+#B. Osteosarcoma
+#C. Quiste óseo unicameral
+#D. Osteoma osteoide
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTNQrJe8GokRJKV8LJc3t25ASb6Js5GbDMQfKo2dMNHgUo?width=2470&height=1600
+
+#1. Mujer de 69 años consulta por historial de más de un año de dolor y rigidez progresivos en las articulaciones interfalángicas de ambas manos, asociado a lumbalgia y rigidez matutina que suele durar entre 30 y 40 minutos. Tiene antecedente de psoriasis de larga evolución. Al examen presenta pequeñas placas psoriásicas en cuero cabelludo y región lumbar, tumefacción de varias articulaciones interfalángicas distales y dolor a la palpación de algunas interfalángicas proximales. La prueba de Schober modificada evidencia limitación de la flexión lumbar. Labs: VSG 21 mm/h. 
+¿Cuál de las siguientes opciones corresponde al estudio inicial más apropiado en esta paciente?
+#A. Factor reumatoide y anticuerpos anti-CCP
+#B. Gammagrafía ósea
+#C. Resonancia magnética de articulaciones sacroilíacas
+#D. Radiografía simple de manos y sacroilíaca 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQDATWIh3prTZNVuAM5uoihAciUFK-1OyV3jWm5OkMu6bU?width=2470&height=1600
+
+#2. Varón de 61 años consulta en urgencias por fiebre alta de un día de evolución asociada a dolor y tumefacción de la rodilla izquierda. Tiene antecedente de artrosis y se sometió a artroplastia total de izquierda derecha hace 2 meses y medio. Signos vitales: PA 130/71 mmHg, FC 89 lpm, FR 17 rpm y T° 38.8 °C. Se evidencia una cicatriz quirúrgica vertical, bien cicatrizada, en la cara anterior de la rodilla izquierda, la cual presenta tumefacción, calor, dolor a la palpación, fluctuación y eritema. La movilización pasiva genera dolor. Labs: Hb 12.4 g/dL, leucocitos 14.200 (N: 81%), PCR 10 mg/dL.
+¿Cuál de las siguientes es la causa más probable de su cuadro clínico?
+#A. S. epidermidis
+#B. E. faecalis
+#C. Cutibacterium spp
+#D. S. aureus
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQIs4VrIYiUSJ5KzxD90YQKAUmtUgg8XAk2mxpexRX2wo0?width=1236&height=1600
+
+#3. Mujer de 42 años, previamente sana, consulta por un exantema descamativo de 1 semana de evolución, asociado a febrícula y mialgias. Al examen presenta un exantema maculopapular difuso, simétrico y no pruriginoso que compromete el tronco y las extremidades, incluidas palmas y plantas. No se evidencian linfadenopatías. 
+¿Cuál de las siguientes pruebas diagnósticas iniciales es la más apropiada en esta paciente?
+#A. Prueba treponémica
+#B. Prueba de anticuerpos heterófilos
+#C. Hemocultivos y ecocardiograma TT
+#D. Raspado cutáneo para estudio micológico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQrS2gIv1CrSaCWjAHP2syQAY6ETxaszIaWsCcOsbL09TQ?width=2470&height=1600
+
+#4. Mujer de 39 años consulta por lesiones cutáneas progresivas en ambas piernas, asociadas a hiperhidrosis, pérdida de peso e irritabilidad. Tiene antecedente de diabetes tipo 2, con mala adherencia al tratamiento farmacológico. Al examen presenta FC 108/min y PA 116/72 mmHg. En las regiones pretibiales se observan placas bilaterales, extensas, eritematosas e induradas, de consistencia firme, con superficie irregular y engrosamiento cutáneo, signo de Godet negativo. 
+¿Cuál de los siguientes diagnósticos explica mejor los hallazgos clínicos de este paciente?
+#A. Vasculitis crioglobulinémica
+#B. Necrobiosis lipoidica 
+#C. Acromegalia
+#D. Enfermedad de Graves
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQgpwmeur4fSYFpuLkQH3SkAX_NjR4LJdyRrg9VfuvrUPk?width=1232&height=1600
+
+#5. Varón de 21 años que consulta preocupado porque su padre falleció súbitamente a los 47 años, y el estudio post mortem evidenció una miocardiopatía hipertrófica. Refiere sentirse bien, ha gozado siempre de buena salud y mantiene un estilo de vida saludable, con alimentación balanceada y ejercicios de fuerza semanales. Niega consumo de sustancias, alcohol o medicamentos. Examen físico normal. Perfil metabólico normal. EKG: ritmo sinusal. Ante el antecedente paterno de muerte súbita. 
+¿Cuál sería la conducta más apropiada con este paciente asintomático?
+#A. Indicar resonancia magnética cardíaca de tamizaje
+#B. Debe realizarse una ecocardiografía TT de tamizaje
+#C. Requiere valoración por médico genetista
+#D. No necesita estudios adicionales por estar asintomático
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ9mnGAp8P8TpmpmF3Le2j5AZxaIq7dAkoU3TBRAMljV0o?width=2470&height=1600
+
+#1. Varón de 51 años acude a consulta de prevención primaria. Está asintomático, se siente bien y realiza ejercicio 4 veces por semana. Fuma aproximadamente 1 paquete de cigarrillos al día. Sin antecedentes patológicos y familiares de interés. No toma suplementos. El examen físico y los signos vitales son normales; IMC 27 kg/m². Laboratorios: CT 168 mg/dL, LDL 82 mg/dL, HDL 62 mg/dL, triglicéridos 104 mg/dL, HbA1c 5,2% y TFG estimada 96 mL/min. 
+¿Cuál es la mejor estrategia para evaluar su riesgo cardiovascular?
+#A. Score de calcio coronario
+#B. Calculadora PREVENT 
+#C. Proteina C reactiva ultrasensible 
+#D. No se requieren evaluaciones adicionales 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQkGgZeoJMQQ6fPqMzrXCUZAUS6BQ8xIJr4klCR_XKmBUk?width=2470&height=1600
+
+#2. Mujer de 53 años con historial de diabetes tipo 2 presenta episodios de hiperglucemia pese a tratamiento con metformina, semaglutide y dapaglifozina a dosis máximas, además de insulina glargina 18 U al acostarse. Tiene hipertensión en manejo con valsartan- amlodipino. IMC 30 kg/m² y HbA1c 7,3%. En la monitorización continua presenta glucemias nocturnas y preprandiales de 85–110 mg/dL, y valores 1–2 horas posprandiales de 145 mg/dL tras el desayuno, 155 mg/dL tras el almuerzo y 192 mg/dL tras la cena.
+¿Cuál es la estrategia terapéutica más adecuada a continuación?
+#A. Administrar glargina en horario matutino
+#B. Añadir insulina lispro antes de la cena
+#C. Incrementar la dosis de insulina basal un 20%
+#D. Añadir una dosis correctiva de lispro posterior a la cena
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTHPwWeiFxKS6QICfBfLud6AdESsPClXokGzmqLM3fK6wM?width=1234&height=1600
+
+#3. Masculino de 29 años es llevado a urgencias por cefalea intensa, vómitos y vértigo de una semana de evolución, sin mejoría con el tratamiento indicado previamente. Refiere un episodio reciente de sinusitis parcialmente tratada con antibióticos obtenidos en una farmacia. La TAC de cráneo simple y contrastada muestra un absceso intracerebral frontal con marcado edema vasogénico.
+¿Cuál es la mejor opción para tratar el edema?
+#A. Manitol
+#B. Dexametasona
+#C. Solución salina hipertónica
+#D. Acetazolamida
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTTj17mCJlcRI2r2cnm2wDrAXlQUkNawkeU2kc73lbDYes?width=2470&height=1600
+
+#4. Femenina de 46 años, evaluada en consulta un mes después de su último episodio de urolitiasis sintomática; ha expulsado cuatro cálculos renales en los últimos cuatro años, sin análisis previo. Tiene antecedente de hipertensión en manejo con losartán y amlodipino. Examen físico sin hallazgos relevantes. La uroTAC muestra múltiples cálculos caliciales bilaterales no obstructivos de 2–4 mm, sin otras alteraciones. El perfil metabólico en sangre es normal. La orina de 24 horas evidencia pH 6,5 (VR: 0,8–6,2), volumen urinario 2,5 L (VR: ≥2–2,5 L), sodio 102 mEq (VR: 50–150 mEq), calcio 335 mg (VR: <200 mg), fósforo 1 g (VR: 0,6–1,2 g), ácido úrico 0,35 g (VR: <0,75 g), oxalato 28 mg (VR: 20–40 mg), citrato 650 mg (VR: >550 mg) y creatinina 1,2 g (VR: 1,0–1,6 g).
+¿Cuál es la estrategia más adecuada para prevenir nuevas recurrencias de nefrolitiasis?
+#A. Alcalinización urinaria con citrato de potasio
+#B. Iniciar clortalidona
+#C. Limitar la ingesta de proteínas
+#D. Litotricia y colocación bilateral de catéter doble J
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRD91alEJUcSIyjDYyeB6ovAY-x32zoxerIHwyfZrOCzcc?width=1236&height=1600
+
+#5. Varón de 47 años acude a consulta rutinaria. Está asintomático y refiere antecedente familiar de cáncer de próstata en su padre. El examen físico es normal. Pregunta si, por su edad y antecedente familiar, debe iniciar algún estudio de detección temprana.
+¿Cuál sería la respuesta más adecuada?
+#A. Sí, debe iniciar tamizaje en este momento mediante tacto rectal y medición del PSA.
+#B. No, debe esperar hasta cumplir los 50 años según las recomendaciones actuales.
+#C. Sí, debe iniciar tamizaje únicamente mediante tacto rectal.
+#D. Sí, debe iniciar tamizaje mediante medición del PSA, sin necesidad de tacto rectal.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRcjR17wzkCSZ-XX5lRuYSFAdd_Wr39FPMSJJyWfoGruuA?width=1236&height=1600
+
 #1. Lucas, 7 años y 24 kg, sin antecedente de epilepsia, presenta una crisis tónico clónica generalizada de 35 minutos. Durante el traslado recibió midazolam intranasal 5 mg; al ingreso, aún convulsionando, se administró lorazepam IV 2,4 mg y posteriormente levetiracetam IV 1.440 mg. La glucemia es normal. Persiste con actividad tónico clónica, hipoxemia y pérdida de los reflejos protectores, por lo que se intuba utilizando rocuronio. Tras la relajación muscular desaparecen los movimientos, pero Mateo continúa inconsciente y no se dispone inmediatamente de electroencefalograma. ¿Cuál es la conducta más adecuada? 
 #A. Administrar una tercera dosis de lorazepam y reevaluar la respuesta clínica
 #B. Iniciar fosfenitoína IV y esperar su efecto antes de escalar el tratamiento
