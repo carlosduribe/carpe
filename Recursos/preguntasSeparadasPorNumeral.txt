@@ -1,3 +1,215 @@
+#1. Samuel, 3 años, es valorado antes de una adenoamigdalectomía electiva. El TTPa es de 58 segundos y, al repetirlo con una nueva muestra, persiste en 55 segundos; el tiempo de protrombina, fibrinógeno y recuento plaquetario son normales. No ha presentado epistaxis, equimosis espontáneas ni sangrado excesivo con vacunas, aunque nunca ha sido sometido a cirugía. Su madre refiere menstruaciones abundantes y un tío materno tuvo sangrado prolongado después de una extracción dental. Samuel presentó una infección respiratoria viral tres semanas atrás. 
+¿Cuál es la conducta inicial más adecuada?
+#A. Autorizar la cirugía, pues la ausencia de manifestaciones hemorrágicas y el tiempo de protrombina normal descartan una coagulopatía clínicamente relevante.
+#B. Realizar una prueba de mezcla para orientar entre una deficiencia de factores y la presencia de un inhibidor.
+#C. Solicitar exclusivamente antígeno y actividad del factor de von Willebrand, porque el antecedente materno establece este diagnóstico como la única explicación probable.
+#D. Administrar vitamina K y repetir el TTPa antes del procedimiento, debido a que su deficiencia puede prolongar selectivamente la vía intrínseca.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS09rbF4B-cQrqs21w4-bhHAQqfM-8W_bvxmpurScbG-kM?width=2470&height=1600
+
+#2. Luciana, de 4 años y 8 meses, llegó recientemente a Colombia. Presenta un carné legible en el que únicamente figura una dosis monovalente contra hepatitis B, administrada durante las primeras 24 horas de vida. No recibió pentavalente ni otras vacunas durante la infancia. Está sana, no tiene inmunosupresión y acude para iniciar una puesta al día integral de su esquema. ¿Cuál es la conducta más adecuada respecto al componente contra hepatitis B? 
+#A. No tener en cuenta la dosis neonatal y administrar una dosis de pentavalente seguida de dos dosis monovalentes contra hepatitis B, con intervalos de cuatro semanas.
+#B. Contabilizar la dosis neonatal, administrar una dosis de pentavalente y completar con una dosis monovalente contra hepatitis B al menos cuatro semanas después.
+#C. Contabilizar la dosis neonatal y administrar dos dosis monovalentes contra hepatitis B, porque la pentavalente está contraindicada después de los 23 meses.
+#D. Contabilizar la dosis neonatal, administrar una dosis de pentavalente y considerar completo el esquema de dos dosis contra hepatitis B.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRIgDj1GwqwS40CuhYasdtSAeNVvHk_MROcsGd303VhauI?width=2470&height=1600
+
+#3. Valentina, 12 años, tiene diabetes tipo 1 y utiliza una bomba de insulina. Consulta por náuseas, dolor abdominal y dos episodios de vómito. Su glucemia capilar es de 198 mg/dL. Respecto a la medición de cuerpos cetónicos, ¿cuál es la conducta más adecuada? 
+#A. No medirlos, porque la glucemia es inferior a 250 mg/dL.
+#B. Medirlos inmediatamente, preferiblemente mediante β-hidroxibutirato en sangre capilar, porque los vómitos pueden indicar cetosis aun sin hiperglucemia marcada.
+#C. Medirlos exclusivamente en orina, porque este método detecta más tempranamente la cetosis.
+#D. Suspender la administración de insulina hasta que tolere nuevamente la vía oral.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQmE3WJUNmETJfdglobzwknAZKWkNfy6rRAqudv-F4yQ9U?width=2470&height=1600
+
+#4. Mateo, 24 días, nacido a término y previamente sano, consulta por temperatura objetiva de 38,2°C de seis horas de evolución, sin mejoría con antipirético. No presenta síntomas asociados. Se encuentra reactivo, bien perfundido, sin dificultad respiratoria y sin foco infeccioso al examen físico. El uroanálisis es normal, el recuento absoluto de neutrófilos es de 3.600, PCR 8 mg/L y la procalcitonina de 0,82 ng/mL. ¿Cuál es la conducta más adecuada?
+#A. Dar egreso con vigilancia domiciliaria, porque el uroanálisis y la mayoría de los marcadores inflamatorios son normales.
+#B. Tomar hemocultivos, mantenerlo en observación y realizar punción lumbar únicamente si presenta deterioro clínico.
+#C. Tomar hemocultivos, punción lumbar, iniciar antibioticoterapia parenteral y hospitalizarlo.
+#D. Iniciar ceftriaxona parenteral sin realizar punción lumbar y continuar seguimiento ambulatorio en 24 horas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSHBm90eROOS5DQh0H6tDWcAW64J-SRaxKjb-P9TCvvHcs?width=1236&height=1600
+
+#5. Luciana, 7 años, presentó febrícula, rinorrea y malestar general durante tres días, síntomas que resolvieron espontáneamente. Dos días después desarrolla eritema intenso en ambas mejillas, con palidez alrededor de la boca, seguido de un exantema reticulado en el tronco y las extremidades que se acentúa después del baño. Se encuentra afebril y en buen estado general. Su profesora tiene 10 semanas de gestación. ¿Cuál es la conducta más adecuada?
+#A. Diagnosticar rubéola, excluirla de la escuela durante siete días desde la aparición del exantema y solicitar serología a la profesora.
+#B. Diagnosticar eritema infeccioso, indicar manejo sintomático y permitir el regreso a la escuela si se encuentra clínicamente bien; la profesora debe consultar para evaluar la exposición.
+#C. Diagnosticar escarlatina e iniciar penicilina, permitiendo el regreso a la escuela después de completar 24 horas de tratamiento.
+#D. Diagnosticar eritema infeccioso y mantenerla aislada hasta la desaparición completa del exantema, porque esta corresponde a la fase de mayor contagio.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSRWe8eOVz2RZE9_TmAvlGLAQfEuKgXxaZkTQnoKup2nVA?width=2468&height=1600
+
+#1. Varón de 18 años es traído a urgencias por fiebre alta. Hace dos semanas presentó rinorrea, odinofagia y tos. Desde hace dos días tiene fiebre y dolor retroocular progresivo irradiado a la región frontal derecha. Esta mañana presentó tres episodios de vómito al despertar. Al ingreso: T 39,5 °C, PA 130/89 mmHg, FC 110 lpm y FR 23 rpm. Se encuentra somnoliento. Presenta abundante rinorrea de color verdoso por la fosa nasal derecha, dolor a la palpación frontal ipsilateral y drenaje purulento por la pared posterior de la orofaringe. El examen neurológico no evidencia déficits focales. Se toman hemocultivos. 
+¿Cuál es el siguiente paso más apropiado en el manejo?
+#A. Antibióticos IV y punción lumbar 
+#B. Antibióticos IV y TAC simple de cráneo 
+#C. Amoxicilina–clavulanato oral y TAC simple de senos paranasales
+#D. Obtener cultivo de secreción nasofaríngea e iniciar amoxicilina–clavulanato oral 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR92OBqE_z1R6CNQTZD1GTHAXAdITvPTAxb7FT4FYwlRNI?width=2468&height=1600
+
+#2. Mujer de 49 años consulta por una úlcera en la pierna derecha. Hace una semana sufrió un pequeño rasguño con una rama mientras realizaba labores de jardinería y, varios días después, aparecieron pápulas dolorosas en el sitio del traumatismo. Las lesiones aumentaron rápidamente de tamaño y se ulceraron, con empeoramiento del dolor y aparición de secreción. La úlcera continuó extendiéndose a pesar del uso de antibióticos y corticoides tópicos. Tiene antecedente de artritis reumatoide en manejo con metotrexato. Al examen físico presenta una úlcera dolorosa y expansiva, con base purulenta y fibrinosa y borde irregular violáceo.
+¿Cuál es el diagnóstico más probable de esta lesión?
+#A. Ectima gangrenoso
+#B.  Ulcera venosa
+#C. Pioderma gangrenoso 
+#D. Esporotricosis 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQuhvPxqGY_RIFQXQeWHID_AZDYSIDph5o_K8LXgrEXGb4?width=2468&height=1600
+
+#3. Varón de 31 años, sin antecedentes de interés, consulta por lesiones pruriginosas en la espalda y el muslo. La erupción comenzó como una única placa ovalada en la espalda que aumentó lentamente de tamaño, seguida de múltiples lesiones en la cara lateral del muslo. Tiene vida sexual activa y utiliza preservativo regularmente. Al examen físico presenta múltiples máculas eritematosas de 0,5-1 cm, con descamación mínima, distribuidas la espalda y el muslo siguiendo las líneas de tensión cutánea, además de una placa eritematosa descamativa de 4 cm en la parte superior de la espalda. De resto, el examen físico es normal. 
+¿Cuál es la conducta más adecuada en este paciente?
+#A. Manejo sintomático con antihistamínico oral y observación
+#B. Solicitar una prueba treponémica 
+#C. Iniciar terbinafina tópica 
+#D. Realizar biopsia cutánea de la lesión más grande 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS7uL1TMH0bQ7k6llx-mwLWAfkseI1P-SCrxwAKHX-4zZ0?width=1234&height=1600
+
+#4. Varón de 47 años, sin antecedentes patológicos de interés, consulta por una erupción intensamente pruriginosa localizada en el hipogastrio, de varios años de evolución, con exacerbaciones y remisiones, aunque permanece visible la mayor parte del tiempo. La lesión reaparece siempre en el mismo sitio, no se ha extendido y es sometida a rascado continuo. Refiere que en la farmacia le recomendaron hidrocortisona, la cual genera alivio temporal. Al examen físico presenta una placa única hiperpigmentada, liquenificada y descamativa en la región media inferior del abdomen.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Psoriasis
+#B. Dermatitis alérgica de contacto
+#C. Tiña corporal
+#D. Dermatitis atópica
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQmEnlZ-lPYR6aVSiQAB0CfAZrxja_xwWvEwt1_ckIDIGw?width=2468&height=1600
+
+#5. Varón de 47 años, sin antecedentes patológicos de interés, consulta por una erupción intensamente pruriginosa localizada en el hipogastrio, de varios años de evolución, con exacerbaciones y remisiones, aunque permanece visible la mayor parte del tiempo. La lesión reaparece siempre en el mismo sitio, no se ha extendido y es sometida a rascado continuo. Refiere que en la farmacia le recomendaron hidrocortisona, la cual genera alivio temporal. Al examen físico presenta una placa única hiperpigmentada, liquenificada y descamativa en la región media inferior del abdomen.
+Con base el anterior diagnostico, ¿Cuál es el tratamiento más apropiado para este paciente?
+#A. Corticoide oral 
+#B. Ungüento de clobetasol
+#C. Terapia biológica con infliximab
+#D. Ketoconazol tópico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQmEnlZ-lPYR6aVSiQAB0CfAZrxja_xwWvEwt1_ckIDIGw?width=2468&height=1600
+
+#1. Lactante de 5 meses, nacido a término, con crecimiento adecuado según curvas OMS. Recibe lactancia materna exclusiva desde el nacimiento. No presenta factores de riesgo nutricional. Durante el control de crecimiento y desarrollo, su madre consulta por el inicio de la alimentación complementaria, ya que ha escuchado que puede iniciarse entre los 4 y 6 meses. Expresa preocupación por el riesgo de desnutrición si espera hasta los 6 meses. Según las recomendaciones actuales, ¿cuál es la conducta más adecuada?
+#A. Mantener lactancia materna exclusiva hasta los 6 meses y brindar consejería.
+#B. Iniciar alimentación complementaria de inmediato, ya que se encuentra dentro de la ventana de 4–6 meses.
+#C. Iniciar alimentación complementaria por antecedente familiar de inicio temprano.
+#D. Iniciar alimentación complementaria solo si presenta signos de preparación neuromotora.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRTzqldBZXVTJbExdu_BYQFAXlZ1fMcqEUkM-lMEmiG-PA?width=2468&height=1600
+
+#2. Escalar de 7 años es llevado a consulta por sus cuidadores debido a una cojera progresiva que ha empeorado en los últimos dos meses. El dolor se localiza en la cadera derecha y se acentúa con la actividad física, especialmente al correr. Sus cuidadores refieren que, unas semanas antes del inicio del dolor, presentó un resfriado común con congestión nasal y tos leve. En la exploración física se evidencia marcha en Trendelenburg. Presenta limitación para la rotación interna y externa de la cadera afectada. Los signos vitales y los exámenes de laboratorio son normales. Se encuentra pendiente el reporte de la radiografía AP de pelvis y lateral de cadera derecha.
+¿Cuál sería el diagnóstico más probable?
+#A. Sinovitis transitoria
+#B. Artritis séptica de cadera 
+#C. Enfermedad de Legg-Calvé-Perthes
+#D. Deslizamiento epifisario capital femoral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQJ0FqlOaoqQ6dr0LRhNf8yASs-qk4_v_97m7w1-UXhxBA?width=2468&height=1600
+
+#3. Niño de 8 años consulta por debilidad progresiva en las extremidades inferiores de 48 horas de evolución y dificultad para caminar. Una semana antes presentó un episodio de diarrea autolimitada. Al examen se encuentra alerta, con debilidad simétrica ascendente, reflejos osteotendinosos abolidos y sensibilidad conservada, sin compromiso de pares craneales ni alteraciones esfinterianas. ¿Cuál es el diagnóstico más probable?
+#A. Botulismo
+#B. Síndrome de Guillain-Barré
+#C. Mielitis transversa
+#D. Miastenia gravis
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSAGWuGhWXgSJkYDTXP_l7nAbeBnP6kFIhGO9v6jqfTWUY?width=2468&height=1600
+
+#4. Lactante de 8 semanas acude a control de crecimiento y desarrollo. Nació a término, sin antecedentes perinatales relevantes, y recibió las vacunas BCG y contra la hepatitis B al nacer. La madre pregunta qué vacunas le corresponden en esta consulta. Según el esquema nacional vigente, ¿cuál es la conducta correcta?
+#A. Aplicar únicamente pentavalente y polio.
+#B. Esperar hasta los 3 meses para iniciar el esquema.
+#C. Aplicar pentavalente, polio, rotavirus y neumococo.
+#D. Aplicar pentavalente, polio y neumococo; administrar rotavirus a los 3 meses.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSd4DTUimfSRJAwK9cElQXYAUlWQQoX84iy17mjqaY-WOE?width=1236&height=1600
+
+#5. Lactante de ocho meses, producto de embarazo y parto sin complicaciones, con crecimiento adecuado y sin antecedentes patológicos, acude a control de crecimiento y desarrollo. La evaluación neurológica evidencia un desarrollo motor acorde con la edad y ausencia de signos de focalización. ¿Cuál de los siguientes signos o hitos del desarrollo NO debería estar presente en un lactante sano de esta edad?
+#A. Capacidad para mantenerse sentado con apoyo
+#B. Signo de Babinski
+#C. Reflejo de Moro
+#D. Sostén cefálico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTbodJ5kyEYT6AEDIrw5DEXAemcITJCy0frXxa5TJZMqno?width=2466&height=1600
+
+#1. Femenina de 58 años consulta para control de su hipertensión. Actualmente se encuentra en tratamiento con losartán 100 mg/día, amlodipino 10 mg/día e hidroclorotiazida 25 mg/día con buena adherencia confirmada. En la consulta la PA es de 156/94 mmHg, trayendo consigo un mapa con PA promedio diurno de 148/90 mmHg. Los electrolitos séricos y función renal son normales. Se descarta el uso de AINEs, descongestionantes o anticonceptivos. No hay hallazgos que sugieran apnea del sueño, enfermedad parenquimatosa o renovascular. Tamizaje para hiperaldosteronismo negativo. ¿Cuál es el tratamiento adecuado para esta paciente?
+#A. Aumentar dosis de amlodipino a 15 mg día.
+#B. Sustituir hidroclorotiazida por clortalidona y determinar posteriormente la adición de espironolactona.
+#C. Suspender losartán e iniciar un betabloqueador.
+#D. Indicar denervación renal. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRU75YUsHnNT6X2471Wh0uTARUEo7TxsRtQEmaaprsL3bo?width=1236&height=1600
+
+#2. Femenina de 42 años consulta por tos seca persistente de 12 semanas de evolución, de predominio nocturno y que empeora tras el habla prolongada. Niega antecedente de tabaquismo, niega hemoptisis, disnea, disfagia, disfonía o perdida de peso. Tiene antecedente de rinitis alérgica estacional y congestión nasal ocasional pero niega tomar algún medicamento. Sus signos vitales y examen físico son normales. Una radiografía de tórax es normal. ¿Cuál es el manejo adecuado para esta paciente? 
+#A. Solicitar una tomografía computarizada de tórax.
+#B. Iniciar manejo con fluticasona intranasal y revalorar en 4 – 6 semanas.
+#C. Derivar a neumología para broncoscopia.
+#D. Iniciar dextrometorfano. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT_kYhdlPKWQ5TYEP2g-blFASiAd5X2e9kz83WsR15E2gQ?width=1236&height=1600
+
+#3. Masculino de 68 años es derivado a medicina interna desde medicina general para valoración de disnea crónica y sospecha de EPOC. El paciente tiene antecedente de hipertensión arterial de larga data, tabaquismo de 40 paquetes año y un aneurisma cerebral no roto de 8 mm en la arteria comunicante posterior diagnosticado hace 1 año sin indicación quirúrgica por neurocirugía. El residente de medicina interna le indica que la espirometría es la prueba ideal para realizar diagnostico de EPOC en este paciente. En este contexto, ¿Cuál de las siguientes afirmaciones es correcta? 
+#A. Se deben considerar otras pruebas para evaluar la función pulmonar.
+#B. Se debe realizar la prueba sin ninguna contraindicación.
+#C. Se prefiere la tomografía de tórax para el diagnóstico de EPOC.
+#D. Se debe iniciar manejo con LAMA + LABA previa realización de espirometría. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTd_2JOgRaFR4oFEuNuPgiPATcFjAfR4BFVQaB7Uct65bo?width=1236&height=1600
+
+#4. Mujer de 46 años hospitalizada por un absceso hepático. La ecografía abdominal muestra una lesión única de 6 cm en el lóbulo hepático derecho, que se drena por vía percutánea. La serología y los estudios microbiológicos confirman infección por Entamoeba histolytica. ¿Cuál es el manejo antimicrobiano adecuado?
+#A. Ceftriaxona más metronidazol.
+#B. Metronidazol más paromomicina.
+#C. Piperacilina/tazobactam más metronidazol.
+#D. Metronidazol en monoterapia.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQJMSrJ8ey7QIOANIXWO0JGAQ6WdbvRi3PPfsv6wPNDhSY?width=2470&height=1600
+
+#5. Mujer de 49 años consulta para control rutinario. Tiene al día la vacunación contra SARS-CoV-2 e influenza, completó el esquema contra hepatitis B hace más de un año y recibió un refuerzo de Tdap. Fuma desde hace 28 años, con un índice de 29 paquetes-año. No refiere otros antecedentes relevantes y el examen físico es normal. Por su antecedente de tabaquismo se le administra la vacuna neumocócica conjugada 13-valente (PCV13). ¿Cuándo y cómo debe completarse el esquema?
+#A. Repetir la PCV13 a los cinco años.
+#B. Aplicar la vacuna neumocócica polisacárida 23-valente (PPSV23) ocho semanas después de la PCV13.
+#C. Aplicar una dosis de PPSV23 un año después de la PCV13. 
+#D. Aplicar PCV13 y PPSV23 simultáneamente en sitios anatómicos distintos.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ0SKcS1HlcSZuf-i8dPje3AZYzaJC4fQmPDusRoq-_cW0?width=1236&height=1600
+
+#1. Mujer de 72 años consulta por hiporexia, pérdida involuntaria de 5 kg, astenia y pérdida de interés en sus actividades habituales durante las últimas semanas. Tiene antecedente de fibrilación auricular no valvular, diabetes tipo 2 e hipertensión arterial, en manejo con rivaroxabán, carvedilol, amiodarona, metformina, empaglifozina y losartán. Al examen físico: FC 88 lpm, irregular; PA 140/80 mmHg; FR 17 rpm; SatO₂ 96%; IMC 24 kg/m². No presenta exoftalmos ni mixema pretibial. La glándula tiroides es palpable, indolora y sin nódulos. Labs: TSH 0,01 μU/mL, T4L 2,5 ng/dL y TRAb negativos.
+¿Cuál de las siguientes es la conducta más apropiada a seguir?
+#A. Realizar ecografía Doppler de tiroides
+#B. Iniciar tratamiento con propiltiouracilo 
+#C. Iniciar manejo con corticoide oral 
+#D. Ordenar gammagrafía
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRQtU1uWin1QpKd-k83BhoxAU1dxzsMUMlJS-m_jfTdNEM?width=1234&height=1600
+
+#2. Mujer de 28 años, G3P3, consulta 1 mes después de un parto vaginal a término por 2 semanas de palpitaciones, cansancio y temblor distal. Está lactando y desea continuar. Previamente sana. Signos vitales: TA 136/72 mmHg, FC 106/min. Al examen presenta aumento difuso leve de la tiroides, sin dolor ni nodularidad. No hay proptosis ni mixedema pretibial; presenta temblor fino distal y reflejos osteotendinosos exaltados y simétricos. Laboratorios: TSH <0,01 μU/mL, T4L 2,3 ng/dL y TRAb negativos.
+¿Cuál sería la conducta más adecuada?
+#A. Iniciar β-bloqueador y corticoide oral.
+#B. Iniciar β-bloqueador y solicitar gammagrafía tiroidea.
+#C. Iniciar β-bloqueador y propiltiouracilo.
+#D. Iniciar β-bloqueador y continuar seguimiento con TSH.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTaELXZNE03QIuCbfxsmPGSAYwpkK2WUb2KZRyKYRuWgi4?width=2468&height=1600
+
+#3. Mujer de 55 años acude para revisión de los hallazgos de una colonoscopia de tamizaje. El examen físico es normal. La colonoscopia realizada una semana antes evidenció ocho adenomas tubulares sésiles de 2 a 7 mm, resecados completamente, con adecuada preparación intestinal y tiempo de retirada.
+¿Cuál de las siguientes es la conducta más apropiada?
+#A. Repetir colonoscopia en 5 años.
+#B. Repetir colonoscopia en 3 años.
+#C. Realizar prueba de sangre oculta en heces en un año. 
+#D. Repetir colonoscopia en 1 año.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQkuOOZJtXRT43rrCVIVCx-AWV3HxFnE5XN0Xyh5IMQDIU?width=1236&height=1600
+
+#4. Masculino de 58 años, con antecedentes de hipertensión y diabetes tipo 2, presenta dificultad respiratoria, tos y opresión torácica 30 minutos después de iniciar una transfusión de glóbulos rojos por sangrado digestivo alto. Al examen físico: T 38.5 °C, FC 110 lpm, FR 28 rpm, TA 90/50 mmHg y SatO₂ 88% al aire ambiente, con taquipnea y estertores pulmonares bilaterales. De resto, el examen físico es normal. Se detiene inmediatamente la transfusión. Rx de torax portátil: infiltrados alveolares bilaterales.
+¿Cuál es el diagnóstico más probable?
+#A. Sobrecarga circulatoria asociada a transfusión (TACO).
+#B. Reacción transfusional anafiláctica.
+#C. Lesión pulmonar aguda asociada a transfusión (TRALI).
+#D. Reacción transfusional hemolítica aguda.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQBdOWY2l8jTKgl3OG3BBUlAUAxzYZbZa0Yj85LM8iONdI?width=2462&height=1600
+
+#5. Masculino de 58 años, con antecedentes de hipertensión y diabetes tipo 2, presenta dificultad respiratoria, tos y opresión torácica 30 minutos después de iniciar una transfusión de glóbulos rojos por sangrado digestivo alto. Al examen físico: T 38.5 °C, FC 110 lpm, FR 28 rpm, TA 90/50 mmHg y SatO₂ 88% al aire ambiente, con taquipnea y estertores pulmonares bilaterales. De resto, el examen físico es normal. Se detiene inmediatamente la transfusión. Rx de torax portátil: infiltrados alveolares bilaterales.
+¿Cuál de los siguientes es el tratamiento adicional más apropiado?
+#A. Furosemida IV.
+#B. Oxigenoterapia y soporte ventilatorio según requerimiento.
+#C. Adrenalina IM. 
+#D. Metilprednisolona IV.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQBdOWY2l8jTKgl3OG3BBUlAUAxzYZbZa0Yj85LM8iONdI?width=2462&height=1600
+
 #1. Varón de 31 años, sin antecedentes patológicos de interés, ingresa al servicio de urgencias por dos días de dolor abdominal y deposiciones acuosas y sanguinolentas. Niega fiebre u otra sintomatología. Es campesino y tiene su propia finca, por lo que mantiene contacto frecuente con múltiples animales. Al examen: T 37.2 °C, PA 110/75 mmHg, FC 91 lpm, abdomen con dolor difuso leve a la palpación, peristaltismo presente, sin distensión, ni signos de irritación peritoneal. Lab: Hto 30%, leucocitos 14.000, plaquetas 42.000, Cr 2.5 mg/dL. El frotis de sangre periférica evidencia esquistocitos.
 ¿Cuál es el tratamiento más adecuado para este paciente? 
 #A. Manejo sintomático con loperamida y antibioterapia con ciprofloxacino 
