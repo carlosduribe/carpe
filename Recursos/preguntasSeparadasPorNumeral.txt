@@ -1,3 +1,218 @@
+#1. Varón de 31 años, sin antecedentes patológicos de interés, ingresa al servicio de urgencias por dos días de dolor abdominal y deposiciones acuosas y sanguinolentas. Niega fiebre u otra sintomatología. Es campesino y tiene su propia finca, por lo que mantiene contacto frecuente con múltiples animales. Al examen: T 37.2 °C, PA 110/75 mmHg, FC 91 lpm, abdomen con dolor difuso leve a la palpación, peristaltismo presente, sin distensión, ni signos de irritación peritoneal. Lab: Hto 30%, leucocitos 14.000, plaquetas 42.000, Cr 2.5 mg/dL. El frotis de sangre periférica evidencia esquistocitos.
+¿Cuál es el tratamiento más adecuado para este paciente? 
+#A. Manejo sintomático con loperamida y antibioterapia con ciprofloxacino 
+#B. Manejo sintomático solo con loperamida
+#C. Manejo antibiótico con ceftriaxona IV
+#D. Solo manejo de soporte 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQShbbLVtmn6SZQpLn943hu6ASYVEwubjZ3zx11vrxzWItk?width=2470&height=1600
+
+#2. Varón de 25 años, sin antecedentes de interés, consulta por cuatro días de congestión nasal y rinorrea. Refiere que inicialmente la rinorrea era clara y desde hace un día la nota más espesa y purulenta, por lo cual consulta. Refiere tos seca ocasional y malestar general, sin fiebre o cefalea. Ha estado tomando únicamente acetaminofén. Signos vitales estables.  Rinoscopia: cornetes nasales edematizados con presencia de secreción purulento y dolor bilateral a la digitopresión sobre la región de los senos maxilares. 
+¿Cuál es el tratamiento más adecuado para este paciente?
+#A. Irrigaciones nasales, corticoide intranasal y antibiótico oral
+#B. Irrigaciones nasales y corticoide intranasal
+#C. Irrigaciones nasales, corticoide oral y antibiótico oral
+#D. Irrigaciones nasales y pseudoefedrina oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTaeuu0VKToQotm6p9aV03hAQZYCUwxNxPK99xrjiVCqO0?width=1236&height=1600
+
+#3. Varón de 39 años, sin antecedentes patológicos de interés, consulta porque desde hace dos meses presenta dolor y rigidez en ambas muñecas y articulaciones de las manos. Refiere que la rigidez es más intensa al levantarse y mejora después de la hora. También refiere lumbalgias ocasionales, las cuales atribuye a estar todo el día en su oficio de panadero.  Ha usado AINEs con respuesta adecuada del dolor. Al examen físico se evidencia tumefacción y dolor a la digitopresión en ambas muñecas y articulaciones de las manos, incluidas las interfalángicas distales. Se observa onicólisis, punteado ungueal y áreas de coloración amarillento-marrón en varias uñas de las manos.
+¿Cuál de los siguientes diagnósticos es el más probable?
+#A. Osteoartropatía hipertrófica
+#B. Artritis reumatoide
+#C. Artritis psoriatica 
+#D. Artrosis 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRDo00PXxBIQ4ac-4MO0XBaAZHPScNIW5icq3Wp7PftLTI?width=2472&height=1600
+
+#4. Varón de 62 años consulta por un mes de disnea de esfuerzo, asociada a fatiga y disminución progresiva de su capacidad para realizar las actividades cotidianas. Niega antecedentes de interés, tiene una adecuada alimentación. Consume 1-2 cervezas cada 15 días, no fuma. Signos vitales: T 36,5 °C, PA 158/80 mmHg, FC 102 lpm y FR 20 rpm. A la auscultación cardíaca se identifica soplo sistólico 2/6 en el foco aórtico, sin irradiación y con S2 conservado. No hay crépitos a la auscultación, sin edema periférico, tacto rectal normal. EKG: taquicardia sinusal. Labs: Hto 24.6%, VCM 78, PLT 290.000, leucocitos 5.100, ferritina 12 ng/mL. Prueba de sangre oculta en heces negativa. 
+¿Cuál es la conducta más apropiada a continuación?
+#A. Ecocardiograma TT
+#B. Biopsia de medula ósea 
+#C. Colonoscopia + endoscopia alta 
+#D. AngioTAC de abdomen 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRu1RXpb5XNRYi3U0i21Qf7AZK397S5HCKq1W7Lin-bEfg?width=2472&height=1600
+
+#5. Mujer de 68 años consulta en urgencias por pérdida súbita de la conciencia mientras caminaba, sin síntomas previos según su esposo que la acompañaba. Permaneció inconsciente menos de 30 segundos, sin movimientos anormales, y se recuperó completamente, sin confusión ni somnolencia. Presentó un episodio similar hace meses. Tiene antecedente de hipertensión con adherencia al manejo. Los signos vitales, incluidas las mediciones ortostáticas, son normales. El examen físico es normal. Hemograma y perfil metabólico sin alteraciones. EKG: ritmo snusal. 
+¿Cuál de las siguientes es la causa más probable del episodio que tuvo esta paciente?
+#A. Síndrome del seno carotideo 
+#B. Sincope vasovagal
+#C. Sincope de origen cardiogénico 
+#D. Ataque isquémico transitorio
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTRVJFB0mmqT58B71Xg_-RnARSL8FpMjELZRVbsVArHjE0?width=2472&height=1600
+
+#1. Dante, 2 años, previamente sano, consulta por 24 horas de rinorrea y tos, con aparición durante la noche de tos “perruna” y disfonía. Al examen se encuentra alerta, con estridor inspiratorio en reposo, retracciones supraesternales leves y entrada de aire conservada. SatO2 96% al aire ambiente. No presenta sialorrea ni dificultad para deglutir. ¿Cuál es la conducta inicial más adecuada?
+#A.  Administrar dexametasona IM
+#B.  Administrar dexametasona IM + adrenalina nebulizada
+#C.  Administrar budesonida nebulizada + salbutamol y dar de alta cuando desaparezca el estridor.
+#D.  Iniciar oxígeno suplementario, antibiótico intravenoso y solicitar radiografía de cuello.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTdjqx3CSovRqRuXNdKvbEQAdySQOqAVLc0Iwv1AFuGW9s?width=2472&height=1600
+
+#2. Samuel, 3 años, es llevado al servicio de urgencias por su madre, quien refiere que hace aproximadamente 30 minutos lo encontró jugando en el garaje junto a un recipiente de gasolina. Al parecer, el niño ingirió una cantidad desconocida. Inmediatamente después presentó tos y un episodio de vómito espontáneo. Al ingreso se encuentra alerta, irritable, FR 30 rpm, FC 115 lpm y SatO2 95% al aire ambiente Presenta tos ocasional, sin sibilancias ni signos de dificultad respiratoria. ¿Cuál es la conducta más adecuada con respecto a la descontaminación gastrointestinal?
+#A. Realizar lavado gástrico inmediatamente, debido a que la ingesta ocurrió hace menos de una hora.
+#B. Administrar carbón activado y posteriormente realizar lavado gástrico para disminuir la absorción del tóxico.
+#C. No realizar lavado gástrico ni administrar carbón activado; mantener vigilancia clínica y manejo de soporte.
+#D. Inducir el vómito para favorecer la eliminación del hidrocarburo antes de que ocurra absorción sistémica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSKdqwszgbOSYEZjS9nLG3KAU2WUnbR6Sals5Gv7HUlc5Y?width=2472&height=1600
+
+#3. Celeste, 8 años, con diagnóstico de leucemia linfoblástica aguda en tratamiento con quimioterapia, consulta al servicio de urgencias porque su madre documentó en casa una temperatura de 38,6 °C. Al ingreso se encuentra alerta, con temperatura axilar de 38,5 °C, FC 118 lpm, normotensa, llenado capilar de 2 segundos y sin dificultad respiratoria. No se identifica un foco infeccioso evidente al examen físico. ¿Cuál sería la conducta inicial más apropiada?
+#A. Esperar el resultado del hemograma y confirmar un recuento absoluto de neutrófilos <500 células/mm3 antes de iniciar tratamiento antibiótico.
+#B. Tomar hemocultivos y demás paraclínicos iniciales e iniciar cefepime inmediatamente, procurando administrar la primera dosis en menos de una hora desde el ingreso, sin esperar los resultados de laboratorio.
+#C. Debido a que se encuentra hemodinámicamente estable y sin foco infeccioso, observar hasta obtener el resultado de los exámenes y definir posteriormente si requiere antibioticoterapia.
+#D.  Iniciar vancomicina asociada con cefepime de manera rutinaria, dado que todo paciente oncológico con fiebre debe recibir cobertura empírica contra Staphylococcus aureus resistente a meticilina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRNa0sNzf-PRJVgJxQnqckqAYOJfaF1ckd6R1YsBx-S92A?width=2472&height=1600
+
+#4. Tomás, 7 años, consulta por edema facial de predominio matutino y edema progresivo en miembros inferiores de 3 días de evolución. Su madre refiere que desde ayer presenta coluria y ha disminuido la cantidad de orina. Como antecedente, presentó hace aproximadamente 2 semanas un episodio de odinofagia y fiebre que resolvió sin tratamiento. Al examen físico se encuentra alerta, con edema periorbitario y en miembros inferiores. PA: 135/88 mmHg. En el uroanálisis se encuentra hematuria, cilindros hemáticos y proteinuria de 1+. Los estudios muestran creatinina discretamente elevada y complemento C3 disminuido. ¿Cuál de las siguientes opciones describe mejor el síndrome que presenta Tomás?
+#A. Síndrome nefrótico, caracterizado por proteinuria masiva, hipoalbuminemia y edema generalizado.
+#B.  Síndrome nefrítico agudo, caracterizado por hematuria de origen glomerular, hipertensión, edema y disminución de la tasa de filtración glomerular.
+#C. Síndrome nefrótico secundario a enfermedad de cambios mínimos, en el cual es característica la disminución del complemento C3.
+#D.  Síndrome nefrítico agudo, cuya principal característica es la proteinuria en rango nefrótico con hipoalbuminemia grave.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ-g5Z6cR5hSLpvK3RsSFsoAUkct6zADN0bhja0zu8Zujg?width=2472&height=1600
+
+#5. Luciana, 14 meses, previamente sana, es llevada a consulta por un cuadro de 4 días de evolución de fiebre con pico máximo de 40°C, sin un foco aparente. Durante los episodios febriles se encontraba irritable, pero entre ellos mantenía aceptable estado general. La madre refiere que desde esta mañana la fiebre desapareció espontáneamente y, pocas horas después, observó un brote papular eritematoso inicialmente en el tronco, que posteriormente se extendió hacia el cuello y las extremidades proximales. Al examen físico se encuentra afebril, activa y en buen estado general. Presenta múltiples máculas y pápulas rosadas, no pruriginosas, predominantemente en tronco. ¿Cuál es el diagnóstico más probable?
+#A.  Sarampión.
+#B.  Roséola infantil.
+#C.  Rubéola.
+#D.  Eritema infeccioso.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSAEITcU9PDQIZMJq9vqUOYATSGY7e95_QPlJmpMIPu1cM?width=2472&height=1600
+
+#1. Mujer de 29 años consulta por amenorrea. Como antecedente, presentó ruptura prematura de membranas hace tres meses, por lo que se indujo el parto vaginal, que se complicó con hemorragia posparto con requerimiento de transfusiones y retención de restos placentarios que requirió evacuación uterina instrumental. Previamente tenía ciclos menstruales regulares. No está lactando. Niega galactorrea o sofocos. Signos vitales estables. Al examen ginecologico se evidencia leucorrea fisiologica, pliegues vaginales conservados, útero pequeño en anteversión, sin dolor a la palpacion de anexos. Prueba de embarazo negativa. Pendiente perfil hormonal. 
+¿Cuál es el diagnóstico más probable?
+#A. Síndrome de Asherman
+#B. Amenorrea hipotalámica funcional 
+#C. Insuficiencia ovárica primaria
+#D. Síndrome de Sheehan
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSVA0qWgjK4T4yKHZVxJwoDARCit0XKeU_HmvHWoSpMmFY?width=2472&height=1600
+
+#2. Mujer de 31 años, primigesta con 10 semanas de gestación, acude a control prental. Fue diagnosticada hace un año con diabetes tipo 1 tras presentar un episodio de cetoacidosis diabética, actualmente en manejo con esquema de insulina basal-bolo, con adecuada adherencia y en metas glucémicas. Los signos vitales son normales y el examen físico no muestra hallazgos relevantes, salvo útero grávido. Labs: Cr 0.6 mg/dL (ultimo control hace dos meses: 0. 9 mg/dL), ionograma: K+ 3.8 mEq/L, Na + 132 mEq/L, relación albumina-creatinina en orina 107 mg/g (hace dos meses en 9 mg/g), uroanalisis con proteinas 1+. 
+¿Qué conducta sería la más apropiada en este caso?
+#A. Iniciar enalapril
+#B. Remitir a nefrología
+#C. Solicitar sodio urinario
+#D. Continuar controles sin intervención adicional
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQoEE8dZadMRYj4r2IjfgUkAbE03s8eVhikS6iiNMI5hcM?width=1234&height=1600
+
+#3. Mujer de 30 años, primigesta, con 12 semanas de embarazo, acude a control prenatal. Tiene antecedente de hipotiroidismo en tratamiento con levotiroxina y recibe ácido fólico. Los signos vitales son normales y la altura uterina es acorde con la edad gestacional. Los estudios de laboratorio muestran hemoglobina de 10.7 g/dL y VCM de 93 fL. Frotis periférico normal. 
+¿Cuál sería la conducta más adecuada a seguir?
+#A. Ordenar ferritina sérica 
+#B. Solicitar test de Coombs directo 
+#C. Medir niveles de vitamina B12
+#D. No requiere ninguna intervención adicional 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTK7Vgtem43Rb-f2lijoTlOAWzPHOChF1xeIFzwdHJk1r0?width=2468&height=1600
+
+#4. Mujer de 34 años con trastorno bipolar tipo II, antecedente de episodios depresivos mayores e hipomanía, estable desde hace dos años con valproato. Actualmente planifica con implante subdérmico, pero desea embarazo en los próximos meses y prefiere mantener tratamiento farmacológico durante la gestación para reducir el riesgo de recaída. Se decide suspender el valproato y rotar a otra medicación. 
+¿Cuál es el fármaco más apropiado para sustituir el valproato?
+#A. Fluoxetina
+#B. Carbamazepina
+#C. Litio 
+#D. Quetiapina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ_uHze7rvxSZXLnJNT9MO2Ac9T8bvVQQh4AL1G5uS16aI?width=1236&height=1600
+
+#5. Hombre de 35 años consulta porque desde hace años se siente con poca energía y ánimo bajo. Refiere que desde la adolescencia suele dormir hasta 12 horas al día, come en exceso cuando se siente desanimado y recuerda pocos periodos en los que se haya sentido realmente bien. Durante el último mes ha empeorado tras no recibir un ascenso en su trabajo. Mantiene su actividad laboral y algunas relaciones sociales, pero evita iniciar relaciones de pareja por inseguridad relacionada con su peso. Tiene obesidad grado I y consume marihuana varias veces por semana. Los signos vitales y el examen físico son normales.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Trastorno de adaptación con estado de ánimo depresivo
+#B. Trastorno bipolar tipo II
+#C. Trastorno depresivo inducido por cannabis 
+#D. Distimia
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS2TRuRK_jASojZN31TyjjVAXh_bjMUXsAR_j_VJn6QHsQ?width=2470&height=1600
+
+#1. Hombre de 31 años consulta por equimosis espontáneas en ambas piernas de varios días de evolución. Niega epítasis, sangrado gingival u otra sintomatología. Como antecedente presenta migraña episódica, para la cual utiliza sumatriptán + naproxeno de forma ocasional. Refiere vida sexual activa con pareja monógama. Signos vitales estables. Examen físico: petequias dispersas en miembros inferiores, sin otros hallazgos. Labs: Hb 14,2 g/dL, leucocitos 6.200 y PLT 9.000. Frotis periférico con eritrocitos y leucocitos de morfología normal y trombocitopenia marcada.
+¿Cuál de los siguientes estudios solicitaría como parte de la evaluación etiológica?
+#A. ELISA 4.ª para VIH 
+#B. Biopsia de médula ósea
+#C. Anticuerpos antiplaquetarios 
+#D. Actividad de ADAMTS13
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSYlN6zIlS-R7ctMTW6P20gAcD8-9fZiSFtJvWl_Lllims?width=2470&height=1600
+
+#2. Mujer de 22 años con enfermedad de células falciformes consulta por dolor torácico y lumbar de 3 días de evolución, similar a crisis dolorosas previas, asociado a disnea progresiva. Presenta T 38,4 °C, FC 106/min, FR 26/min y SatO₂ 91% al aire ambiente. La radiografía de tórax muestra nuevas consolidaciones en los lóbulos medio e inferior derechos, sin derrame pleural. Se inicia manejo con LEV, analgesia con opioides y oxígeno.
+¿Cuál de las siguientes intervenciones debe añadirse al manejo?
+#A. Heparina IV 
+#B. Hidroxiurea
+#C. Dexametasona IV
+#D. Antibiótico IV
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTft_441HFzRJCQSZ3zAWlzAXJLYEWfpA5GOoN0ej4pgZ4?width=2470&height=1600
+
+#3. Hombre de 29 años consulta por 5 días de tos productiva, malestar general, cefalea y fiebre subjetiva. Niega disnea, accesos paroxísticos de tos, vómito o contacto con personas que tengan sintomatología similar. Presenta T 38,2 °C, con los demás signos vitales normales. A la auscultación pulmonar se evidencian crepitantes y sibilancias dispersas. En la parte superior del tórax, ambos brazos, palmas y plantas se observan lesiones eritematosas maculares en diana, sin compromiso de mucosas. Labs: Hto 32%, reticulocitos 2.8% y leucocitos 7000. La radiografía de tórax muestra infiltrados reticulonodulares bilaterales.
+¿Cuál de los siguientes tratamientos es el más apropiado para este paciente?
+#A. Azitromicina
+#B. Amoxicilina
+#C. Trimetoprim-sulfametoxazol
+#D. Manejo sintomático únicamente
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTBc216PvLHTbfRAfz_XSegAfAFyRKR4gSUVuw4xNCphnw?width=1236&height=1600
+
+#4. Hombre de 59 años con antecedente de cirrosis alcohólica, quien acude a control después de una endoscopia de tamizaje que evidencia várices > 5 mm en el segmento distal del esófago. No tiene historial de episodios de hemorragia digestiva alta. Tiene ascitis grado I. Actualmente en manejo con furosemida, espironolactona.  Signos vitales: TA 108/68 mmHg, FC 69/min; abdomen blando, no doloroso, sin distensión. Labs: BT 2,1 mg/dL, albúmina 3,0 g/dL, AST 62 U/L, ALT 48 U/L e INR 1,6.
+¿Cuál es la conducta más adecuada para prevenir un primer episodio de hemorragia variceal?
+#A. Ligadura endoscópica de várices seguida de terapia de mantenimiento con bisoprolol
+#B. Propanolol como monoterapia
+#C. Derivación portosistémica intrahepática transyugular (TIPS)
+#D. Bisoprolol como monoterapia
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRkbHNkdGJ-SrAGiBYY9850AbdV1W-Seb5XvFlPgCqjRMk?width=1236&height=1600
+
+#5. Masculino de 70 años se encuentra en sala de reanimación por edema agudo de pulmón. Tiene antecedente de insuficiencia cardíaca con FEVI reducida y mala adherencia al tratamiento. Signos vitales: PA 164/70 mmHg, FC 106 lpm, FR 28 rpm y SatO₂ 85% pese a oxígeno suplementario con máscara de no reinhalación. Se encuentra despierto, alerta y con disnea moderada. Gases arteriales: pH 7,42, PaCO₂ 38 mmHg y PaO₂ 45 mmHg. La radiografía de tórax confirma edema pulmonar. Se inicia furosemida 80 mg IV en bolo y nitroglicerina; sin embargo, persiste con disnea e hipoxemia.
+¿Cuál es el siguiente paso más adecuado en el manejo de este paciente?
+#A. Administrar 160 mg de furosemida IV en bolo
+#B. Realizar intubación orotraqueal e iniciar ventilación mecánica invasiva
+#C. Iniciar infusión continua de furosemida
+#D. Iniciar ventilación mecánica no invasiva
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQIVgt9TybLQZEhp82M4Us0AbI4n-RXzN540TqHat1Oo8g?width=2468&height=1600
+
+#1. Masculino de 45 años consulta a urgencias por cefalea, fiebre, náuseas y alteración del estado de vigilia. Hace 6 semanas tuvo un diagnóstico de meningitis criptocócica en el contexto de infección por VIH de reciente diagnóstico, con un conteo inicial de linfocitos CD4 de 35/uL. Se inició tratamiento dirigido a la criptococosis y dos semanas después se inició manejo antiretroviral. Signos vitales: Temp. de 38°C, FC de 82 lpm, FR de 16 rpm y PA de 110/70 mmHg. El paciente se encuentra somnoliento. Ahora el recuento de CD4 es de 70/uL. Estudios de líquido cefalorraquídeo: Leucocitos 70 × 10 6 /L con 70% de linfocitos, glucosa 60 mg/dL, presión de apertura 300 mmH20, proteínas 50 mg/dL. El antígeno criptocócico en el líquido cefalorraquídeo es positivo y los cultivos de hongos son negativos. La tomografía de cráneo simple es normal. ¿Cuál es el diagnostico más probable? 
+#A. Deterioro neurocognitivo asociado al VIH.
+#B. Síndrome inflamatorio de reconstitución inmune.
+#C. Recaída de meningitis criptocócocia.
+#D. Meningitis tuberculosa. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTZWtwZyOhTRKSnT8UVQp3NAaUYCkJoVnLQfjJ9lbBM1b0?width=1236&height=1600
+
+#2. Femenina de 30 años asiste a una cita control 1 mes después del diagnostico de tuberculosis pulmonar activa. Se encuentra en tratamiento con rifampicina, isoniazida, etambutol y pirazinamida. Al momento del diagnóstico sus niveles séricos de aminotransferasas, bilirrubina total y fosfatasa alcalina son normales. No tiene otros antecedentes. Los signos vitales y examen físico son normales. ¿Cuál de las siguientes pruebas de monitorización se debe realizar? 
+#A. Realizar pruebas auditivas. 
+#B. Realizar radiografía de tórax.
+#C. Realizar prueba de discriminación de colores. 
+#D. Realizar bioquímica hepática. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTUXa6tX7HXR6-JlJAE2h8mATtdk_hciQPzeKbVCrDazaw?width=1236&height=1600
+
+#3. Femenina de 46 años con diagnostico de tuberculosis sensible en manejo con isoniazida, rifampicina, pirazinamida y etambutol consulta por astenia, náuseas e ictericia. Trae laboratorios con una ALT en 620 U/L, aproximadamente 10 veces el limite superior de la normalidad por lo que se suspender los medicamentos. En el seguimiento el paciente se encuentra asintomático y la ALT se encuentra debajo de 2 veces el limite superior a la normalidad. Se decide reiniciar el tratamiento. ¿Cuál de los siguientes fármacos debe reintroducirse primero? 
+#A. Isoniazida.
+#B. Rifampicina.
+#C. Pirazinamida.
+#D. Levofloxacina. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQPX5y-n2-WRqUJ-tmi2krXAZ4lm--_kLRdU0tcUYMSAiQ?width=1236&height=1600
+
+#4. Paciente de 39 años, sin antecedentes de inmunosupresión, consulta por tos productiva con expectoración mucosa de 17 días de evolución, asociada a astenia y disminución leve del apetito. Niega hemoptisis, fiebre persistente o pérdida significativa de peso. No refiere contacto conocido con pacientes con tuberculosis ni pertenece a población vulnerable. Al examen físico se encuentra hemodinámicamente estable, sin dificultad respiratoria y con auscultación pulmonar sin hallazgos relevantes. De acuerdo con la definición de sintomático respiratorio en la población general, ¿cuál es la conducta más adecuada?
+#A. No considerarlo sintomático respiratorio porque no presenta fiebre ni pérdida de peso.
+#B. Considerarlo sintomático respiratorio porque presenta tos con expectoración por más de 15 días.
+#C. Considerarlo sintomático respiratorio únicamente si la radiografía de tórax muestra infiltrados sugestivos de tuberculosis.
+#D. Esperar hasta completar 4 semanas de tos antes de iniciar estudios para tuberculosis.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSWNoAICiMKTZNeI0EyQQ0JAb6ABR2QkVm2v_G5ezBpjG0?width=1236&height=1600
+
+#5. Femenina de 28 años con diabetes  tipo 1 ingresó a UCI por cetoacidosis diabética en donde recibió líquidos intravenosos, reposición de electrolitos e infusión de insulina regular. Tras 14 horas de tratamiento se encuentra hemodinámicamente estable, tolera vía oral, con glucemia de 178 mg/dL, β-hidroxibutirato de 0,4 mmol/L, pH 7,36 y bicarbonato de 19 mEq/L. Continúa con infusión intravenosa de insulina y se decide realizar la transición a un esquema subcutáneo. ¿Cuál es la conducta más adecuada?
+#A. Suspender inmediatamente la insulina intravenosa e iniciar insulina basal subcutánea en ese mismo momento.
+#B. Administrar insulina basal subcutánea y mantener la infusión intravenosa durante 1–2 horas antes de suspenderla.
+#C. Suspender la insulina intravenosa e iniciar únicamente insulina de corrección según las glucemias capilares.
+#D. Mantener la infusión intravenosa de insulina durante 24 horas adicionales, aunque la cetoacidosis ya se haya resuelto.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQiYCAixFn3TJAIaDtWd-oXAXyJ5WvO7yMId38UTkMS4_Y?width=1236&height=1600
+
 #1. Luciana, 9 meses, es llevada a consulta por episodios de dos meses de evolución consistentes en contracciones breves del cuello y de ambas extremidades superiores, con flexión de la cabeza y abducción de los brazos. Los movimientos aparecen en salvas, principalmente al despertar o cuando la niña se emociona, sin pérdida de conciencia ni somnolencia posterior. Su neurodesarrollo y examen neurológico son normales. Se realiza videoEEG en vigilia, durante el cual se registra una de las salvas sin cambios epileptiformes ictales; el trazado de fondo también es normal. ¿Cuál es el diagnóstico y la conducta más adecuados?
 #A.  Síndrome de espasmos epilépticos infantiles; iniciar tratamiento con vigabatrina.
 #B.  Mioclonías benignas del lactante; explicar su naturaleza no epiléptica y realizar seguimiento clínico sin tratamiento anticrisis.
