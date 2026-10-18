@@ -1,3 +1,214 @@
+#1. Antonio,  4 años, recibió clindamicina por un absceso cutáneo ya resuelto. Durante el tratamiento presentó cuatro deposiciones líquidas en un día, por lo cual se realizaron estudios en materia fecal, donde se encontraron positivas tanto la prueba de amplificación de ácidos nucleicos (NAAT) para C. difficile como la prueba de toxina. La clindamicina se suspendió ayer; hoy ha tenido una sola deposición líquida, tolera líquidos y alimentos, está afebril y no presenta dolor abdominal ni signos de deshidratación. ¿Cuál es la conducta más adecuada?
+#A. Iniciar vancomicina oral durante 10 días, porque ambas pruebas positivas obligan a tratar de inmediato.
+#B. Iniciar metronidazol oral durante 10 días, porque la diarrea apareció después de recibir clindamicina.
+#C. Repetir NAAT y prueba de toxina en 48 horas y decidir el tratamiento según su negativización.
+#D. Mantener suspendida la clindamicina, asegurar hidratación y observar la evolución, con reevaluación si empeora o no mejora en 48 horas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSxiS4qUv3rTpT-ihcX9eNVAZ-qKUsdeGGYKP2xJRZ6X7k?width=1236&height=1600
+
+#2. Andrés, 8 años, con antecedentes de asma parcialmente controlada, fue llevado a urgencias por dificultad para respirar. Al examen físico: FR 23 rpm, alerta, habla en frases y presenta saturación de 93%, tiraje supraesternal, murmullo vesicular disminuido bilateralmente y sibilancias espiratorias; calculando un PRAM de 5 puntos. ¿Cuál es la conducta inicial más adecuada?
+#A. Administrar salbutamol, 4–6 inhalaciones con espaciador cada 20–30 minutos según respuesta, iniciar corticoide sistémico y dar oxígeno para mantener una saturación de 94–98%.
+#B. Administrar salbutamol, 4–6 inhalaciones con espaciador cada 20–30 minutos según respuesta, iniciar corticoide sistémico, considerar ipratropio y reevaluar sin oxígeno de rutina por ahora.
+#C. Administrar salbutamol, 4–6 inhalaciones con espaciador cada 20–30 minutos según respuesta, sin oxígeno de rutina, e iniciar corticoide sistémico solo si no mejora tras la primera hora.
+#D. Administrar salbutamol, 6–10 inhalaciones con espaciador cada 20–30 minutos, junto con ipratropio y corticoide sistémico, clasificando de entrada la crisis como grave por la saturación de 93%.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTA8kA7RX7iS5Dhlorr1agkAXmj19Zv6dQ4g-HHH9nNX9o?width=2466&height=1600
+
+#3. Lucía, 12 años, cae de una patineta y se golpea la nariz contra el borde de un andén. Presenta dolor nasal y epistaxis que cede tras 15 minutos de compresión. Está alerta, no tiene alteraciones visuales ni maloclusión. Al examinar nuevamente las fosas nasales se observa, en el lado derecho del tabique, un abombamiento violáceo y fluctuante. La nariz está edematosa, sin deformidad evidente. ¿Cuál es la conducta más adecuada?
+#A. Indicar analgesia y compresas frías, y programar una nueva valoración en 3–5 días, cuando disminuya el edema nasal.
+#B. Colocar un taponamiento nasal y solicitar valoración por otorrinolaringología al día siguiente para decidir si requiere drenaje.
+#C. Solicitar valoración inmediata por otorrinolaringología para evacuar la colección septal y establecer medidas que eviten su reacumulación.
+#D. Aspirar la colección con aguja, observar unas horas y darla de alta con control en 3–5 días si disminuye el abombamiento.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT8ID6H1tjEQbrkkX6_5zKDAWacrZRQbh0MgXnC-M1tCHc?width=2466&height=1600
+
+#4. Martina, 12 meses, acude a control de crecimiento y desarrollo. Está sana y su madre presenta el carné de vacunación: a los 9 meses recibió una dosis de triple viral como parte de la estrategia de “dosis cero” contra el sarampión. La madre pregunta si esa aplicación reemplaza la vacuna prevista para hoy. ¿Cuál es la indicación respecto a la triple viral?
+#A. Considerar la dosis de los 9 meses como primera dosis del esquema regular y aplicar únicamente el refuerzo a los 18 meses.
+#B. Aplicar triple viral hoy y programar el refuerzo a los 5 años.
+#C. Aplicar triple viral hoy y programar la segunda dosis del esquema regular a los 18 meses.
+#D. Solicitar anticuerpos contra sarampión y aplicar triple viral solo si el resultado indica ausencia de inmunidad.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTsrcal3V6lS4_dVyfO0VLtAdEHJiCAmAEhVRFc0IpQqoA?width=1232&height=1600
+
+#5. Valeria, de 4 meses, consulta por dificultad para alimentarse. Su madre cuenta que, durante las tomas, llora de repente, se pone pálida y suda; desde hace dos semanas toma cantidades cada vez menores. No ha tenido fiebre ni síntomas respiratorios previos. Presenta taquipnea, taquicardia y hepatomegalia. El electrocardiograma muestra ondas Q profundas en I, aVL y V5–V6. El ecocardiograma evidencia dilatación y disfunción del ventrículo izquierdo e insuficiencia mitral. ¿Cuál es el diagnóstico etiológico que debe buscarse de forma prioritaria?
+#A. Origen anómalo de la arteria coronaria izquierda en la arteria pulmonar.
+#B. Miocarditis aguda.
+#C. Miocardiopatía dilatada idiopática.
+#D. Anomalía congénita primaria de la válvula mitral.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS5m4DnxNsNTqIA6JpjYD-fARNFxgo2SD3C-c2HLAs1r7E?width=2470&height=1600
+
+#1. Mujer de 74 años consulta por 24 horas de vértigo continuo, descrito como sensación de giro del entorno, que empeora con los cambios de posición y al caminar. Presenta náuseas y dos episodios de vómito, sin hipoacusia, tinnitus ni síntomas virales recientes. Tiene antecedentes de hipertensión e hiperlipidemia, tratadas con amlodipino, valsartán y atorvastatina. Signos vitales: TA 156/92 mmHg y FC 84 lpm. Al examen presenta ataxia y una prueba HINTS con desviación vertical ocular (skew). ¿Cuál es la conducta más adecuada?
+#A. Realizar resonancia magnética cerebral.
+#B. Realizar TC de cráneo con énfasis en fosa posterior.
+#C. Indicar manejo sintomático con supresores vestibulares y antieméticos.
+#D. Trombólisis IV 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR7zlyffTwkQahfsnQGh23DAV98AjKTre34AENdleBgr7s?width=2470&height=1600
+
+#2. Hombre de 72 años, consulta por episodio súbito de dificultad para expresarse y comprender el lenguaje, asociado a torpeza de la mano derecha, con duración aproximada de 15 minutos y resolución completa. Tiene antecedente de hipertensión y tabaquismo desde hace 20 años. Recibe valsartán, amlodipino y vareniclina. Al ingreso presenta PA 140/75 mmHg, glucemia de 110 mg/dL y examen neurológico normal. Paraclínicos sin alteraciones, EKG en ritmo sinusal y TAC simple de cráneo normal.
+#A. ASA en monoterapia, ecografía Doppler carotídeo, holter y ecoTT
+#B. ASA en monoterapia, ecografía Doppler carotídeo, holter y ecoTE
+#C. ASA + clopidogrel, ecografía Doppler carotídeo, holter y ecoTE
+#D. ASA + clopidogrel, ecografía Doppler carotídeo, holter y ecoTT
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR7ywLR95ewSbY0AABqUyKeAbUvyLPSyFotZyPq61vS_iA?width=2470&height=1600
+
+#3. Femenina de 17 años acude a seguimiento tras una crisis tónico-clónica generalizada ocurrida ayer. Tuvo un episodio similar hace un año, pero no consultó. Desde entonces presenta sacudidas breves y frecuentes al despertar, por las que ha roto varios pocillos mientras desayuna. No tiene otros antecedentes ni toma medicamentos. La TC de cráneo sin contraste y la RM realizadas ayer fueron normales; el EEG mostró descargas generalizadas de punta-onda. La prueba de embarazo es negativa. Tiene vida sexual activa y no usa anticoncepción. ¿Cuál es el diagnóstico más probable?
+#A. Epilepsia de ausencia juvenil
+#B. Epilepsia del lóbulo temporal
+#C. Epilepsia generalizada tónico-clónica
+#D. Epilepsia mioclónica juvenil
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQZaqcdnHF4T52I50LrUZOfAfTGuHBbLB7DzlUkqqpzY78?width=2470&height=1600
+
+#4. Hombre de 68 años consulta a urgencias por tres días de disnea progresiva y cambio del esputo de mucoide a purulento, sin incremento de su volumen habitual. Tiene EPOC con espirometría previa posbroncodilatador que muestra FEV₁/FVC de 0,58 y FEV₁ del 64 % del predicho (GOLD 2); usa LAMA y SABA de rescate. Signos vitales: T 37,6 °C, SatO2 91 % al aire ambiente, taquipnea y sibilancias espiratorias, las cuales mejora tras terapia inhalatoria. Gases arteriales: 7,41 y PaCO₂ de 41 mmHg. Rx de tórax: hiperinsuflación sin infiltrados. 
+¿Cuál es el tratamiento más adecuado para este paciente en este momento?
+#A. BiPAP 
+#B. Doxiciclina + prednisona 
+#C. Añadir LABA al tratamiento inhalado mediante un único dispositivo LABA/LAMA
+#D. Iniciar corticoide inhalado 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTNC0k9aMgsQ5F4N3FncT69AXCSEXfI4BIKeAoPr0RYYmc?width=2470&height=1600
+
+#5. En una clínica cardiovascular, los pacientes dados de alta después de un infarto agudo de miocardio se incorporan a grupos de seguimiento organizados por semana. Los investigadores desean evaluar si añadir un programa de ejercicio supervisado al seguimiento habitual reduce los reingresos hospitalarios y la mortalidad al mes y a los dos meses del alta. Mediante un sorteo, cada grupo semanal recibirá seguimiento habitual o seguimiento habitual más el programa de ejercicio. Posteriormente, se compararán los desenlaces entre ambos grupos.
+¿Qué tipo de estudio se está realizando?
+#A. Estudio de cohortes prospectivo
+#B. Diseño cuasiexperimental
+#C. Ensayo clínico aleatorizado por conglomerados
+#D. Estudio transversal
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQLkFfZt-tbT5xODpR74JonASPUzwThglTb9IUueGmRjWQ?width=2470&height=1600
+
+#1. Hombre de 51 años consulta por siete meses de dolor en la cara interna del codo izquierdo y hormigueo intermitente en el cuarto y quinto dedos de esa mano. Trabaja frente a un computador y suele apoyar el codo izquierdo sobre el borde del escritorio durante varias horas. Niega cervicalgia. La sensibilidad está conservada. Mantener el codo flexionado durante 15 segundos reproduce el hormigueo. 
+¿Cuál es el diagnóstico más probable?
+#A. Síndrome del opérculo torácico
+#B. Síndrome del túnel cubital
+#C. Síndrome del túnel carpiano
+#D. Radiculopatía C8
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS_2BdH-lb1RL8MgJA3sMASAYautd4BpBLsvpvElF-oORc?width=2470&height=1600
+
+#2. Adolescente de 15 años consulta por una protuberancia dura sobre la rodilla derecha, que notó hace unas semanas y no ha cambiado de tamaño ni de características. Niega traumatismo reciente, fiebre o pérdida de peso. Sus signos vitales son normales y a la exploración se palpa una masa firme por encima de la rodilla afectada. La radiografía muestra una exostosis en la metáfisis distal del fémur, dirigida en sentido opuesto a la rodilla y con continuidad cortical. 
+¿Cuál es el diagnóstico más probable?
+#A. Quiste óseo unicameral 
+#B. Osteoma osteoide
+#C. Osteocondroma  
+#D. Condroblastoma
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQeZRkOcI_wS5fXBQSl9aV3AQfcx6RjFKG4okoktw8De2c?width=2470&height=1600
+
+#3. Mujer de 59 años consulta a urgencias por dos episodios de vértigo. El primero ocurrió hoy al inclinar la cabeza hacia atrás para cambiar una bombilla: sintió que el entorno giraba, presentó náuseas y los síntomas cedieron aproximadamente un minuto después de sentarse y cerrar los ojos. Más tarde, tras recostarse, presentó un episodio similar al incorporarse de la cama, esta vez acompañado de un vómito sin contenido alimenticio. Tiene hipertensión arterial tratada, con buena adherencia y cifras en metas. La presión arterial es de 125/80 mmHg sentada y 120/75 mmHg de pie. Entre los episodios, la exploración física, incluida la neurológica, es normal. 
+¿Cuál de las siguientes es la prueba diagnóstica más apropiada a continuación?
+#A. Resonancia magnética de conductos auditivos internos
+#B. Resonancia magnética cerebral 
+#C. Electrocardiograma
+#D. Maniobra de Dix-Hallpike
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSCawnMOAZuR5b0u1gmpN90AQHHpDIdjKSLoBXMpss4lsM?width=2470&height=1600
+
+#4. Mujer de 31 años, primigesta con 10 semanas de gestación, en quien se detecta un nódulo tiroideo durante el control prenatal. Solo refiere fatiga, que atribuye es al embarazo, sin ninguna otra sintomatología.  Se palpa un nódulo en el lóbulo tiroideo izquierdo. La TSH es normal y la ecografía muestra un nódulo hipoecoico de 14 mm, con bordes irregulares, microcalcificaciones y vascularización interna. 
+¿Cuál es el siguiente paso más apropiado en su manejo?
+#A. Gammagrafía de tiroides
+#B. Punción con aguja fina de la lesión
+#C. Brindar tranquilidad y reevaluar el nódulo después del parto
+#D. Resonancia magnética de cuello 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQReRck4--ZjSpAWX_WFCcQiAerU22gkGJxMEQCveshXtwM?width=2470&height=1600
+
+#5. Hombre de 68 años consulta por otalgia derecha de varios días de evolución. Esta mañana presentó dos episodios de mareo y estuvo a punto de caerse. Recibe trimetoprim-sulfametoxazol por una prostatitis bacteriana aguda en su cuarto día. Niega sintomatología asociada. Signos vitales: T: 36.7 °C; PA: 110/71 mmHg; FC: 92 lpm. En el conducto auditivo externo derecho se observan varias vesículas eritematosas, sin secreción; la membrana timpánica está íntegra. Presenta lee déficit motor en los músculos de la hemicara derecha y el resto del examen físico es normal. ¿Cuál es el tratamiento más adecuado para este paciente?
+#A. Gotas óticas de ciprofloxacino-dexametasona
+#B. Metilprednisolona IV 
+#C. Valaciclovir oral
+#D. Doxiciclina oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS6dPvYe2pLSoghv3VHBepWARMWucpDIA_yE3Yc6NvwlSw?width=2470&height=1600
+
+#1. Mujer de 41 años es llevada a urgencias después de una colisión vehicular. Tiene dolor y distensión abdominal, con signos vitales normales. Ante la sospecha de traumatismo abdominal cerrado, se solicita una ecografía FAST en la sala de reanimación. ¿Cuál de los siguientes conjuntos incluye sus cuatro ventanas principales?
+#A. Ventana subxifoidea, pelvis, cuadrante superior izquierdo y cuadrante superior derecho.
+#B. Pelvis, hipocondrio derecho, fosa ilíaca izquierda y espacio pleural.
+#C. Retroperitoneo, epigastrio y ambos flancos.
+#D. Pelvis, ambos hipocondrios y flanco derecho.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSRESz9fYjSSIuckEJ6rANYAc_61YzwdX-1DsDKBgPzggA?width=1232&height=1600
+
+#2. Hombre de 34 años consulta a urgencias tras caer desde cuatro metros de altura sobre el brazo izquierdo. Presenta dolor intenso y deformidad en el tercio medio del brazo, con crepitación y edema. No tiene antecedentes relevantes. PA: 100/65 mmHg; FC: 112 lpm; SatO₂: 98 %. La extremidad está pálida y fría, con llenado capilar >4 segundos y ausencia de pulso radial. ¿Cuál es la conducta inicial más apropiada?
+#A. Colocar una férula y mantenerlo en observación.
+#B. Realizar reducción cerrada inmediata y reevaluar la perfusión distal.
+#C. Solicitar angiotomografía antes de intervenir.
+#D. Trasladarlo directamente a cirugía vascular sin intentar la reducción.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ69ZaL0I3yRobOShKp2vMoAVxb1bsofgm-UQDQ2k3-1Hk?width=1236&height=1600
+
+#3. Hombre de 58 años consulta porque desea dejar de fumar. Fuma un paquete diario desde los 18 años y ha realizado varios intentos de cesación sin éxito. Niega síntomas depresivos. Tiene enfermedad coronaria y recibe ASA, enalapril, rosuvastatina y carvedilol. Los signos vitales y el examen físico son normales.
+¿Cuál es la mejor alternativa farmacológica para dejar de fumar?
+#A. Fluoxetina
+#B. Vareniclina
+#C. Parche transdérmico de nicotina 
+#D. Bupropión
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRCmZYathuASKssHuUK7e49AWxBbCwJtRDIVpRtb13dIsc?width=2474&height=1600
+
+#4. Varón de 31 años que, desde la adolescencia, presenta un patrón de personalidad marcado por desconfianza excesiva hacia los demás y una interpretación autorreferencial de las situaciones. Muestra rigidez en sus juicios sobre lo que considera justo o correcto, y una tendencia persistente al rencor, lo que ha generado conflictos reiterados en el trabajo y en sus relaciones personales, con dificultad para mantener estabilidad laboral. 
+¿Cuál es el diagnóstico más probable? 
+#A. Trastorno obsesivo-compulsivo.
+#B. Trastorno narcisista.
+#C. Trastorno esquizoide.
+#D. Trastorno paranoide.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTvK3Ii0Mm2R5Z34jGG2S8lAcpV405eSDpQkwkSr7W-Kmg?width=2470&height=1600
+
+#5. Con respecto a la Ley 1805 de 2016 sobre donación y trasplante de órganos en Colombia, ¿cuál de las siguientes afirmaciones describe correctamente la presunción legal de donación?
+#A. La ley considera donante solo a quien exprese su voluntad mediante un documento autenticado ante notario.
+#B. La ley obliga a los familiares de primer grado a autorizar la donación si no hay registro de la voluntad del fallecido.
+#C. La ley presume la donación, salvo que la persona haya manifestado formalmente su oposición en vida.
+#D. La ley establece que los órganos pertenecen al Estado tras la muerte y este decide su destino médico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSVQEcCvgFTQLfNA6TFeh91AVAvnT1IM9P5EQynnZ46mJM?width=1236&height=1600
+
+#1. Masculino de 58 años consulta por cuatro episodios de hemoptisis en las últimas 12 horas. Refiere tos crónica, pérdida de peso de 6 kg en dos meses y disnea mMRC 1. Tiene antecedente de tuberculosis tratada hace 15 años y tabaquismo con un índice de paquetes-año de 40. Signos vitales: PA de 128/78 mmHg, FC de 96 lpm, FR de 22 rpm y SatO₂ del 94% al aire ambiente. Se descarta sangrado de origen nasofaríngeo o gastrointestinal; el resto del examen físico es normal. El paciente permanece clínicamente estable, sin compromiso de la vía aérea. Rx de tórax: hiperinsuflación sin infiltrados.  ¿Cuál es la conducta inicial adecuada?
+#A. Broncoscopia diagnostica y terapéutica
+#B. TC de tórax contrastada
+#C. Embolización de la arteria bronquial mediante radiología intervencionista
+#D. Intubación orotraqueal inmediata
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRPaj4Y3D1pTIoJ-N6WPFKHAa8HmSthDDRQQkK-xrlM3AQ?width=2470&height=1600
+
+#2. Masculino de 60 años, antecedente de tabaquismo con IPA de 45 paquetes año, consulta por tos persistente desde hace 2 meses. Se realiza una tomografía de tórax que muestra un nódulo sólido de 2.2 cm en el lóbulo superior derecho con bordes espiculados y presencia de corona radiada (finas estriaciones que se extienden perpendicularmente desde la superficie del nódulo hacia el parénquima circundante). No hay calcificación ni contenido graso visible. No se identifica linfadenopatía mediastínica ni derrame pleural. ¿Cuál es la probable etiología de estos hallazgos?
+#A. Hamartoma pulmonar benigno.
+#B.  Granuloma calcificado secuelar.
+#C. Nódulo de alta probabilidad maligna.
+#D.  Malformación arteriovenosa pulmonar.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSYK894a8iKR4Y5WvBgrxwZAcIyffMwXmO7VWS4s_RA9lU?width=1234&height=1600
+
+#3. Hombre de 49 años consulta por cuadro de seis meses de evolución caracterizado por urgencia miccional, polaquiuria y nicturia, que lo obliga a levantarse tres veces por noche. Niega disuria, polidipsia u otra sintomatología. Como antecedente presenta hipertensión arterial en manejo con losartán y amlodipino. Al tacto rectal con próstata 40gr lisa y sin nódulos. El uroanálisis es normal, la ecografía de vías urinarias muestra próstata de 38cc con residuo postmiccional de 10%. Tiene un IPSS de 5 puntos. Se instruye sobre reducción de la ingesta de líquidos antes de dormir y evitar de irritantes vesicales.
+¿Cuál de las siguientes opciones representa una conducta adicional apropiado para este paciente?
+#A. Medir antígeno prostático específico (PSA)
+#B. Tamsulosina
+#C. Conducta expectante, sin estudios adicionales ni tratamiento farmacológico
+#D. Tamsulosina + dutasterida
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSH8FOg76f1Rb1eTVZQtumMAfUaubRIYLxWHfboVwja6Fw?width=2472&height=1600
+
+#4. Hombre de 29 años consulta por una masa escrotal derecha de dos meses de evolución, indolora y sin cambios de tamaño. Niega fiebre, pérdida de peso, secreción uretral, eritema o aumento de la temperatura local. Al examen se palpa una masa blanda, móvil, redondeada, bien delimitada e indolora, localizada posterolateralmente y separada del testículo derecho. Ecografía escrotal: lesión extratesticular de 7 mm, bien delimitada, anecoica, con refuerzo acústico posterior. 
+¿Cuál de las siguientes es la conducta más apropiada a continuación?
+#A. Solicitar marcadores séricos: alfa-fetoproteína, β-hCG y LDH, y remitir a valoración prioritaria por urología.
+#B. Manejo expectante con observación.
+#C. Realizar biopsia percutánea de la lesión y definir la conducta según el resultado.
+#D. Realizar seguimiento ecográfico periódico para vigilar cambios en el tamaño o las características.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSN4NTteKz-T5jIZAt3gjBAAcv59S4Xg1r_dUAzOSaAayM?width=2472&height=1600
+
+#5. Mujer de 59 años consulta por escapes urinarios progresivos durante el último año, los cuales resalta que son desencadenados por esfuerzos como reír o estornudar. Niega dolor en flanco, urgencia miccional nocturna, disuria o hematuria. Presentó menopausia hace 14 años y antecedente de tres partos vaginales sin complicaciones. Al examen físico se evidencia mucosa vaginal atrófica, sin otros hallazgos a la exploración. 
+¿Cuál de los siguientes es el tratamiento más adecuado?
+#A. Ordenar estudio urodinámico
+#B. Iniciar oxibutinina
+#C. Terapias de piso pélvico por fisioterapia
+#D. Cambios en el estilo de vida, medidas comportamentales y entrenamiento vesical
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS61-IUfgJCR7OZjmMqLwTfActwiRmwNHkFUcdubu8jhaQ?width=2472&height=1600
+
 #1. Samuel, 3 años, es valorado antes de una adenoamigdalectomía electiva. El TTPa es de 58 segundos y, al repetirlo con una nueva muestra, persiste en 55 segundos; el tiempo de protrombina, fibrinógeno y recuento plaquetario son normales. No ha presentado epistaxis, equimosis espontáneas ni sangrado excesivo con vacunas, aunque nunca ha sido sometido a cirugía. Su madre refiere menstruaciones abundantes y un tío materno tuvo sangrado prolongado después de una extracción dental. Samuel presentó una infección respiratoria viral tres semanas atrás. 
 ¿Cuál es la conducta inicial más adecuada?
 #A. Autorizar la cirugía, pues la ausencia de manifestaciones hemorrágicas y el tiempo de protrombina normal descartan una coagulopatía clínicamente relevante.
