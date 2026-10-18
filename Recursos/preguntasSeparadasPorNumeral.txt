@@ -1,3 +1,218 @@
+#1. Emilia, 18 meses, está hospitalizada por tres días de fiebre hasta 39,5 °C, vómitos y rechazo de la vía oral. En el uroanálisis obtenido por sonda vesical se evidencian esterasa leucocitaria positiva, abundantes leucocitos y nitritos negativos. Se inicia ceftriaxona empírica. A las 48 horas está mejor hidratada, pero persiste febril y no tolera los medicamentos orales. El urocultivo informa crecimiento de Enterococcus faecalis, mayor de 100.000 UFC/ml; el antibiograma está pendiente. Los hemocultivos permanecen negativos y la función renal es normal. No tiene alergias medicamentosas ni antecedentes de microorganismos resistentes. ¿Cuál sería el tratamiento de elección?
+#A. Cefepime intravenoso.
+#B. Ampicilina intravenosa.
+#C. Ceftriaxona intravenosa.
+#D. Amikacina intravenosa como monoterapia.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRtq0VuJRpSTIppcPD8MmobAUNaZpz5_IOtRSkTHRSwHlc?width=2472&height=1600
+
+#2. Luciana, 8 meses, inició alimentación complementaria a los 6 meses. En dos ocasiones presentó habones generalizados y prurito durante los primeros 15 minutos después de consumir huevo cocido, sin vómitos, dificultad respiratoria ni alteración del estado de conciencia. Las lesiones desaparecieron tras administrar un antihistamínico. Actualmente está asintomática y tiene pendiente valoración por alergología. Su madre pregunta si estos episodios obligan a modificar las próximas vacunas, ya que ha leído algunas cosas por internet. ¿Cuál es la recomendación más adecuada?
+#A. Posponer la triple viral hasta completar el estudio por alergología y demostrar tolerancia al alimento implicado.
+#B. Mantener la triple viral con administración habitual cuando corresponda y solicitar valoración especializada antes de aplicar fiebre amarilla.
+#C. Aplicar triple viral y fiebre amarilla en dosis fraccionadas, bajo supervisión especializada.
+#D. Mantener todas las vacunas sin precauciones específicas, porque la reacción se limitó a manifestaciones cutáneas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSlrfvN-xa-QolzupT3bwkfAahgxTy192S4HWHY2bnoCG8?width=2472&height=1600
+
+#3. Tomás, 9 años y 28 kg, consulta por cuatro días de fiebre, cefalea, mialgias y náuseas. Una prueba de NS1 realizada el segundo día fue positiva. Desde hace ocho horas está afebril, pero presenta dolor abdominal continuo, acompañado de 3 vómitos en las últimas tres horas. Está alerta, con extremidades calientes, pulsos de buena amplitud y llenado capilar de 2 segundos. FC 104, PA 105/65 y diuresis conservada. El abdomen es doloroso, sin signos de irritación peritoneal. En paraclínicos: Hto 43 (36 el día anterior) y plaquetas 92.000 (el día anterior en 148.000). No presenta sangrado ni dificultad respiratoria. ¿Cuál es la conducta inicial más adecuada?
+#A. Hospitalizar e iniciar un cristaloide isotónico a 10 ml/kg durante una hora, con reevaluación clínica y del hematocrito.
+#B. Administrar ondansetrón y realizar una prueba de tolerancia oral; si mejora, dar alta con control del hemograma en 24 horas.
+#C. Administrar un cristaloide isotónico a 20 ml/kg en 15 minutos y repetirlo hasta normalizar el hematocrito.
+#D. Hospitalizar con líquidos de mantenimiento y reservar la expansión intravenosa para cuando aparezca hipotensión.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRlOR9_tIHZRLHsqfW_ZkoTAbv0q8V43NpWfDow8NXohPQ?width=2472&height=1600
+
+#4. Nicolás, de 8 años, consulta por dolor intenso en ambas pantorrillas y dificultad para caminar, un día después de la resolución de un cuadro de fiebre, tos y rinorrea. No refiere trauma, ejercicio intenso ni medicamentos nuevos. Está alerta, hemodinámicamente estable, con mucosas secas y dolor muscular bilateral; fuerza, sensibilidad y reflejos conservados. Se encuentra hiporéxico, según la madre oligúrico, sin cambios visibles en el color de la orina. Los exámenes muestran CPK 12.600, creatinina 0,5, potasio 4,4 y bicarbonato 23. La cintilla urinaria reporta sangre 3+, pero el sedimento muestra 0–2 eritrocitos por campo. 
+¿Cuál es la conducta inicial más adecuada?
+#A. Dar alta con reposo e hidratación oral, porque el antecedente viral y la creatinina normal favorecen una evolución benigna.
+#B. Hospitalizar e iniciar cristaloides isotónicos intravenosos, con vigilancia de diuresis, función renal y electrolitos.
+#C. Hospitalizar e iniciar cristaloides con bicarbonato para alcalinizar la orina de manera preventiva.
+#D. Mantener líquidos de mantenimiento y añadir furosemida para aumentar la eliminación renal de pigmentos musculares.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR1HORJjbwyTIkLhdLeA6mzAb1LMfS6NoHFmR3PgKj2_Lw?width=2472&height=1600
+
+#5.  Renata, de 3 años, tiene dermatitis atópica desde la lactancia. Llevada por la madre a su consulta por un brote de 48 horas de evolución, que comenzó en las mejillas y se extendió al cuello y la parte superior del tórax. Su madre refiere que, a diferencia de los episodios habituales, las lesiones le duelen al bañarla y tocarla. Ha presentado fiebre hasta 38,5 °C. El día anterior recibió cefalexina por sospecha de infección bacteriana, pero siguen apareciendo lesiones. Al examen físico se observan pequeñas vesículas de tamaño similar y erosiones redondeadas, algunas con costras amarillentas, sobre áreas de eccema. Está alerta y tolera líquidos. No hay lesiones orales, palmoplantares ni perioculares. ¿Cuál es la conducta inicial más adecuada?
+#A. Continuar cefalexina como único tratamiento y reevaluar al completar 72 horas.
+#B. Intensificar el corticoide tópico y añadir un antihistamínico para controlar la exacerbación.
+#C. Iniciar aciclovir sistémico sin confirmación virológica.
+#D. Obtener una muestra para PCR de herpes simple y esperar resultado.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQStUeH5lC55RLTuPUOGA7ZuAb3C_sKldZLegkHzqX_ooIM?width=2472&height=1600
+
+#1. Hombre de 71 años con ERC estadio V, sin diálisis durante los últimos 6 días, consulta por debilidad, parestesias y sensación de latidos lentos. Presenta PA 98/62 mmHg, FC 36 lpm y SatO₂ 93%. Está somnoliento y el EKG evidencia ondas T picudas, ensanchamiento del QRS, prolongación del PR y desaparición de la onda P. Poco después pierde el conocimiento y desarrolla taquicardia ventricular sin pulso. ¿Cuál de las siguientes intervenciones debe realizarse de forma inmediata?
+#A. RCP de alta calidad, desfibrilación inmediata y adrenalina IV.
+#B. Glucosa al 50 % + 10 UI de insulina IV, bicarbonato IV y posterior desfibrilación a 200 J.
+#C. Cardioversión sincronizada y amiodarona IV.
+#D. RCP de alta calidad, desfibrilación inmediata y gluconato de calcio IV.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSVj2x8i4YQQIZdyDEj1MH7ARjvA0zcX68k_ih9IXs59HA?width=2472&height=1600
+
+#2. Niño de seis años, sin AP conocidos, colapsa de forma súbita mientras juega en una unidad deportiva. Usted se encuentra en el lugar y presencia el evento, acude de inmediato y confirma que el menor no responde, no respira y no tiene pulso. No hay otros adultos o reanimadores en la escena inmediata, pero cuenta con su teléfono y un DEA ubicado a 20 metros de distancia. Tras confirmar el paro cardiorrespiratorio, ¿cuál de las siguientes es la conducta inicial más adecuada?
+#A. Iniciar compresiones a 100–120/min y esperar un segundo reanimador para activar emergencias.
+#B. Realizar 5 ciclos de RCP antes de activar emergencias y buscar el DEA.
+#C. Activar emergencias y buscar el DEA antes de iniciar las compresiones.
+#D. Realizar solo ventilaciones de rescate durante 2 minutos y reevaluar.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTXQpGejpc9RaxRI7gbGFthAQeQpPyV-YggoABKjrPSPbw?width=2472&height=1600
+
+#3. Hombre de 29 años, sin antecedentes de interés, consulta por erección persistente y dolorosa de 5 horas de evolución, iniciada espontáneamente al despertar y sin estímulo sexual ni antecedente de trauma perineal. Refiere episodios similares previos, de aproximadamente una hora de duración, con resolución espontánea, además de fatiga de varios meses. Signos vitales estables. A la exploracion física se evidencia evidencia hepatomegalia y esplenomegalia; no se palpan adenopatías.  El pene se encuentra rígido y doloroso, con glande blando e ingurgitación venosa; el escroto es normal y el resto del examen físico no muestra alteraciones.
+¿Qué prueba diagnóstica inicial sería la más apropiada para establecer la etiología del cuadro clínico?
+#A. Prueba de anticuerpos heterófilos.
+#B. Resonancia magnética lumbosacra.
+#C. Hemoleucograma con extendido de sangre periférica.
+#D. Biopsia de médula ósea.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSSdk6A2h2fRZK6QqKnBNMHASaEORNMOutv8taGNTu-a9k?width=2472&height=1600
+
+#4. Recién nacida de tres días de vida, producto de parto vaginal, es llevada al servicio de urgencias por secreción ocular purulenta abundante de 24 horas de evolución. La madre reside en una zona de difícil acceso, no asistió a controles prenatales y el parto fue atendido por una partera. Al examen presenta edema palpebral bilateral, hiperemia conjuntival intensa y abundante secreción purulenta, sin eritema en los cantos mediales. Signos vitales estables y en buenas condiciones generales. Además de tomar muestra de la secreción para cultivos, ¿Cuál es la conducta más adecuada?
+#A. Eritromicina tópica
+#B. Ceftriaxona IM
+#C. Eritromicina oral
+#D. Moxifloxacino tópico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQRvrVAfwLDSKTQ0Fft911KAT-XU3wWtdgwtjDG7F_trXk?width=1236&height=1600
+
+#5. Mujer de 42 años consulta porque desde hace varios días presenta deterioro progresivo de la visión en el ojo izquierdo, acompañado de la percepción de “manchas flotantes” en el campo visual. Niega dolor ocular, cefalea o fiebre. Tiene antecedente de infección por VIH con pobre adherencia a la terapia antirretroviral. Al examen presenta disminución de la agudeza visual en el ojo izquierdo. El fondo de ojo muestra múltiples lesiones amarillo-blanquecinas adyacentes a la fóvea y distribuidas a lo largo de los vasos retinianos.
+¿Cuál es el diagnóstico más probable?
+#A. Retinopatía por VIH 
+#B. Toxoplasmosis ocular
+#C. Queratitis herpética
+#D. Retinitis por CMV
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSsK6D3C-xcQYU56zKCBDqcAWZwHHCCPFDVeAvVtq8d-_s?width=2470&height=1600
+
+#1. Lactante de 14 meses es hospitalizado por desnutrición aguda severa. Tras estabilización inicial, se inicia realimentación con fórmula terapéutica. A las 48 horas presenta taquipnea progresiva, aumento de la frecuencia cardiaca, retracciones subcostales, roncus a la auscultación, edema periférico leve y alteración del estado de conciencia. No presenta fiebre ni signos clínicos de infección.
+¿Cuál es la conducta más apropiada en este momento?
+#A. Administrar bolos de líquidos intravenosos para corregir el compromiso hemodinámico.
+#B. Reducir a la mitad el volumen de alimentación actual y monitorizar estrechamente.
+#C. Suspender completamente la alimentación enteral e iniciar nutrición parenteral total.
+#D. Aumentar el aporte calórico para corregir rápidamente el déficit nutricional.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSz5V1DpGqzQqjj3EZdxrFXAaccQPCwpI_4nZ44k96wB2I?width=2470&height=1600
+
+#2. Recién nacida de 38 semanas, producto de embarazo sin complicaciones, se encuentra en alojamiento conjunto en la ciudad de Cartagena, asintomática y con adecuada adaptación neonatal. A las 26 horas de vida se realiza tamizaje de cardiopatías congénitas mediante pulsioximetría, encontrando saturación preductal de 94% en mano derecha y postductal de 94% en pie derecho, sin diferencia entre ambas mediciones. El examen físico es normal, con buena perfusión periférica y sin soplos. El personal de salud duda sobre la interpretación del resultado y la conducta a seguir.
+¿Cómo se clasifica este resultado de tamizaje?
+#A. Tamizaje negativo.
+#B. Tamizaje positivo.
+#C. Tamizaje dudoso que requiere repetición.
+#D. Resultado inválido por técnica inadecuada.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRh9h8nKiArSZhN83Q90SmVAc_EpglrjN2gn0iFJ3HSMsQ?width=1236&height=1600
+
+#3. Recién nacida de 39 semanas, con 4 horas de vida, hija de madre con diagnóstico de VIH. La madre no recibió terapia antirretroviral durante el embarazo y se desconoce su carga viral al momento del parto. El parto fue vaginal y no hubo complicaciones. La recién nacida se encuentra clínicamente estable.
+¿Cuál es la conducta más apropiada en este momento?
+#A. Iniciar terapia antirretroviral completa como infección confirmada.
+#B. Iniciar profilaxis combinada con zidovudina, lamivudina y nevirapina.
+#C. Iniciar zidovudina en monoterapia.
+#D. Iniciar nevirapina y lamivudina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTLMdSfux5iR6Nk9S72UTdNAXyhg9ED2wP6nFSovT9PqT8?width=1236&height=1600
+
+#4. Niño de 4 años se despierta bruscamente durante la noche con dificultad respiratoria, tos metálica y estridor inspiratorio. No ha presentado fiebre ni síntomas catarrales en los días previos. El episodio mejora espontáneamente en pocas horas. Al examen no hay sialorrea, compromiso del estado general ni postura en trípode.
+¿Cuál de las siguientes medidas no estaría indicada en el manejo inicial?
+#A. Exponer al aire frío.
+#B. Antibioterapia biconjugada: ceftriaxona + vancomicina 
+#C. Administrar adrenalina inhalada.
+#D. Corticoterapia con dexametasona.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTSe9eUAydcSKJGFzPAkbnsAUeonpTKW36Aczphxwi7Bc0?width=1236&height=1600
+
+#5. Niño de 11 años consulta para un chequeo. Practica fútbol recreativo cinco veces por semana. Niega síncope, dolor torácico o disnea. No hay antecedentes familiares de muerte súbita. El examen físico es normal. Se realiza ECG que evidencia inversión profunda de la onda T en derivaciones inferolaterales y QTc de 490 ms. La frecuencia cardíaca es de 58 lpm.
+¿Cuál es la conducta más adecuada?
+#A. Repetir ECG en seis meses sin restricción deportiva.
+#B. Suspender la actividad física y remitir a cardiología pediátrica.
+#C. Iniciar profilaxis con b-bloqueador 
+#D. Considerar los hallazgos fisiológicos del ejercicio y autorizar actividad física.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS1JJyKpioCTq80NI0femr4Ae67_rl0xwiiP3l0zDEm_LY?width=2470&height=1600
+
+#1. Mujer de 59 años es evaluada por un episodio de hematuria macroscópica ocurrido la semana anterior. Niega nuevos episodios, dolor en flancos, traumatismo o esfuerzo físico asociado. No fuma ni toma medicamentos. El examen físico y los signos vitales son normales. El uroanálisis muestra 0–2 leucocitos/hpf, 10–15 eritrocitos isomórficos/hpf, sin proteinuria, esterasa leucocitaria ni nitritos. Creatinina 0,9 mg/dL. La urografía por tomografía no evidencia cálculos, masas ni quistes.
+¿Cuál es el siguiente estudio diagnóstico más apropiado?
+#A. Biopsia renal.
+#B. Cistoscopia.
+#C. Repetir el uroanálisis.
+#D. Citología urinaria.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQaq2wt3Dp4Qqkw2aE0MFH_AcsYAL2RS23Pfhz0rva1zUc?width=2468&height=3268
+
+#2. Masculino de 34 años, consulta por debilidad progresiva de 48 horas de evolución. Refiere el cuadro inició con visión borrosa, seguido de disartria y debilidad en miembros superiores que posteriormente comprometió miembros inferiores. A la revisión por sistemas niega fiebre o síntomas respiratorios/gastrointestinales recientes. A la exploración física se documenta ptosis bilateral, diplopía, disartria, debilidad simétrica de predominio en miembros superiores (en los mismos 2/5 y en inferiores 4/5) con reflejos osteotendinosos disminuidos sin alteración sensitiva. En las extremidades se identifican múltiples equimosis sugestivas de venopunción.
+¿Cuál es el diagnóstico más probable?
+#A. Miastenia gravis
+#B. Síndrome de Guillain-Barré
+#C. Botulismo
+#D. Crisis miasténica
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTZSAQCrsVzSLh7sKXNIchQAdl8rlGk9t7zVv6OxNieTZA?width=1236&height=1596
+
+#3. Mujer de 28 años, con 9 semanas de gestación, consulta por dolor de cabeza recurrente. Tiene antecedente de migraña previamente controlada con AINEs; desde el embarazo, las crisis son más frecuentes e intensas, para lo cual ha estado usando acetaminofén. En el último mes ha presentado seis episodios asociados a náuseas y vómito con requerimiento de manejo en urgencias y necesidad de reposo en ambiente oscuro por varias horas. No tiene otras comorbilidades; su única medicación son los micronutrientes. SV: PA 120/80 mmHg, FC 72/min. FCF 165/min. Examen neurológico sin alteraciones.
+¿Cuál es la terapia preventiva más apropiada?
+#A. Topiramato
+#B. Propranolol
+#C. Valproato
+#D. Sertralina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRuuyvsE0qvSYjIX9wn5koIAftv96kxyycqtaY0WRy5CiE?width=2474&height=1600
+
+#4. Niño de 10 años, diagnosticado recientemente de apendicitis aguda no complicada. Pesa 27 kg. Se encuentra hemodinámicamente estable, con buen estado nutricional, sin signos clínicos de deshidratación y con estudios de laboratorio dentro de rangos normales. Dado que debe permanecer en ayuno, se decide iniciar líquidos intravenosos de mantenimiento.
+#A. Suero mixto. Volumen total: 1.640 mL/día. Velocidad de infusión: 68 mL/h.
+#B. Suero mixto. Volumen total: 2.400 mL/día. Velocidad de infusión: 100 mL/h.
+#C. Solución salina hipertónica. Volumen total: 1.200 mL/día. Velocidad de infusión: 50 mL/h.
+#D. Solución salina isotónica. Volumen total: 2.200 mL/día. Velocidad de infusión: 90 mL/h.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRnIwTx-p7kS7CVePLrfU54AfmTbDAs2cxqjXpnQdQM8AI?width=2474&height=1600
+
+#5. Mujer de 32 años, G3P2, con 26 semanas de gestación, acude a urgencias por sangrado vaginal que comenzó después de relaciones sexuales. Refiere haberse despertado en un charco de sangre rojo brillante y continúa empapando una toalla sanitaria cada hora. No ha asistido a control prenatal este embarazo; ecografía a las 10 semanas mostró embarazo intrauterino único. Antecedentes de 2 cesáreas a término. Fumaba 1 paquete/día antes del embarazo. SV: PA 120/75 mmHg, FC 91 lpm. Cardiotocografía: FCF basal 138 lpm con aceleraciones, sin desaceleraciones, variabilidad moderada; actividad uterina irregular. Abdomen con útero grávido no doloroso. En especuloscopia: grandes coágulos en bóveda vaginal, cérvix cerrado y sangrado activo por el orificio cervical.
+¿Cuál es el diagnóstico más probable?
+#A. Vasa previa
+#B. Desprendimiento prematuro de placenta normoinserta
+#C. Placenta previa
+#D. Ruptura uterina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTu7rzeRi0gQKoDSzH2BjW2AaX7oL-c6CHoNJpf1mWKx0A?width=2474&height=1600
+
+#1. Masculino de 57 años, asintomático, acude a control de rutina. Realiza entrenamiento de fuerza 3 veces por semana y camina 40 minutos 2 veces por semana. Refiere alimentación generalmente saludable, aunque consume comidas fuera de casa con frecuencia. Nunca ha fumado. Tiene antecedente de hipertensión arterial en tratamiento con losartán e hidroclorotiazida. PA 118/72 mmHg, IMC 28 kg/m²; examen físico sin alteraciones. Laboratorios: CT 218 mg/dL, HDL 43 mg/dL, LDL 144 mg/dL, TG 155 mg/dL. Se calcula un riesgo de enfermedad cardiovascular aterosclerótica a 10 años de 7,6% mediante PREVENT-ASCVD. Según las recomendaciones actuales ACC/AHA, ¿cuál es el tratamiento hipolipemiante inicial más apropiado para este paciente?
+#A. Recomendar únicamente cambios en el estilo de vida sin iniciar tratamiento farmacológico 
+#B. Evolocumab
+#C. Ezetimiba
+#D. Rosuvastatina 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQhc--X24WWQZttEvqOSZMKATEWqhf5oaUUb1fhWY8eoxU?width=2474&height=1600
+
+#2. Masculino de 24 años es llevado a urgencias tras consumir cocaína en una fiesta hace aproximadamente 1 hora. Refiere dolor torácico opresivo intenso. Presenta agitación psicomotora marcada y diaforesis profusa. Signos vitales: FC de 142 lpm, PA de 196/118 mmHg, FR de 24 rpm y Temperatura de 38.9°C. Al examen físico se evidencia hiperreflexia, piel caliente y húmeda, midriasis bilateral y temblor fino. El electrocardiograma revela taquicardia sinusal sin cambios isquémicos agudos. ¿Cuál de los siguientes medicamentos se encuentra contraindicado en este contexto? 
+#A. Diazepam.
+#B. Labetalol.
+#C. Fentolamina.
+#D. Nitroglicerina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRVgWY1TBgIR5R17_KvWBmeATB3lu7mMc1wJVFQl7UPe3w?width=2474&height=1600
+
+#3. Mujer de 38 años, previamente sana, consulta por episodios de mareo de cinco meses de evolución, descritos como sensación de giro del entorno, con duración de 30 minutos a varias horas, asociados a náuseas, vómitos ocasionales y desequilibrio intermitente. Hace dos años presentó hipoacusia neurosensorial izquierda confirmada por audiometría, asociada a tinnitus. RM cerebral realizada hace unos meses sin alteraciones. Al examen físico, signos vitales normales, IMC de 31; Weber lateraliza hacia el oído derecho y Rinne es positivo bilateralmente; el resto del examen otoscópico es normal. La maniobra de Dix-Hallpike izquierda provoca mareo, sin vértigo ni nistagmo.
+¿Cuál es el manejo más apropiado?
+#A. Esteroides intratimpánicos y remitir a rehabilitación vestibular.
+#B. Dieta baja en sodio, limitar alcohol y cafeína y remitir a rehabilitación vestibular.
+#C. Remitir a nutrición para lograr pérdida del 10% del peso e iniciar prednisona a dosis altas por 2 semanas.
+#D. Dieta baja en sodio, limitar alcohol y cafeína, e iniciar tiazida más supresor vestibular.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQSbmT2iKr8R7IlHqx8d3_XATs0G2clD20UUxn7wbA_pUw?width=2474&height=1600
+
+#4. Varón de 51 años acude al servicio de urgencias de segundo nivel por dolor intenso, de carácter sordo, y visión borrosa en el ojo izquierdo, de unas horas de evolución. Refiere también ver halos alrededor de las luces. Tiene antecedente de hipermetropía y cataratas en ambos ojos. Examen físico: PA 160/91 mmHg, FC 97 lpm. Tonometría ocular izquierda: 37 mmHg; reacción hiperémica ciliar y conjuntival; pupila de 5 mm de diámetro; edema de córnea. Agudeza visual: 20/60. El globo ocular está tenso y doloroso a la palpación.
+¿Cuál de los siguientes tratamientos no usaría en este paciente?
+#A. Corticoides tópicos
+#B. Midriáticos
+#C. Manitol intravenoso
+#D. Mióticos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT1QaVxkEC5QLcYucGF7UmDAQ29BdCNfqSYUVWJGVUXuLc?width=2474&height=1600
+
+#5. Mujer de 75 años es valorada en urgencias por historial de siete deposiciones de color rojo vinoso en las últimas 28 horas y dolor abdominal leve en el cuadrante inferior. No se ha evidenciado sangrado activo durante las últimas ocho horas. Antecedentes: hipertensión y enfermedad coronaria. Medicación actual: losartán, hidroclorotiazida, ASA 100 mg/día, rosuvastatina, pantoprazol y carvedilol. Signos vitales: TA 140/80 mm Hg, FC 81 lpm. Abdomen blando, no doloroso. Laboratorio: hemoglobina 9.8 g/dL.
+¿Cuál es la conducta más adecuada a seguir?
+#A. Suspender ASA y ordenar endoscopia digestiva alta.
+#B. Continuar ASA y ordenar angioTAC.
+#C. Continuar ASA y ordenar colonoscopia.
+#D. Continuar ASA y ordenar gammagrafía con hematíes marcados.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSRgn8_2pR2R5xFQFKkZIbMAQZyf8iQ0Y867CvXDnwBwY8?width=2474&height=1600
+
 #1. Antonio,  4 años, recibió clindamicina por un absceso cutáneo ya resuelto. Durante el tratamiento presentó cuatro deposiciones líquidas en un día, por lo cual se realizaron estudios en materia fecal, donde se encontraron positivas tanto la prueba de amplificación de ácidos nucleicos (NAAT) para C. difficile como la prueba de toxina. La clindamicina se suspendió ayer; hoy ha tenido una sola deposición líquida, tolera líquidos y alimentos, está afebril y no presenta dolor abdominal ni signos de deshidratación. ¿Cuál es la conducta más adecuada?
 #A. Iniciar vancomicina oral durante 10 días, porque ambas pruebas positivas obligan a tratar de inmediato.
 #B. Iniciar metronidazol oral durante 10 días, porque la diarrea apareció después de recibir clindamicina.
