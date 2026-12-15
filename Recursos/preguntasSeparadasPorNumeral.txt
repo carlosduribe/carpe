@@ -1,3 +1,171 @@
+#1. Mariana, 10 años, consulta por tres episodios de hematemesis y una deposición negra, brillante y fétida en las últimas seis horas. Recibió ibuprofeno durante cuatro días por odinofagia. No tiene hepatopatía conocida. Está alerta, con FC de 118 lpm, PA de 105/65 mmHg y llenado capilar de 2 segundos; presenta dolor epigástrico sin irritación peritoneal ni esplenomegalia. La hemoglobina inicial es de 12,4 g/dL, con plaquetas y coagulación normales. Durante la observación presenta otro vómito en “cuncho de café”. Se inicia ayuno, acceso venoso y un inhibidor de bomba de protones intravenoso. Cuatro horas después, sin bolos de líquidos, la hemoglobina es de 10,1 g/dL y conserva adecuada perfusión. ¿Cuál es la conducta más adecuada?
+#A. Continuar supresión ácida y diferir la endoscopia hasta después de 72 horas si no presenta hipotensión.
+#B. Coordinar endoscopia digestiva alta dentro de las primeras 24 horas, con vigilancia clínica y hematológica.
+#C. Transfundir glóbulos rojos antes de la endoscopia por el descenso de hemoglobina superior a 2 g/dL.
+#D. Dar egreso con supresión ácida oral y endoscopia ambulatoria si tolera líquidos y no vuelve a vomitar.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTd0YgGwmWORJ0_q88wz1Y4AfiAWLOi5IPJC4GrKAE6QmQ
+
+#2. Samuel, de 26 días, nacido a término y sin antecedentes perinatales relevantes, consulta por tres días de tos ocasional y fiebre documentada hasta 39 °C. Durante la valoración presenta mirada fija, movimientos clónicos de las extremidades y cianosis peribucal durante 20 segundos, con resolución espontánea. Permanece somnoliento durante tres minutos y luego recupera su comportamiento habitual. Tras el episodio está reactivo, con adecuada perfusión, sin dificultad respiratoria ni déficit neurológico evidente. La fontanela está normotensa y la glucemia capilar es de 92 mg/dL. Su madre refiere que ella presentó convulsiones febriles durante la infancia. ¿Cuál es la conducta más adecuada durante la hospitalización de Samuel?
+#A. Obtener hemocultivo y urocultivo, e iniciar antibióticos intravenosos; reservar la punción lumbar para cultivos positivos.
+#B. Obtener hemocultivo, urocultivo y líquido cefalorraquídeo si es seguro, e iniciar tratamiento antimicrobiano empírico intravenoso.
+#C. Obtener hemocultivo, urocultivo y PCR/VSG; iniciar antibióticos y estudiar el líquido cefalorraquídeo si estos últimos están elevados.
+#D. Obtener hemocultivo, urocultivo y videoelectroencefalograma; iniciar antimicrobianos si presenta recurrencia o deterioro clínico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQjbIlRI-gYRoAAyoBBlqH8AVMV3lZEstMKNvyD96COofE
+
+#3. Emiliano,  20 meses, previamente sano, consulta por rinorrea de dos días y aparición nocturna de tos metálica y disfonía. Al ingreso está alerta, con estridor inspiratorio en reposo, tirajes supraesternales e intercostales moderados y murmullo vesicular conservado en ambos campos. Al examen físico con T 37,8 °C y SatO2 de 97% al aire ambiente. No presenta sialorrea, disfagia ni aspecto tóxico. Recibe dexametasona oral de 0,6 mg/kg y una nebulización de adrenalina. A los 45 minutos está tranquilo, sin estridor en reposo ni tirajes, tolera líquidos y conserva saturación normal. Sus padres viven cerca del hospital, cuentan con transporte y preguntan si pueden llevarlo a casa. ¿Cuál es la conducta más adecuada?
+#A. Dar egreso con signos de alarma, por la resolución del estridor y la adecuada tolerancia oral.
+#B. Administrar budesonida nebulizada antes del egreso para prevenir la recurrencia del estridor.
+#C. Continuar observación hasta completar tres horas desde la adrenalina y considerar egreso si mantiene la mejoría.
+#D. Hospitalizar durante 24 horas porque el estridor inicial en reposo indica riesgo elevado de deterioro.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRgbQWiiIrgToclKN3NVd25AVvHpEVe3JkwM05YtZRqGbs
+
+#4. Tomás, 4 años, consulta por diez meses de deposiciones infrecuentes y dolorosas, iniciadas durante el entrenamiento de esfínteres. Evacúa heces duras de gran diámetro cada siete a diez días, únicamente en pañal, y suele cruzar las piernas y contraer los glúteos cuando siente deseos de defecar. Antes de las deposiciones presenta distensión abdominal e hiporexia. Sus padres administran polietilenglicol de forma intermitente y lo suspenden cuando aparecen heces líquidas. Tiene crecimiento y desarrollo normales, sin antecedente de expulsión tardía del meconio. Está en buenas condiciones, con distensión leve y una masa fecal firme palpable en hipogastrio y fosa ilíaca izquierda. El examen perianal, lumbosacro y neurológico es normal. ¿Cuál es la conducta inicial más adecuada?
+#A. Iniciar polietilenglicol a 0,4 g/kg/día y ajustar según la consistencia de las deposiciones.
+#B. Administrar polietilenglicol a 1–1,5 g/kg/día durante tres a seis días y luego continuar mantenimiento.
+#C. Suspender el polietilenglicol e iniciar fibra soluble y entrenamiento programado para la defecación.
+#D. Realizar desimpactación manual y después iniciar un laxante osmótico diario.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRr49VX5TM2RYpthAU3FKQyAc5CRi88v6bUDWRSO-UopE0
+
+#5. Valentina, de 6 años, consulta una hora después de caer en el patio y golpearse el labio superior contra el borde de una mesa. No presentó pérdida de conciencia ni vómito y conserva su comportamiento habitual. Tiene una laceración lineal de 1 cm, poco profunda, que cruza el borde del bermellón y contiene pequeños restos de tierra. No hay tejido desvitalizado, lesiones dentales ni signos de fractura facial. Se realiza irrigación abundante, se retira todo el material visible y se prepara la reparación de la herida. El carné de vacunación documenta únicamente dos dosis de vacuna con componente antitetánico, administradas a los 2 y 4 meses. No recibió dosis posteriores ¿Cuál es la profilaxis antitetánica indicada?
+#A. Administrar únicamente una vacuna con componente antitetánico, porque han transcurrido más de cinco años desde la última dosis.
+#B. Administrar una vacuna con componente antitetánico, sin inmunoglobulina, porque tiene dosis previas documentadas.
+#C. Administrar una vacuna con componente antitetánico e inmunoglobulina antitetánica en sitios diferentes.
+#D. Administrar únicamente inmunoglobulina antitetánica, porque aún no corresponde un refuerzo de vacuna.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSuhjX95aAcTLnMXoawTtv7AY_HVzkQ4Z9JOKtj6U2h56Q
+
+#1. Masculino de 51 años, quien acude a consulta con resultados de exámenes realizados durante una valoración médica ocupacional para ingresar a un nuevo puesto de trabajo, en los que se identificó una TSH alterada. Niega palpitaciones, temblor en las manos, diaforesis o pérdida de peso. Como antecedente tiene diabetes tipo 2, en tratamiento con losartán, metformina y empagliflozina, sin otros antecedentes de interés. Examen fisico: signos vitales estables, glándula tiroides de tamaño conservado, no dolorosa y sin nódulos palpables. El resto de la exploración física es anodina. Labs: TSH de 0,25 mUI/L y T4 libre de 1,2 ng/dL.
+¿Cuál es la conducta más apropiada en este paciente?
+#A. Solicitar ecografía Doppler de tiroides
+#B. Iniciar tratamiento con metimazol
+#C. Repetir TSH en seis semanas
+#D. Solicitar anticuerpos contra el receptor de TSH (TRAb)
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTXz4kaLbCFQbnxko9REnOEAf8f0Ppq7mk-PUDv2ROTY7c
+
+#2. Femenina de 56 años, quien acude a control por cifras elevadas de presión arterial. Hace tres meses presentó PA de 126/78 mmHg, por lo que se recomendaron cambios en el estilo de vida y mediciones domiciliarias de presión arterial (AMPA). En la consulta actual, los registros muestran una PA promedio diurna de 138/84 mmHg. Tiene antecedentes de diabetes tipo 2 y dislipidemia, ambas en adecuado manejo con metformina, empagliflozina y atorvastatina. Al examen físico presenta PA de 124/76 mmHg, sin otras alteraciones. Labs: Cr 0,8 mg/dL, Na+ 140 mEq/L, K+ 4,2 mEq/L y relación albúmina/creatinina urinaria de 12 mg/g.
+¿Cuál es la conducta más apropiada para esta paciente?
+#A. Iniciar tratamiento con espironolactona
+#B. Iniciar tratamiento con telmisartán
+#C. Continuar modificaciones del estilo de vida y reevaluar en tres meses
+#D. Mantener observación y seguimiento en un año
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQShfXqkc3MeRLpv6zGls88TAfoffs58md-VsJ5jfaHnjJA
+
+#3. Masculino de 63 años, quien acude acompañado de su esposa por cambios del comportamiento de un año de evolución. Presenta dificultades para realizar actividades habituales, como efectuar reparaciones sencillas en el hogar, y ha descuidado el pago de los servicios públicos, cambios que su esposa atribuía al envejecimiento. También ha desarrollado conductas inapropiadas, como besar y abrazar a mujeres desconocidas y hacer propuestas sexuales a mujeres más jóvenes por dinero, sin mostrar preocupación cuando su esposa lo confronta. Recientemente comenzó a fumar y pasa gran parte del día viendo programas de fútbol, contenidos por los que antes no mostraba interés.
+¿Cuál es el diagnóstico más probable?
+#A. Enfermedad de Alzheimer
+#B. Demencia frontotemporal
+#C. Demencia con cuerpos de Lewy
+#D. Demencia vascular
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSUFAmsPWOcT5VQ77Vgx4dcAc_J3svkCdBqyw0l6bEQrD8
+
+#4. Masculino de 21 años, estudiante universitario que reside en una vivienda compartida, es llevada a urgencias por fiebre, cefalea intensa, náuseas, vómitos y mialgias generalizadas de inicio súbito hace pocas horas. Previamente se encontraba asintomática. Su pareja niega antecedentes de interés o consumo de sustancias psicoactivas. Signos vitales: T 39,3 °C, PA 90/58 mmHg y FC 126 lpm. Al examen físico se encuentra somnolienta, con apertura ocular únicamente ante estímulos verbales repetidos, rigidez nucal, dolor intenso a la palpación de las extremidades, piel moteada y extremidades frías. Auscultación pulmonar normal. Hemograma: hematocrito 35 % y leucocitos 19.200/mm³.
+¿Cuál es la mejor conducta inicial?
+#A. Hemocultivos, antibióticos IV, aciclovir IV y punción lumbar
+#B. TC simple de cráneo, punción lumbar y antibióticos IV según resultados
+#C. Hemocultivos, antibióticos IV y punción lumbar
+#D. Hemocultivos, antibióticos IV y TC simple de cráneo
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQRKidlAmIaQpMflPLNYuM3AWmuzHRxyJNyrOhkhfjOos4
+
+#5. Femenina de 69 años, quien acude a valoración prequirúrgica semanas antes de una colecistectomía laparoscópica electiva. Tiene antecedentes de fibrilación auricular, y diabetes tipo 2, en manejo con apixabán, metoprolol, rosuvastatina, metformina y empaglifozina. Al examen físico presenta signos vitales normales, con ritmo cardíaco irregularmente irregular a la auscultación, sin otras alteraciones. Labs: Na+ 139 mEq/L, K+ 4,3 mEq/L, Cr 0,9 mg/dL.
+¿Cuál es la conducta más apropiada para el manejo de la anticoagulación preoperatoria?
+#A. Cambiar apixabán por HBPM subcutánea 2 días antes de la cirugía
+#B. Continuar apixabán durante el perioperatorio
+#C. Suspender apixabán 1 día antes de la cirugía
+#D. Cambiar apixabán por aspirina 1 día antes de la cirugía
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT5gpHxZ-3MToFPMVRc5r7aAf6QV9JKlmQkUevLo_wPQdY
+
+#1. Masculino de 78 años, quien es llevado a consulta por su esposa debido a una lesión que le apareció en la espalda. Fue diagnosticado con enfermedad de Alzheimer hace seis meses e inició tratamiento farmacológico. Debido a su deterioro cognitivo progresivo, requiere mayores cuidados por parte de su esposa. Durante el baño, su esposa identificó la lesión y ha notado que ha aumentado lentamente de tamaño. No refiere prurito ni dolor asociado. Al examen físico se observa una placa hiperpigmentada, bien delimitada, de superficie elevada y verrugosa. ¿Cuál es el diagnóstico más probable?
+#A. Melanoma
+#B. Queratosis actínica
+#C. Queratosis seborreica
+#D. Carcinoma escamocelular
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT03miXJi1KTaUH7OzQa_bKATExU9ELJl-1bXv9IFMioPI
+
+#2. Masculino de 78 años, quien es llevado a consulta por su esposa debido a una lesión que le apareció en la espalda. Fue diagnosticado con enfermedad de Alzheimer hace seis meses e inició tratamiento farmacológico. Debido a su deterioro cognitivo progresivo, requiere mayores cuidados por parte de su esposa. Durante el baño, su esposa identificó la lesión y ha notado que ha aumentado lentamente de tamaño. No refiere prurito ni dolor asociado. Al examen físico se observa una placa hiperpigmentada, bien delimitada, de superficie elevada y verrugosa. ¿Cuál es la conducta diagnóstica más apropiada para este paciente?
+#A. Realizar biopsia incisional
+#B. No se requieren estudios diagnósticos adicionales
+#C. Realizar biopsia escisional con márgenes amplios
+#D. Realizar biopsia escisional con márgenes estrechos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRygFyDYaW1SLn4j07vxESgAX9JY102V1Ogp1j3khSzZXg
+
+#3. Mujer de 22 años, en quien durante una valoración por medicina ocupacional se identifica un esquema incompleto de vacunación contra la hepatitis B. Refiere haber recibido dos dosis de un esquema de tres, la segunda hace un año, sin haber recibido la tercera dosis, programada hace 7 meses. La paciente pregunta si puede continuar con su proceso de vinculación laboral a pesar de tener el esquema incompleto. ¿Cuál es la recomendación más adecuada?
+#A. Solicitar títulos de anti-HBs y definir, según el resultado, la necesidad de una tercera dosis
+#B. Reiniciar la vacunación con un esquema de dos dosis contra la hepatitis B
+#C. Reiniciar el esquema de tres dosis contra la hepatitis B
+#D. Administrar la tercera dosis de la vacuna contra la hepatitis B
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTzbffaMgvCQ77Uyw8V8_5aAcsKQYf-wWzO-o3qlLf_H2U
+
+#4. Masculino de 27 años, con diabetes tipo 1 diagnosticada hace un año, ingresa a UCI por cetoacidosis diabética grave tras suspender la insulina por dificultades de acceso a través de su EPS. Presenta PA de 88/56 mmHg, FC de 116 lpm, FR de 28 rpm y letargia. Paraclínicos al ingreso: pH 7,10, Na⁺ 130 mEq/L, K⁺ 4,5 mEq/L, HCO₃⁻ 8 mEq/L, brecha aniónica 28 mEq/L, β-hidroxibutirato 7,2 mmol/L y glucemia 520 mg/dL. Se inicia reanimación con cristaloides isotónicos, reposición de potasio e infusión de insulina regular IV. Cuatro horas después presenta pH 7,20, Na⁺ 138 mEq/L, K⁺ 4,1 mEq/L, HCO₃⁻ 13 mEq/L, brecha aniónica 21 mEq/L, β-hidroxibutirato 4,5 mmol/L y glucemia 230 mg/dL.
+¿Cuál es el siguiente paso más apropiado en el manejo de este paciente?
+#A. Cambiar la insulina intravenosa por insulina subcutánea
+#B. Continuar el manejo actual sin modificaciones
+#C. Agregar DAD 5 % a los líquidos intravenosos
+#D. Administrar bicarbonato de sodio intravenoso
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS9KhoFtLTsRKIvLCpG4rq8Afaz9u9ljuh6HLMt74zhMt8
+
+#5. Masculino de 42 años consulta a cuarto nivel de atención por cuatro días de dolor en el índice derecho tras una herida punzante con un clavo. Presenta edema fusiforme, dedo en flexión, dolor a la palpación a lo largo de la vaina flexora y con la extensión pasiva. Tiene leucocitosis con neutrofilia y la ecografía evidencia líquido en la vaina del tendón flexor.
+¿Cuál es la conducta más adecuada?
+#A. Inmovilización y antibiótico oral de amplio espectro
+#B. Artrodesis de la primera metacarpofalángica, toma de cultivos por punción ecoguiada y antibiótico de amplio espectro
+#C. Aspiración ecoguiada y manejo ambulatorio con esteroides
+#D. Drenaje quirúrgico urgente de la vaina flexora más antibióticos intravenosos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQHvd0fhaTOQLP9VV1BumTaAa_0rDv23Sd9ZHaXSMZzuy8
+
+#1. Masculino de 52 años consulta por tos persistente de 6 semanas de evolución asociada a tos hemoptoica, sudoración nocturna y perdida de peso. Tiene antecedente de diabetes tipo 2. Signos vitales: Temp. de 37.8°C, FC de 94 lpm, FR de 20 rpm y SatO2 de 96%. La radiografía de tórax evidencia una lesión cavitada en lóbulo superior derecho asociada a opacidades nodulares adyacentes. Se realizan tres baciloscopias de esputo (negativas) y una prueba molecular que no detecta ADN para M. tuberculosis. Ante la sospecha diagnóstica ¿Cuál es la conducta adecuada?
+#A. Descartar tuberculosis pulmonar.
+#B. Solicitar una prueba de liberación de interferón gamma.
+#C. Realizar prueba de esputo inducido.
+#D. Realizar lavado broncoalveolar.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSbVqqrQcnAS5rd375PqB8sAYCRPHfVczzWaTJqg6iPBHU
+
+#2. Femenina de 48 años asiste a consulta para seguimiento luego de completar un esquema de erradicación de H. pylori con omeprazol, bismuto, tetraciclina y metronidazol por 14 días, finalizado hace 6 semanas. Refiere mejora de sus síntomas, aunque con epigastralgia ocasional, por lo que continúa tomando omeprazol 20 mg cada 12 horas. Se solicita una prueba de antígeno fecal cuyo resultado es negativo. ¿Cuál es la conducta adecuada?
+#A. Considerar erradicada la infección.
+#B. Solicitar prueba de aliento con urea ahora.
+#C. Suspender omeprazol por 2 semanas y repetir la prueba de antígeno fecal.
+#D. Iniciar nuevo esquema debido a la persistencia de síntomas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRGsVMMYqNYRpPOuPNw0cWhARL5Bzh-kbzZvLXUMaiWDsw
+
+#3. Femenina de 67 años acude a consulta para seguimiento de su anticoagulación. Tiene antecedente de fibrilación auricular y prótesis valvular mitral mecánica. Recibe Warfarina 5 mg/día desde hace 3 años, con controles previos de INR en rango terapéutico. Sus signos vitales y examen físico son normales. Su ultimo control evidencia un INR de 1.7. Refiere adecuada adherencia al tratamiento, sin cambios recientes en la alimentación o consumo de nuevos medicamentos. ¿Cuál es la conducta adecuada?
+#A. Continuar con la dosis actual de Warfarina.
+#B. Aumentar la dosis de Warfarina.
+#C. Suspender la Warfarina e iniciar apixabán.
+#D. Suspender la anticoagulación y repetir INR en 4 semanas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRZkxNiqQGaT62FckWNOYXtAdNLy38tWZtEui4hoe7pNqI
+
+#4. Masculino de 54 años acude a consulta externa para seguimiento. Tiene antecedente de hipertensión arterial y diabetes tipo 2 en manejo con losartán y metformina. Refiere llevar una vida sedentaria y manifiesta interés en iniciar actividad física. Sus signos vitales son normales. Su IMC es de 29 kg/m2. Niega dolor torácico, disnea o limitaciones funcionales. ¿Cuál de las siguientes recomendaciones se ajusta mejor a las metas de actividad física establecidas para este paciente?
+#A. Realizar al menos 90 minutos semanales de actividad física moderada, distribuidos en dos sesiones, sin ejercicios de resistencia.
+#B. Realizar al menos 150 minutos de actividad aeróbica moderada, distribuidos en tres o más días y complementando con ejercicios de resistencia.
+#C. Realizar al menos 150 minutos de actividad aeróbica vigorosa, concentrados en una sola sesión, sin necesidad de ejercicios de fortalecimiento muscular.
+#D. Realizar exclusivamente ejercicios de resistencia muscular durante 5 días por semana.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRy-W0nx28aRYLWLqrLFEfzAbil6ATCO4ud9KjMoz6CbAU
+
+#5. Femenina de 25 años acude a una evaluación médica de rutina. Es corredora y se ha preparado durante los últimos 3 meses para una maratón. Ayer corrió 17 km. Sus menstruaciones son regulares, ocurren cada 28 días y duran 6 días. Refiere mantener una dieta vegana. Sus signos vitales y examen físico son normales. Presenta los siguientes paraclínicos: Hb de 10 g/dL, reticulocitos del 3%, VCM de 101 fL, plaquetas de 250.000/mm³, LDH de 400 U/L, ferritina de 170 ng/mL, hierro total de 90 mcg/dL, haptoglobina de 4 mg/dL, bilirrubina total de 2,3 mg/dL, bilirrubina directa de 0,4 mg/dL y Coombs directo negativo. El uroanálisis revela hemoglobinuria.
+¿Cuál es la causa más probable de la anemia de esta paciente?
+#A. Deficiencia de vitamina B12
+#B. Hemólisis extravascular
+#C. Hemólisis intravascular
+#D. Anemia hemolítica autoinmune
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTVxjjNJEKAQb1JDet1OP9hATQbGauIbcUAkS_FSMTySzM
+
 #1. Martín, 5 años, pesa 27 kg y consulta por estreñimiento de ocho días de evolución, dolor abdominal intermitente y episodios de incontinencia fecal. Tiene antecedente de estreñimiento funcional y recibió lactulosa durante cuatro días sin mejoría. Al examen se encuentra hidratado, con abdomen discretamente distendido, blando, sin signos de irritación peritoneal y con abundante materia fecal palpable en la ampolla rectal. Se decide realizar desimpactación mediante un enema de fosfato de sodio. En el servicio se dispone de presentaciones pediátricas de 59 mL y para adultos de 118 mL, con la misma concentración de principios activos. ¿Cuál es la dosis máxima recomendada para una administración en este paciente?
 #A. 118 mL, considerando que su peso supera los 25 kg.
 #B. 59 mL, de acuerdo con el límite establecido para su grupo de edad.
