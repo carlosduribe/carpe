@@ -1,3 +1,218 @@
+#1. Lucía, 14 años, consulta por una prominencia en la cara medial de la rodilla derecha que notó hace ocho meses. Durante el último mes le ha dolido al flexionar la rodilla repetidamente en los entrenamientos de voleibol. El dolor cede al descansar y nunca la ha despertado. Al examen se palpa una masa dura, fija al fémur distal, con movilidad completa de la rodilla. La radiografía muestra una lesión ósea lobulada que nace de la superficie de la metáfisis femoral distal y se proyecta en sentido contrario a la articulación. La cortical y el canal medular del fémur se continúan con los de la lesión. No hay destrucción cortical ni reacción perióstica agresiva. ¿Cuál es el diagnóstico más probable?
+#A. Osteosarcoma parostal.
+#B. Condroma perióstico.
+#C. Osteocondroma.
+#D. Osteoma osteoide.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRpL3D6N4PrSZ6FaaS-LMkqAe0j4DXTGSEU6W9N4p4t7SE
+
+#2. Mateo, 14 años. Hace ocho meses, se le diagnosticó cardiomiopatía hipertrófica sin obstrucción del tracto de salida en reposo. Desde entonces dejó de participar en educación física. Actualmente es completamente asintomático, tiene un ecocardiograma con fracción de eyección conservada y un Holter sin alteraciones, con una prueba de esfuerzo pendiente. Mateo quiere volver a montar bicicleta con sus amigos los fines de semana. Su madre pregunta si los resultados de los controles son suficientes para autorizarlo. ¿Cuál es la recomendación más adecuada sobre actividad física para Mateo?
+#A. Autorizar bicicleta recreativa de intensidad moderada con base en la ausencia de síntomas y el Holter normal.
+#B. Limitar de forma permanente la actividad a caminatas suaves por el riesgo arrítmico de la cardiomiopatía.
+#C. Solicitar una prueba de esfuerzo y, si resulta normal, autorizar actividad recreativa y competitiva sin restricciones.
+#D. Completar la valoración del riesgo con cardiología pediátrica y acordar un plan individualizado de actividad recreativa, con seguimiento.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTmK65U9D-gTbhs_yVKghz9AZfUYzr3rbVWKp7CKyTQpR4
+
+#3. Emilia, 3 años y 4 meses, asiste a control de crecimiento y desarrollo. Su madre refiere que toma entre 800 y 900 mL de leche de vaca al día y come poca carne y leguminosas. Trae exámenes: Hb 12,1, VCM 79 y RDW 13,6%, PCR normal y ferritina sérica 16. ¿Cuál es la interpretación más probable de estos hallazgos?
+#A. Reservas de hierro adecuadas, con riesgo dietario de ferropenia.
+#B. Anemia ferropénica en fase inicial.
+#C. Deficiencia de hierro sin anemia.
+#D. Restricción de hierro secundaria a inflamación.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTUb2V6WMVQSbaczo-YBw0YAcd57uVCLZag6cm_0HFU0ho
+
+#4.  Simón, 11 años, consulta a un centro de primer nivel 40 minutos después de que una rama le golpeara el ojo derecho mientras jugaba. Refiere dolor y pérdida inmediata de la visión. Puede distinguir el movimiento de una mano frente al ojo, pero no contar los dedos. Al separar suavemente los párpados, se observa una herida corneal con tejido oscuro que protruye a través de ella. ¿Cuál es la conducta inicial más adecuada mientras se coordina el traslado?
+#A. Irrigar suavemente con solución salina para retirar la contaminación vegetal y luego colocar un protector rígido.
+#B. Cubrir el ojo con un apósito acolchado en contacto con los párpados para limitar su movimiento durante el traslado.
+#C. Suspender la exploración, colocar un protector rígido sin presión y mantener el ayuno
+#D. Completar la valoración con fluoresceína para confirmar la salida de humor acuoso antes de colocar el protector rígido.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQr4IEQqLi3QYfMDFy-tlPCAXe1jVIAE99YyyG9-0GrnGw?width=2474&height=1600
+
+#5. Alaia, 24 días de vida, asiste a su consulta. Nació a término, recibe lactancia materna exclusiva y ha ganado peso adecuadamente. La madre refiere que la nota amarilla desde la primera semana y que desde hace 3 días las deposiciones tienen un color gris claro casi blanco, previamente eran de color amarillo. También ha notado que la orina deja una mancha amarilla oscura en el pañal. Alaia está activa, succiona bien y no ha presentado fiebre ni vómitos. Al examen físico se observa ictericia mucocutánea. ¿Cuál es la conducta inicial más adecuada?
+#A. Mantener la lactancia materna y reevaluar la ictericia en dos semanas.
+#B. Solicitar bilirrubina total y directa o conjugada el mismo día.
+#C. Medir bilirrubina transcutánea y solicitar una muestra sérica si supera el umbral de fototerapia.
+#D. Solicitar ecografía hepatobiliar y medir bilirrubina fraccionada sólo si la ecografía muestra una alteración.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTitJ80vIspRb7sojILusT0AaCXyjakASTAfd8syJY5kZ0
+
+#1.  Hombre de 58 años, quien acude a consulta preanestésica una semana antes de una colecistectomía laparoscópica electiva. Tiene antecedentes de hipertensión, diabetes tipo 2 sin complicaciones, obesidad grado I. Actualmente en tratamiento con insulina glargina 20 unidades subcutáneas cada noche, semaglutida, empagliflozina y rosuvastatina. Signos vitales estables, sin hallazgos a exploración. Los últimos paraclínicos de control se encuentran dentro de las metas terapéuticas, con una HbA1c del 7 %.
+¿Cuál de los siguientes medicamentos debe suspenderse antes del procedimiento quirúrgico programado?
+#A. Insulina glargina.
+#B. Semaglutida.
+#C. Empagliflozina.
+#D. Rosuvastatina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQosW6rtp6ESI0S9OeZBTcGAcLmOzh7noZn0wYZ4dQyS6w
+
+#2. Mujer de 59 años, consulta por dolor de varias semanas de evolución en ambas muñecas, asociado con parestesias e hipoestesia en el territorio de los nervios medianos, principalmente en el primer, segundo y tercer dedos de ambas manos, de predominio nocturno y que interrumpen el sueño. Tiene antecedentes de hipertensión, dislipidemia y apnea obstructiva del sueño, en tratamiento con losartán, amlodipino y rosuvastatina. Refiere además aumento progresivo de la sudoración. Al examen físico presenta signos vitales normales, macroglosia, múltiples acrocordones en cuello y tórax e hipertrofia acral de manos y pies.
+¿Cuál de las siguientes es la prueba diagnóstica inicial más apropiada?
+#A. Resonancia de silla turca contrastada
+#B. Medir niveles de hormona del crecimiento (GH)
+#C. Medir niveles de factor de crecimiento similar a la insulina tipo 1 (IGF-1)
+#D. Prueba de supresión de GH tras sobrecarga oral de glucosa
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQcFosib5EjRZbc6RoSlLVmAb8kHKIclM-nQxdt6atGOUU
+
+#3. Mujer de 59 años, es traído a urgencias por fiebre y tos productiva con expectoración amarillenta de dos días de evolución. Su hija, con quien convive, refiere que hoy la ha notado más desorientada de lo habitual. Tiene antecedentes de enfermedad coronaria y tabaquismo de 38 paquetes-año. Examen físico: T 39,1 °C, PA 108/68 mmHg, FC 112 lpm, FR 25 rpm, SpO₂ 92 % al aire ambiente. Se encuentra alerta, pero desorientada en tiempo y lugar, con crepitantes y disminución del murmullo vesicular en la base pulmonar derecha.. Labs: Hb 12 g/dL, leucocitos 14.200/mm³, Na+ 136 mEq/L, K+ 4,1 mEq/L, BUN 26 mg/dL y Cr 1,2 mg/dL. La radiografía de tórax evidencia infiltrados alveolares en el lóbulo inferior derecho.
+¿Cuál es la conducta terapéutica más adecuada según la GPC vigente?
+#A. Dar de alta con levofloxacino oral
+#B. Hospitalizar e iniciar tratamiento con ampicilina/sulbactam más claritromicina y oseltamivir por vía oral
+#C. Hospitalizar e iniciar tratamiento endovenoso con ceftriaxona
+#D. Dar de alta con doxiciclina y oseltamivir oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTc-nYiGkyAT7N5OH33ocfrAZqcfmeOcYwwRMlAqmCHD-I
+
+#4. Mujer de 42 años, consulta por dolor musculoesquelético crónico de carácter difuso, asociado con rigidez en región cervical, hombros, zona lumbar y caderas, que empeora incluso con esfuerzos físicos leves. Refiere sueño fragmentado y no reparador, con despertares nocturnos frecuentes y fatiga matutina persistente. Niega debilidad muscular o cualquier otro síntoma. Ha realizado ejercicios aeróbicos acuáticos tres veces por semana, sin mejoría clínica. Signos vitales estables. A la exploración se evidencian múltiples puntos dolorosos a la palpación en inserciones musculotendinosas y prominencias óseas, fuerza muscular 5/5, reflejos osteotendinosos ++/++++ y sensibilidad conservada. Labs: 13 g/dL, leucocitos de 7.400/mm³, PLT 215.000/mm³, CPK de 68 U/L, TSH de 2,6 mUI/L y VSG de 11 mm/h.
+¿Cuál de las siguientes es la intervención terapéutica más apropiada para esta paciente?
+#A. Naproxeno
+#B. Metotrexato
+#C. Amitriptilina
+#D. Prednisona
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTpuT8yKDKgRrgh1P2Quv9yAe9RTuw42WSTDJ_CoPKOx5A
+
+#5. Hombre de 52 años que ingresa al programa de atención integral del VIH tras un diagnóstico confirmado hace dos semanas. Actualmente se encuentra asintomático, sin otros antecedentes patológicos de interés y sin tratamiento.  Signos vitales estables, sin hallazgos a la exploración. Labs: hemograma, función renal y perfil hepático normales CD4+ 540 células/mm³ y carga viral de 42.000 copias/mL. Se iniciará TARV con DTG + TDF + 3TC. Durante la consulta el médico internista pregunta: ¿cuál de los siguientes estudios complementarios indicaría en este caso?
+#A. Prueba de Mantoux
+#B. Fondo de ojo
+#C. Radiografía de tórax
+#D. Determinación del alelo HLA-B*57:01
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSupX4GjqwuSIL49-yAFZvFAUgn08Nolrm7JqFR_GMNtKg
+
+#1. Mujer de 32 años, previamente sana, consulta por pérdida progresiva de la visión en el ojo derecho de seis horas de evolución, inicialmente con visión borrosa leve que ha empeorado considerablemente. Refiere que durante los tres días previos presentó dolor retroocular derecho que aumentaba con los movimientos oculares. Tiene antecedente de tabaquismo activo, con un IPA de 12. Al examen físico presenta signos vitales normales, agudeza visual de 20/100 OD y 20/20 OI, con defecto pupilar aferente relativo derecho y fondo de ojo normal. Labs sin alteraciones.
+¿Cuál de las siguientes es la intervención terapéutica inicial más apropiada para esta paciente?
+#A. Rituximab
+#B. Plasmaféresis + esteroides IV
+#C. Inmunoglobulina IV
+#D. Esteroides IV en pulsos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSbAwV242BZSoXj4Pz42TD8AUcZP0oqueUQHtET6qZR3kw
+
+#2. Varón de 66 años, consulta por historial de ocho meses de síntomas urinarios: nocturia de 2-3 episodios, dificultad para iniciar la micción, pujo y disminución de la fuerza del chorro. Refiere haber reducido la ingesta nocturna de líquidos sin mejoría. Niega disuria, hematuria, secreción uretral o cirugías previa.. Presenta una puntuación de 17 en el IPSS. Signos vitales estables. Tacto rectal sin alteraciones. PSA de 1,3 ng/mL.
+¿Cuál es la intervención terapéutica inicial más adecuada para este paciente?
+#A. Cirugía
+#B. Terapia de piso pélvico
+#C. Finasterida
+#D. Tamsulosina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQPF_g6DUPkTqqxulqX5bldASsqc0QtDnV7hFeTez3FAlo
+
+#3. Mujer de 76 años que consulta a urgencias por dolor intenso en la cadera derecha tras sufrir una caída desde su propia altura mientras caminaba por su casa. Tiene antecedentes de diabetes mellitus tipo 2 y osteoporosis, ambas en tratamiento farmacológico. Al examen físico presenta dolor intenso que limita la movilización de la extremidad inferior derecha. A la inspección se observa acortamiento de la extremidad afectada respecto a la contralateral, asociado con rotación externa del pie.
+¿Cuál es el diagnóstico más probable?
+#A. Luxación posterior de cadera.
+#B. Fractura de rama púbica.
+#C. Fractura de cadera.
+#D. Luxación anterior de cadera.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTRqdY03WQkQqnXzvfcXYisAdkSXyQ8SeMkcrgjHYVWeGQ
+
+#4. Hombre de 45 años, consulta a urgencias por cuadro clínico de 48 horas de evolución caracterizado por vértigo continuo de inicio súbito, asociado con náuseas, vómitos e inestabilidad para la marcha, que empeora con los movimientos de la cabeza. Refiere infección respiratoria alta hace dos semanas, con resolución espontánea. Niega hipoacusia, tinnitus, cefalea, diplopía o debilidad muscular. Examen físico: nistagmo espontáneo horizontorrotatorio hacia la izquierda, que mantiene su dirección independientemente de la mirada. En la evaluación HINTS presenta un patrón periférico, con impulso cefálico positivo a la derecha, nistagmo unidireccional y prueba de skew negativa. La audición y la coordinación están conservadas, con marcha asistida.
+¿Cuál es el diagnóstico más probable?
+#A. Vértigo posicional paroxístico benigno
+#B. Laberintitis aguda
+#C. Ataque cerebrovascular de circulación posterior
+#D. Neuritis vestibular
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSWHzJSUY-nR7z7DU8JdTtSAd36bwum61Z89_E4SI4z6Gk
+
+#5. Hombre de 35 años, remitido por su médico de atención primaria a endocrinología. Se encuentra asintomático, sin antecedentes personales de interés. Como antecedente familiar, refiere que su padre falleció a los 42 años por un infarto agudo de miocardio. Al examen físico presenta signos vitales estables, sin hallazgos relevantes. Trae perfil lipídico con CT de 318 mg/dL, HDL de 48 mg/dL, LDL de 250 mg/dL y TG de 100 mg/dL.
+¿Cuál de las siguientes es la conducta más apropiada en el manejo inicial de este paciente?
+#A. Iniciar estatina de alta intensidad
+#B. Iniciar evolocumab
+#C. Score de Calcio Coronario
+#D. Diferir el tratamiento hasta obtener los resultados del estudio genético
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTx4__5uDHfT6oOJ5dPpp4RAY85h_aVhDGFl0vfJFCohBk
+
+#1. Lactante de doce meses, previamente sano, que es llevado a urgencias por cuadro clínico de seis horas de evolución consistente en rechazo a la vía oral, sialorrea persistente y vómitos. Al examen físico se encuentra estable, con sialorrea. Las radiografías AP y lateral muestran un objeto circular con doble halo y signo del escalón a nivel de C6-C7, sin signos de perforación.
+¿Cuál es la conducta terapéutica más adecuada?
+#A. Iniciar miel, control radiológico cada 12 h y derivación si persiste tras 48 h
+#B. Endoscopia solo si aparecen síntomas o el objeto no progresa
+#C. Observación por 24 h y valoración por ORL, iniciar sucralfato
+#D. Endoscopia emergente
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSRSw9SmwbDRaoywm0gadbqAcIG2bsb44BOWYOpyaJQpoQ
+
+#2. Recién nacida femenina de 35 semanas de edad gestacional, peso adecuado, producto de madre primigesta sin antecedentes patológicos relevantes. El parto fue por cesárea ante ruptura prematura de membranas prolongada (>18 h). La recién nacida requirió oxígeno por cánula nasal durante 36 horas y permaneció en UCIN por 4 días. A los 6 días de vida, se realiza el tamizaje auditivo con emisiones otoacústicas (EOA), obteniendo un "no pasa" bilateral. De acuerdo con los lineamientos establecidos en la Resolución 117 de 2026, ¿cuál es la conducta más apropiada?
+#A. Repetir el tamizaje auditivo con EOA a las 4 semanas
+#B. Realizar Respuesta Auditiva de Tallo Encefálico Automatizada (RATEA)
+#C. Considerar resultado normal y realizar seguimiento clínico a los 6 meses
+#D. Repetir EOA y si falla una segunda vez, remitir al año para valoración audiológica
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT5fE6AEfcZT4tnKWsn9oy7ATlEqzDww6lz6DvyHPwpe34
+
+#3. Recién nacido masculino, nacido a término, producto de embarazo controlado, parto vaginal sin complicaciones, con peso al nacer de 3.4 Kg, apgar 9. A las 36 horas de vida, permanece clínicamente estable, sin signos evidentes de enfermedad. Como parte del tamizaje neonatal básico, se obtiene muestra de sangre de cordón umbilical, que reporta TSH de 17.5 mUI/L. Tiene un examen físico normal. ¿Cuál es la conducta más adecuada?
+#A. Considerar el valor normal en cordón y realizar seguimiento clínico solamente
+#B. Repetir TSH y T4 libre en sangre de talón en 7 días
+#C. Iniciar levotiroxina
+#D. Repetir TSH y T4 libre en suero en las próximas 24 horas
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQdsFTRpAVeRITYVDIRsobgAbIBOCwWdBNfe-RbdZ2CmqM
+
+#4. Niño de 3 años, previamente sano, consulta de seguimiento tras confirmarse que su madre fue diagnosticada con tuberculosis pulmonar bacilífera hace 10 días. Vive en el mismo hogar, duerme en la misma habitación y mantiene contacto diario de más de 8 horas. Se encuentra asintomático y al examen físico no presenta alteraciones. Aporta radiografía de tórax PA y lateral normal e IGRA negativo. De acuerdo con la última guía colombiana de tuberculosis, ¿cuál es la conducta más adecuada?
+#A. Iniciar tratamiento para infección tuberculosa (TBI) con isoniazida-rifampicina por 3 meses
+#B. Iniciar tratamiento profiláctico durante el periodo ventana y repetir la prueba inmunológica en 8 a 12 semanas
+#C. No iniciar tratamiento porque el IGRA fue negativo y está asintomático
+#D. Iniciar tratamiento para tuberculosis activa con esquema de 4 fármacos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQYZeBMpeA-Q4XQh6_rsM0aAfC9NVBfo86r3w1uv8uIgDM
+
+#5. Niña de 12 años, previamente sana, consulta por disminución de la agudeza visual del ojo derecho, de inicio insidioso y sin dolor. Refiere que no mejora con el parpadeo ni con cambios de iluminación. Al examen físico se encuentra una agudeza visual de 20/100 en el ojo derecho y 20/20 en el ojo izquierdo. Con el agujero estenopeico, la visión del ojo derecho mejora a 20/25. La exploración con lámpara de hendidura muestra una cámara anterior clara, sin células ni flare, presión intraocular normal y fondo de ojo con mácula conservada.
+¿Cuál es el diagnóstico más probable en esta paciente?
+#A. Desprendimiento de retina
+#B. Defecto refractivo
+#C. Glaucoma agudo
+#D. Uveítis anterior
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTyfx8m1ep_QIKAWOLXCnTSAWRMBXMO3eqOrhoSnFN5wSo
+
+#1. Adolescente de 16 años consulta por dolor testicular izquierdo súbito de tres horas, acompañado de náuseas y un episodio emético. Niega fiebre, disuria y trauma. Hace una semana tuvo un episodio similar de 20 minutos que cedió espontáneamente. El testículo izquierdo está elevado, horizontalizado y muy doloroso; el reflejo cremastérico ipsilateral está ausente. Uroanálisis sin piuria. Un Doppler obtenido en otra institución informa flujo arterial intratesticular conservado, algo menor que a la derecha, pero no describe el cordón espermático.
+¿Cuál es la conducta más apropiada?
+#A. Iniciar antibiótico para epididimitis y reevaluar en 48 horas.
+#B. Repetir Doppler dentro de seis horas.
+#C. Intentar detorsión manual y dar egreso si desaparece el dolor.
+#D. Realizar exploración escrotal urgente.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQTJ4RM5cbUTrvBWSAg9-aOAWxPO5VvUA356XbOIYodMvw
+
+#2. Hombre de 66 años con fibrilación auricular en tratamiento con apixabán, consulta por un hallazgo incidental de 18 eritrocitos por campo de alto poder. Es exfumador de 38 paquetes-año. Niega hematuria visible, disuria, dolor lumbar, fiebre o ejercicio intenso reciente. El urocultivo es negativo, no hay proteinuria ni cilindros y la creatinina es de 0,9 mg/dL. La ecografía renal y vesical no muestra masas, cálculos ni hidronefrosis.
+¿Cuál es la conducta más apropiada desde la consulta de medicina general?
+#A. Cistoscopia y urografía por TAC.
+#B. Atribuir el hallazgo al apixaban y repetir el uroanálisis en un año.
+#C. Solicitar citología urinaria y cerrar el estudio si es negativa.
+#D. Indicar seguimiento con uroanálisis
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRLlBCi_zNERrSUWv6eQx4_AbHk5SN03Yce7Ma6Z8NK_KE
+
+#3. Lactante masculino de 1 semana de vida es llevado a consulta de control de crecimiento y desarrollo. Al examen físico se evidencia fusión exclusiva por tejido blando entre el tercer y cuarto dedo (tercera comisura) de la mano izquierda. El resto del examen físico no muestra hallazgos anormales. La madre pregunta si es necesario realizar una cirugía y cuándo sería el momento ideal.
+¿En qué momento debe realizarse idealmente la corrección quirúrgica?
+#A. No requiere cirugía, ya que la alteración es únicamente estética.
+#B. Durante el periodo neonatal.
+#C. Durante la segunda mitad del primer año de vida.
+#D. Entre los 6 y 18 meses de edad.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQIlIFu7VdQTa0TDIkkpWFyARXGnI9g-DGG90-uNDeHNY0
+
+#4. Masculino de 41 años consulta 2 horas después de atraparse el índice izquierdo con una puerta. Presenta dolor intenso, hematoma subungueal del 60% y desplazamiento de la base de la uña fuera del pliegue eponiquial. La radiografía muestra fractura transversal no desplazada del penacho de la falange distal.
+¿Cuál es la conducta más apropiada?
+#A. Trepanación ungueal, inmovilización de la IFD y analgesia.
+#B. Retiro de la uña, reparación del lecho con sutura absorbible, recolocación de la uña como férula y antibiótico
+#C. Extracción de la uña, desbridamiento y cicatrización por segunda intención.
+#D. Apósitos estériles, antibiótico oral y remisión inmediata a cirugía plástica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ6uoHcIioPQbGKUqgW4-kqAWj3Le1ANR8-Bp0t03GZiG8
+
+#5. Mujer de 29 años es llevada a urgencias por su hermana después de romper una ventana durante una discusión y lesionarse la mano. Desde hace 5 días está inusualmente irritable, agresiva física y verbalmente, duerme solo 2–3 horas por noche, durante el día la ven con mucha energía y pasa gran parte del tiempo trabajando y organizando nuevos proyectos. Su hermana refiere que habla constantemente y es difícil interrumpirla. Tiene antecedente de un episodio depresivo a los 22 años y niega consumo de sustancias. Hay antecedente familiar de enfermedad bipolar en un tío. Al examen mental se encuentra con porte llamativo, maquillaje abundante, conducta motora inquieta, locuaz, taquilálica, contenido del pensamiento sin delirios aparentes, no hay alteraciones sensoperceptivas, y refiere que “su cabeza no deja de funcionar”.  De las siguientes opciones ¿Cuál es el diagnóstico más probable?
+#A. Trastorno explosivo intermitente
+#B. Trastorno disocial de la conducta
+#C. Trastorno afectivo bipolar tipo I
+#D. Episodio depresivo con agitación psicomotora y síntomas ansiosos
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQStccBBPRV8SoMnkBcPwcbGAdjoKCo-SX09dd-X48VWOk4
+
 #1. Mariana, 10 años, consulta por tres episodios de hematemesis y una deposición negra, brillante y fétida en las últimas seis horas. Recibió ibuprofeno durante cuatro días por odinofagia. No tiene hepatopatía conocida. Está alerta, con FC de 118 lpm, PA de 105/65 mmHg y llenado capilar de 2 segundos; presenta dolor epigástrico sin irritación peritoneal ni esplenomegalia. La hemoglobina inicial es de 12,4 g/dL, con plaquetas y coagulación normales. Durante la observación presenta otro vómito en “cuncho de café”. Se inicia ayuno, acceso venoso y un inhibidor de bomba de protones intravenoso. Cuatro horas después, sin bolos de líquidos, la hemoglobina es de 10,1 g/dL y conserva adecuada perfusión. ¿Cuál es la conducta más adecuada?
 #A. Continuar supresión ácida y diferir la endoscopia hasta después de 72 horas si no presenta hipotensión.
 #B. Coordinar endoscopia digestiva alta dentro de las primeras 24 horas, con vigilancia clínica y hematológica.
