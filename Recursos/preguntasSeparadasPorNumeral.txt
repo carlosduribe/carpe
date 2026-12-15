@@ -1,3 +1,173 @@
+#1. Luciana, 7 años, es llevada a consulta porque su profesora ha observado que varias veces durante la jornada deja de escribir y permanece mirando un punto durante aproximadamente 10 segundos. En algunos episodios realiza movimientos de los labios y eleva discretamente los ojos. No responde cuando la llaman y, al terminar, continúa escribiendo desde donde se había detenido. ¿Cuál es el diagnóstico más probable y el tratamiento de primera elección?
+#A. Crisis focales con alteración de la conciencia; oxcarbazepina.
+#B. Ausencias típicas; ácido valproico.
+#C. Ausencias atípicas; lamotrigina.
+#D. Ausencias típicas; etosuximida.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRxId-7uE18S7mq9ceuTNf5AYHNFCc_Bkftnxe8QP86T7A
+
+#2. Mariana, de 18 años, sin antecedentes conocidos, es llevada a urgencias por 12 horas de somnolencia progresiva, bradipsiquia y bradilalia. Al ingreso está desorientada, con midriasis bilateral y mucosas secas. El electrocardiograma muestra un QRS de 130 ms, una onda R terminal prominente en aVR y una onda S profunda en DI. Durante la evaluación pierde súbitamente la conciencia y no se palpa pulso central, pese a persistir actividad eléctrica organizada en el monitor. Se inician compresiones torácicas, ventilación y administración de adrenalina. ¿Cuál de los siguientes sería el manejo de elección?
+#A. Amiodarona IV
+#B. Bicarbonato de sodio IV
+#C. Sulfato de magnesio IV
+#D. Desfibrilar
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRxsZvcm5RJQKuh54gJILvlAcCp6MmkF2b988iBtcROpeA
+
+#3. Samuel, 20 meses, previamente sano, llevado a su consulta por 24 horas de diarrea, con seis deposiciones líquidas sin sangre y un episodio de vómito. Durante la valoración usted lo observa irritable, sin calmarse en brazos de la madre; los ojos no están hundidos y el pliegue cutáneo abdominal desaparece inmediatamente. Al ofrecerle solución de rehidratación oral, bebe con avidez y busca continuar tomando. Las extremidades están calientes y el llenado capilar es de 2 segundos. Según la estrategia AIEPI, ¿cómo se clasifica su estado de hidratación?
+#A. Diarrea sin deshidratación.
+#B. Diarrea con alto riesgo de deshidratación.
+#C. Diarrea con algún grado de deshidratación.
+#D. Diarrea con deshidratación grave.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRHIh01J-eUQZTUx0DlsSfxAUuPmbMLol0bkmfDlQM2ZOk
+
+#4. Emiliano nació a las 28 semanas de gestación y permaneció hospitalizado en UCIN durante dos meses. Actualmente tiene 12 semanas de edad corregida y asiste al programa de seguimiento del prematuro. ¿Cuál de los siguientes hallazgos tiene mayor valor predictivo temprano de parálisis cerebral a esta edad?
+#A. Ausencia de movimientos fidgety.
+#B. Antecedente de hemorragia de matriz germinal grado I aislada en la ecografía transfontanelar.
+#C. Hipertonía aislada de miembros inferiores en una exploración clínica.
+#D. Presencia de un reflejo de Moro simétrico durante la valoración.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSBkxbmcNLnSqndUuKz20XfAbhTG9r7hDdoLId6wsaOdmc
+
+#5. Mateo, 12 años, practica baloncesto y es llevado a su consulta por seis semanas de dolor anterior de rodilla derecha, sin traumatismo previo. Empeora al saltar, correr y arrodillarse, y mejora con el reposo. Presenta dolor focal sobre la tuberosidad tibial, reproducido con la extensión resistida de la rodilla. No hay derrame y la movilidad de la rodilla y de la cadera está conservada. ¿Cuál es el diagnóstico más probable?
+#A. Síndrome de Sinding-Larsen-Johansson.
+#B. Enfermedad de Osgood-Schlatter.
+#C. Síndrome de dolor patelofemoral.
+#D. Enfermedad de Legg-Calvé-Perthes.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRV2buq9AhQTr_PKGv0KlTjAaro15BZSr0VxdMYY-6MuTA
+
+#1. Mujer de 41 años consulta a urgencias por cefalea de cuatro días de evolución. El mes anterior presentó un episodio similar de tres días. Refiere historial de dos años de cefaleas recurrentes, con hasta cuatro episodios al mes, habitualmente de 4 a 6 horas de duración, unilaterales, periorbitarias, intensas y no pulsátiles, asociadas a náuseas. No presenta síntomas premonitorios y suele despertar con cefalea. Obtiene alivio parcial con AINEs y acetaminofén. Los signos vitales y los exámenes físico, neurológico y fundoscópico son normales. Refiere ha sido incapaz de continuar con sus actividades de la vida diaria por el dolor, por lo que ha guardado reposo en cama todo este tiempo.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Cefalea en racimos
+#B. Estatus migrañoso
+#C. Cefalea por sobreuso de medicamentos
+#D. Migraña crónica
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ_1AXTQLUNR6wSqBpr9xglAaV3CWWSV-BhLRNO891IVWY
+
+#2. Mujer de 58 años que consulta por temblor de tres años de evolución, inicialmente localizado en la mano derecha, con progresión a ambas manos en los últimos meses. Refiere dificultad progresiva para realizar actividades cotidianas, especialmente al escribir, utilizar cubiertos y sostener un vaso sin derramar su contenido. Al examen físico presenta signos vitales normales, temblor bilateral al mantener los brazos extendidos, que se intensifica durante la prueba dedo-nariz, sin alteraciones del tono muscular, la marcha ni la coordinación. La TSH es normal.
+¿Cuál es el tratamiento más apropiado para esta paciente?
+#A. Propranolol
+#B. Alprazolam
+#C. Toxina botulínica
+#D. Carbidopa/levodopa
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRt4KjRaBQjSr6amBSAdzIxAURPExogbT_IF_yfBE8xlEc
+
+#3. Mujer de 61 años, residente en una zona rural del Bajo Cauca antioqueño, consulta por lesiones ulceradas y ampollas dolorosas. Hace dos semanas inició con lesiones en las mucosas nasal y oral, asociadas a dificultad para comer y deglutir. Una semanas después, aparecieron ampollas dolorosas en tronco y extremidades. Tiene antecedentes de hipertensión en tratamiento con captopril y epilepsia en manejo con lamotrigina desde hace 5 años, sin ajustes recientes de dosis. Signos vitales: T 37 °C, PA 112/71 mmHg, FC 91 lpm y FR 15 rpm. Al examen físico presenta múltiples erosiones en las mucosas nasal, yugal y palatina, además de erosiones extensas y ampollas flácidas, algunas con líquido acumulado en su porción inferior, sobre piel de apariencia normal en tórax, espalda y extremidades. El resto del examen físico es normal.
+¿Cuál es el diagnóstico más probable?
+#A. Síndrome de Stevens-Johnson
+#B. Penfigoide foliáceo
+#C. Pustulosis exantemática generalizada aguda (PEGA)
+#D. Pénfigo vulgar
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSOeSU3krKERqDAoBCW-tQ-ARLtE_rKZq4uM6CNgYjB5uE
+
+#4. Mujer de 32 años, diagnóstico de trastorno depresivo mayor, en manejo con sertralina 100 mg cada 24 horas, estable desde hace 8 meses, asiste hoy a consulta de seguimiento. Refiere que se siente bien, sin tristeza, buen patrón del sueño, sin alteraciones en la alimentación o peso, niega cogniciones de culpa o minusvalía, sin embargo, refiere “ya ni siquiera soy capaz de llorar, me siento como anestesiada, no siento cosas felices ni tristes”. Esto lo ha notado desde el primer mes de tratamiento, inicialmente lo sentía como un efecto beneficioso, pero ahora le está incomodando. Expresa además que también le cuesta sentir deseo sexual, lo que ha llevado a discusiones con su actual pareja. Al examen mental eutímica, lenguaje bien articulado de tono y prosodia normales, sin alteraciones en la velocidad de producción ¿Cuál sería el probable diagnóstico y manejo para esta paciente?
+#A. Posible embotamiento afectivo por ISRS, se puede reducir la dosis.
+#B. Posible embotamiento afectivo por ISRS, rotar a venlafaxina.
+#C. Posibles síntomas depresivos residuales, aumentar dosis de sertralina.
+#D. Posibles síntomas depresivos residuales, añadir mirtazapina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTBwfQGOIi7RLRtytpOgFh9AeDfdICLWISS8wkIZmqQm9E
+
+#5. Hombre de 76 años que consulta por dos caídas en los últimos tres meses, asociadas a inestabilidad al caminar y dificultad para iniciar la marcha y realizar giros. Además, presenta urgencia urinaria y nicturia, sin incontinencia. Durante el último mes, sus familiares han notado dificultad para realizar varias actividades simultáneamente y mayor lentitud para completar tareas que antes realizaba sin problemas, aunque conserva su independencia para las actividades de la vida diaria. En la evaluación cognitiva obtiene 23/30 puntos en el MMSE. La exploración neurológica evidencia fuerza y coordinación conservadas, con marcha de base amplia, pasos cortos y arrastre de ambos pies. Se solicita neuroimagen, pendiente de reporte.
+¿Cuál es el diagnóstico más probable?
+#A. Demencia vascular.
+#B. Parkinsonismo atípico.
+#C. Hidrocefalia normotensiva.
+#D. Enfermedad de Alzheimer.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQmbrtW_MBfQ76EOuj4ncaOAeKHijbcTalz4chtSTajQaQ
+
+#1. Varón de 32 años consulta por congestión nasal, prurito nasal y estornudos diarios de larga evolución, con predominio nocturno y matutino. Califica la intensidad de los síntomas en 6/10 en la escala visual análoga. Refiere persistencia de la congestión nasal pese al tratamiento con cetirizina 10 mg cada noche. Al examen físico presenta signos vitales normales. La rinoscopia anterior evidencia rinorrea hialina y cornetes con mucosa violácea y secretora. El resto del examen físico es normal.
+¿Cuál es el tratamiento más adecuado para este paciente?
+#A. Fexofenadina 120 mg VO al día y lavados nasales.
+#B. Furoato de fluticasona en aerosol nasal, 2 aplicaciones diarias en cada fosa nasal; fexofenadina 120 mg VO al día y lavados nasales.
+#C. Fexofenadina 120 mg VO al día, lavados nasales y tomografía simple de senos paranasales.
+#D. Fexofenadina 120 mg VO al día, lavados nasales y programación de turbinoplastia.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSc_H4qAFr2QYRKFBBSHnAKASg-X3E7kaVPGVOoP8wPnk0
+
+#2. Varón de 24 años, sin antecedentes de importancia, consulta por un cuadro de dos semanas de evolución que inició con fiebre, congestión nasal, rinorrea hialina abundante y malestar general, con mejoría casi completa a los tres días. Desde entonces, no ha presentado nuevos episodios de fiebre, pero persisten la congestión nasal y la rinorrea, ahora blanquecina, asociadas con presión facial e hiposmia. Debido a la persistencia de los síntomas, su médico de atención primaria le indicó lavados nasales y corticosteroide intranasal. Al examen físico: T 36,7 °C, FC 86/min y PA 110/74 mmHg. La rinoscopia anterior evidencia cornetes hipertróficos, secreción mucopurulenta y escurrimiento faríngeo posterior. El resto del examen físico es normal.
+¿Cuál es el manejo más adecuado para este paciente?
+#A. Solicitar tomografía simple de senos paranasales e iniciar amoxicilina 500 mg VO cada 8 horas durante 7 días.
+#B. Continuar lavados nasales y mometasona intranasal, e iniciar amoxicilina 500 mg VO cada 8 horas durante 7 días.
+#C. Continuar lavados nasales y mometasona intranasal, y realizar cirugía endoscópica de senos paranasales.
+#D. Continuar lavados nasales y mometasona intranasal, con seguimiento para determinar la necesidad de otros tratamientos.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRWEn5GSZqcRJaeDZnqWeHDATCjgCKht0n8yqqM0Q3IASw
+
+#3. Mujer de 26 años consulta para asesoría anticonceptiva. Suspendió los anticonceptivos orales combinados hace dos meses tras ser diagnosticada con migraña con aura. Presenta ciclos menstruales regulares, sangrado habitual y ausencia de dismenorrea. Es sexualmente activa, desea tener hijos en el futuro, pero no durante los próximos años, y refiere dificultad para cumplir los horarios de los medicamentos. Al examen físico: PA 112/72 mmHg y FC 78/min. β-hCG sérica negativa. Una ecografía transvaginal tridimensional previa evidenció cavidades endometriales divergentes, escotadura externa del fondo uterino de 1,6 cm y marcada distorsión de la cavidad uterina.
+¿Cuál es el método anticonceptivo más adecuado para esta paciente?
+#A. Sistema intrauterino de levonorgestrel.
+#B. Píldora de solo progestágenos.
+#C. Parche anticonceptivo transdérmico.
+#D. Acetato de medroxiprogesterona de depósito.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQThWjHn0Y7xSYRstd4cGGiuAQdJpqX1tkhProw9iDOmrGY
+
+#4. Neonato de 2 horas con movimiento mínimo del brazo derecho. Madre de 36 años con diabetes gestacional. Nació a las 37 semanas por parto vaginal asistido con ventosa; el parto se complicó con distocia de hombros de 2 minutos y peso al nacer de 4300 g. Al examen presenta edema en el cuero cabelludo que no cruza suturas y la extremidad superior derecha en aducción y rotación interna, con codo extendido, antebrazo en pronación y muñeca y dedos en flexión; los reflejos de Moro y bicipital están ausentes en ese brazo. El resto del examen es normal.
+¿Cuál es el diagnóstico más probable?
+#A. Fractura de clavícula.
+#B. Parálisis del nervio radial.
+#C. Parálisis de Klumpke.
+#D. Parálisis de Erb-Duchenne.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTPZ0WuRpdSRY8RluDJYsC6Aa8N3yGCuhA_flHU0i2F6IA?width=2474&height=1600
+
+#5. Lactante de 5 meses hospitalizada por desnutrición aguda severa. Ingresa con letargia, hipoglucemia y signos de deshidratación, por lo que se inicia manejo en fase de estabilización con fórmula F-75. Al quinto día presenta mejoría clínica, pero persiste con hiporexia marcada y succión inefectiva, sin lograr una ingesta oral adecuada. No presenta alteraciones hidroelectrolíticas ni compromiso hemodinámico.
+¿Cuál sería el manejo más adecuado?
+#A. Suspender F-75 e iniciar nutrición parenteral total.
+#B. Iniciar fórmula F-100 por vía oral para acelerar la recuperación.
+#C. Continuar F-75 y optimizar la vía de administración enteral.
+#D. Iniciar alimentación complementaria hipercalórica por cucharadas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSyAQTZYkHlQozE3hAp6mgMAefpsjDzV1ZxMY0Lgvdb_8A?width=2474&height=1600
+
+#1. Masculino de 58 años consulta por disnea de esfuerzo progresiva y tos ocasional desde hace 8 meses. Tiene antecedente de tabaquismo con un IPA de 30 paquetes año. Sus signos vitales y examen físico son normales. Se realiza una espirometría que, después de administrar broncodilatador, muestra una relación VEF₁/CVF de 0,76 y un VEF₁ del 68% del valor predicho. Según la GOLD 2027, ¿Cuál de los siguientes describe la condición de este paciente?
+#A.  EPOC con obstrucción leve al flujo aéreo (GOLD-1).
+#B. Patrón espirométrico PRISm
+#C. EPOC con obstrucción moderada al flujo aéreo (GOLD-2).
+#D. Patrón espirométrico normal.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRvKEaeSIhSSLCD2tYIVdwcAQ_t0qGrw7_TpEPFj6V2VXc
+
+#2. Masculino de 64 años consulta por tos crónica y disnea de esfuerzos. Tiene antecedente de tabaquismo con un IPA de 35 paquetes año. La espirometría posbroncodilatador evidencia una relación VEF₁/CVF de 0,58 y un VEF₁ del 72% del predicho. Durante el último año no ha presentado exacerbaciones respiratorias ni hospitalizaciones. En la evaluación inicial obtiene 1 punto en la escala mMRC y 7 puntos en el cuestionario CAT. ¿Cuál es el manejo de elección según GOLD 2027?
+#A. Salbutamol inhalado a demanda.
+#B. Tiotropio inhalado de mantenimiento.
+#C. Olodaterol inhalado de mantenimiento.
+#D. Tiotropio + olodaterol inhalado de mantenimiento.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSP-7R6yk1BSr7QPL6j8_NfAa_dugcNVblyQ-5VaBSLa_k
+
+#3. Masculino de 62 años consulta por una úlcera plantar localizada bajo la cabeza del primer metatarsiano derecho desde hace 6 semanas. Niega dolor. Tiene antecedente de diabetes tipo 2 desde hace 15 años y neuropatía periférica. Al examen físico presenta una lesión de 2,5 cm de diámetro y 1,2 cm de profundidad, con discreto eritema perilesional, sin secreción purulenta ni exposición ósea visible. El probe-to-bone es positivo. Los paraclínicos muestran leucocitos de 8.900/µL, VSG de 55 mm/h y PCR de 18 mg/L. La radiografía simple del pie no evidencia erosiones corticales ni destrucción ósea. ¿Cuál es la conducta adecuada?
+#A. Iniciar ampicilina sulbactam por 6 semanas.
+#B. Solicitar resonancia magnética del pie.
+#C. Realizar amputación del dedo afectado.
+#D. Se descarta osteomielitis, continuar con curaciones locales.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQMCcY9TkIBRaxBFWZ-ni1hAcq0B9DzV-30ZBLXDr9NxaY
+
+#4. Masculino de 60 años consulta por dolor torácico opresivo de 40 minutos de evolución. Refiere que el dolor se irradia a brazo izquierdo y se asocia a diaforesis. Tiene antecedente de hipertensión arterial, diabetes tipo 2 y enfermedad coronaria. Refiere haber tomado sildenafilo 100 mg hace 4 horas. Signos vitales: PA 118/76 mmHg, FC 92 lpm, FR 20 rpm y SatO₂ 96% al aire ambiente. El electrocardiograma evidencia infradesnivel del segmento ST de 1,5 mm en las derivaciones V4-V6. Se establece sospecha de síndrome coronario agudo sin elevación del ST. ¿Cuál de las siguientes conductas farmacológicas se encuentra contraindicada?
+#A. Ácido acetilsalicílico.
+#B. Nitroglicerina.
+#C. Heparina no fraccionada.
+#D.  Atorvastatina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQp8Quehs7cRKTgyZxxubyoAayX3cPyXKYAkQP7SDR0aTU
+
+#5. Mujer de 67 años es llevada a urgencias tras presentar pérdida súbita del conocimiento mientras realizaba compras, con caída al suelo, golpe en la cabeza y movimientos rítmicos de ambos miembros superiores durante más de un minuto, según testigos. Posteriormente estuvo somnolienta y confusa al despertar. No presentó síntomas prodrómicos, como mareo o dolor torácico. Antecedentes de HTA y FA en tratamiento con losartán, amlodipino y rivaroxabán. Signos vitales normales y prueba de ortostatismo negativa. Al examen físico presenta una pequeña laceración en el borde lateral de la lengua, auscultación cardiopulmonar normal y exploración neurológica sin alteraciones.
+¿Cuál es la conducta inicial más apropiada?
+#A. Iniciar profilaxis anticonvulsivante con levetiracetam.
+#B. TAC de cráneo sin contraste.
+#C. vEEG de 6 horas
+#D. TAC de cráneo con contraste.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSw94EtZQEESJrle63eK77WAXtj6SJyEu8zDuMubR-qJtc
+
 #1. Lucía, 14 años, consulta por una prominencia en la cara medial de la rodilla derecha que notó hace ocho meses. Durante el último mes le ha dolido al flexionar la rodilla repetidamente en los entrenamientos de voleibol. El dolor cede al descansar y nunca la ha despertado. Al examen se palpa una masa dura, fija al fémur distal, con movilidad completa de la rodilla. La radiografía muestra una lesión ósea lobulada que nace de la superficie de la metáfisis femoral distal y se proyecta en sentido contrario a la articulación. La cortical y el canal medular del fémur se continúan con los de la lesión. No hay destrucción cortical ni reacción perióstica agresiva. ¿Cuál es el diagnóstico más probable?
 #A. Osteosarcoma parostal.
 #B. Condroma perióstico.
