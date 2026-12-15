@@ -1,3 +1,216 @@
+#1. Martín, 5 años, pesa 27 kg y consulta por estreñimiento de ocho días de evolución, dolor abdominal intermitente y episodios de incontinencia fecal. Tiene antecedente de estreñimiento funcional y recibió lactulosa durante cuatro días sin mejoría. Al examen se encuentra hidratado, con abdomen discretamente distendido, blando, sin signos de irritación peritoneal y con abundante materia fecal palpable en la ampolla rectal. Se decide realizar desimpactación mediante un enema de fosfato de sodio. En el servicio se dispone de presentaciones pediátricas de 59 mL y para adultos de 118 mL, con la misma concentración de principios activos. ¿Cuál es la dosis máxima recomendada para una administración en este paciente?
+#A. 118 mL, considerando que su peso supera los 25 kg.
+#B. 59 mL, de acuerdo con el límite establecido para su grupo de edad.
+#C. 67,5 mL, calculados a razón de 2,5 mL/kg de peso.
+#D. 29 mL, correspondientes a la mitad de la presentación pediátrica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRKWGhhI7nRSYBnc4y3IP1FAerT3X1_6SCGW_njsJjv6wA?width=1237&height=1600
+
+#2. Emiliano, 6 años, consulta por dolor abdominal de 18 horas de evolución, inicialmente difuso y ahora intenso, con exacerbaciones súbitas durante las cuales flexiona las piernas y llora. Hace cinco días presentó lesiones purpúricas palpables en miembros inferiores y artralgias de tobillos, por lo que se diagnosticó vasculitis por IgA. Recibió acetaminofén con mejoría del dolor. Hoy presenta tres episodios de vómito no bilioso y una deposición sin sangre. Está afebril, hemodinámicamente estable y sin signos de irritación peritoneal. Entre los episodios de dolor permanece tranquilo; el abdomen es blando, con sensibilidad periumbilical y sin masas palpables. Hemograma sin anemia ni trombocitopenia, proteína C reactiva normal y uroanálisis sin alteraciones. ¿Cuál es la conducta inicial más adecuada?
+#A. Iniciar prednisolona oral, considerando que el dolor abdominal es una manifestación inflamatoria de la vasculitis.
+#B. Solicitar tomografía abdominal contrastada para descartar isquemia intestinal antes de definir el tratamiento.
+#C. Mantener observación clínica y analgesia, dado que no presenta sangrado digestivo ni signos de irritación peritoneal.
+#D. Solicitar ecografía abdominal urgente para definir necesidad de intervención.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS9ZyCOCAQUSJc4tjkrcCGEAedxqx_MZRBZ9iXUQc83mfA?width=2474&height=1600
+
+#3. Santiago, 16 años, consulta por tres semanas de fatiga, prurito e ictericia progresiva. Tiene antecedente de colitis ulcerativa diagnosticada a los 12 años, en remisión clínica con mesalazina y sin exacerbaciones recientes. Al examen presenta ictericia escleral, hepatomegalia firme de 2 cm y esplenomegalia leve, sin ascitis ni edema. Los estudios muestran ALT 320 U/L, AST 305 U/L, GGT 410 U/L, fosfatasa alcalina 385 U/L, bilirrubina total 4,2 mg/dL (directa 3,8 mg/dL), plaquetas 130.000, albúmina 4,1 g/dL e INR 1,0. Una ecografía hepatobiliar no evidencia cálculos, dilatación de la vía biliar extrahepática ni lesiones focales. ¿Cuál es el estudio más apropiado para establecer la etiología más probable de su compromiso hepático?
+#A. Determinación de anticuerpos antinucleares, antimúsculo liso e inmunoglobulina G sérica.
+#B. Cuantificación de ceruloplasmina sérica y cobre urinario de 24 horas.
+#C. Biopsia hepática percutánea como siguiente estudio diagnóstico.
+#D. Colangiorresonancia magnética para evaluar la anatomía de la vía biliar.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTPIZPp5HPkSaRxHU3jH9OGATBVojiw2wfS5nh7HvH5HA0?width=2474&height=1600
+
+#4. Mariana, 11 años, previamente sana, consulta por cinco días de disminución progresiva de la visión del ojo derecho, miodesopsias y fotofobia. Niega fiebre, traumatismos y síntomas sistémicos. Su madre refiere que durante el embarazo presentó una infección por Toxoplasma gondii, aunque desconoce si se realizaron estudios neonatales. La valoración oftalmológica identifica una lesión blanquecina de retinitis activa con vitritis, adyacente a una cicatriz coriorretiniana pigmentada. La lesión se localiza a menos de un diámetro papilar de la fóvea y la agudeza visual está reducida a 20/100. No presenta signos de inmunodeficiencia ni compromiso neurológico. ¿Cuál es la conducta más adecuada?
+#A. Iniciar prednisolona sistémica para controlar la inflamación retiniana y diferir el tratamiento antiparasitario hasta confirmar la infección mediante serología.
+#B. Mantener observación oftalmológica estrecha, dado que las lesiones de toxoplasmosis ocular pueden resolverse espontáneamente en pacientes inmunocompetentes.
+#C. Iniciar tratamiento antiparasitario sistémico bajo valoración oftalmológica urgente, considerando la localización de la lesión y el compromiso visual.
+#D. Solicitar serología IgM para Toxoplasma gondii y reservar el tratamiento para pacientes con resultado positivo, debido al riesgo de toxicidad farmacológica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTr3D_71WgSQb2A4lqWyCxVAVlho8-nDorfqQ2nfvAKoSo?width=2474&height=1600
+
+#5. Recién nacido masculino de 4 días con diagnóstico confirmado de trisomía 21. Consulta por petequias y leve distensión abdominal. Se encuentra hemodinámicamente estable. Al examen físico presenta hepatomegalia de 3 cm por debajo del reborde costal. Trae paraclínicos: leucocitos 68.000/µL con 35 % de blastos, plaquetas 85.000/µL y hemoglobina normal. El frotis periférico evidencia blastos con morfología megacarioblástica.
+¿Cuál es la conducta más apropiada?
+#A. Solicitar únicamente un estudio citogenético adicional.
+#B. Realizar transfusión profiláctica de plaquetas y dar de alta.
+#C. Mantener observación y seguimiento hematológico estrecho.
+#D. Remitir inmediatamente a oncología para iniciar quimioterapia.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ4vYHO5A5sSLzTZpF7aXFPAdMNYAoY_-9jePYcs1PdJ4k?width=1237&height=1600
+
+#1. Mujer de 31 años, en su quinto día de posparto, consulta por llanto espontáneo, insomnio, ansiedad e irritabilidad. Aunque inicialmente se sentía feliz tras el nacimiento de su hijo, refiere tristeza y tensión emocional sin causa aparente. Su pareja describe irritabilidad inusual y discusiones frecuentes, seguidas de sentimientos de culpa. Es primigestante, con embarazo y parto sin complicaciones, recién nacido sano y adecuado apoyo familiar. Tiene antecedente de depresión mayor durante la universidad, tratada satisfactoriamente con psicoterapia y escitalopram. Sin otros antecedentes relevantes ni lactancia actual. Al examen mental se encuentra cansada, con afecto tenso y sin ideación suicida ni homicida.
+¿Cuál es la conducta más adecuada en este momento?
+#A. Iniciar tratamiento farmacológico con escitalopram o sertralina
+#B. Terapia cognitivo-conductual
+#C. Remitir a psiquiatría
+#D. Tranquilizar a la paciente, explicar su condición y continuar controles
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSxTh09T_9uR7CQTdEErbQfAckhOoYZnycHqOfk1vkWKQg?width=1237&height=1600
+
+#2. Varón de 31 años acude a consulta de psiquiatría remitido por su médico de atención primaria, quien le diagnosticó trastorno depresivo mayor leve hace dos meses e inició manejo únicamente con psicoterapia, ya que no deseaba tomar medicamentos. Refiere persistencia de síntomas depresivos a pesar de una mejoría parcial. Desea iniciar tratamiento farmacológicos. Examen físico: IMC de 31 kg/m², signos vitales normales y sin hallazgos a la exploración. Labs: Glucosa plasmática en ayunas 92 mg/dL, Cr 0.9 mg/dL, AST/ALT 28/24 U/L, TSH 2,1 mUI/L, HbA1c 5,4 %, CT 178 mg/dL, LDL 105 mg/dL, HDL 48 mg/dL, TG 125 mg/dL.
+¿Cuál es el antidepresivo más apropiado para este paciente?
+#A. Amitriptilina
+#B. Paroxetina
+#C. Mirtazapina
+#D. Bupropión
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQROSRQ6dbM5S5KjkKxoBx6OAXpsK44sFoBRuKUC81EUQIU
+
+#3.  Mujer de 39 años acude a seguimiento por trastorno depresivo mayor diagnosticado hace 4 meses, cuando presentaba un PHQ-9 de 14 puntos. Desde entonces recibe sertralina y terapia cognitivo-conductual (TCC). Tras 6 semanas, debido a una mejoría parcial (PHQ-9 de 12), se aumentó la dosis de sertralina. Actualmente se encuentra asintomática, con PHQ-9 de 2 puntos, y solicita suspender el antidepresivo
+¿Cuál es la conducta terapéutica más adecuada?
+#A. Suspender la sertralina y continuar únicamente con TCC
+#B. Reducir la dosis de sertralina a la mitad y continuar la TCC
+#C. Mantener el tratamiento establecido sin realizar ajustes
+#D. Suspender la sertralina y la TCC por remisión del episodio depresivo
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT9I8ro-mKgSJ7FUkbvv2M8AddJ48U8hziLLKjVQlwEZgc
+
+#4. Mujer de 35 años con antecedente de trastorno bipolar tipo II, estable con litio y quetiapina, consulta por infertilidad tras más de un año intentando concebir sin éxito. Su pareja es un hombre sano, con espermograma normal. Refiere ciclos menstruales previamente irregulares, cada 35-60 días, y ausencia de menstruación durante los últimos 5 meses. El examen físico y los signos vitales son normales. Los laboratorios muestran un perfil metabólico sin alteraciones y prolactina de 280 ng/mL. Prueba de embarazo negativa.
+¿Cuál es la conducta diagnóstica más adecuada en este momento?
+#A. Suspender la quetiapina
+#B. Suspender el litio
+#C. Ordenar resonancia de silla turca contrastada
+#D. Iniciar manejo con bromocriptina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQQFAxIgcaZSpEcT7a0BTlXAQpaWGxFRNEQkbBPNhR0jJo
+
+#5. Entre las siguientes características del trastorno histriónico de la personalidad, hay una incorrecta. ¿Cuál es?
+#A. Tendencia a exagerar los propios logros y mantener expectativas desproporcionadas de grandeza.
+#B. Manifestación desmesurada y dramatizada de los afectos.
+#C. Utilización frecuente de la apariencia física para atraer la atención de los demás.
+#D. Búsqueda constante de aprobación y atención, con malestar cuando no es el centro de atención.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQNCQ_63uecR4mAHyRqD3q9ASdMwKe4pHLCSVR3YGdq9ac
+
+#1. Preescolar de 4 años consulta por episodios recurrentes de sibilancias y dificultad respiratoria desde los 18 meses. Ocurren principalmente durante infecciones virales y, en ocasiones, al reír o correr. Despierta por tos dos o tres veces por semana y ha acudido dos veces a urgencias en el último año. No tiene antecedentes patológicos o perinatales de importancia; su madre tiene asma confirmada. El examen físico actual es normal, no presenta otros síntomas.
+¿Cuál es la conducta más apropiada para establecer el diagnóstico?
+#A. Diferir el diagnóstico hasta los 6 años para realizar espirometría.
+#B. Iniciar prueba terapéutica durante 2–3 meses con ICS a dosis bajas y salbutamol a demanda, mediante pMDI y cámara espaciadora con mascarilla.
+#C. Iniciar prueba terapéutica con salbutamol nebulizado.
+#D. Iniciar prueba terapéutica durante 2–3 meses con ICS a dosis bajas y salbutamol a demanda, mediante pMDI y cámara espaciadora con boquilla.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT44UETR5Q2Ta_HG0V-AOoFAdy2E91t_pZsaz-XK-cPyzc
+
+#2. Mujer de 32 años consulta por brotes recurrentes de habones pruriginosos de 8 semanas de evolución, de duración menor a 24 horas, asociados a dos episodios de angioedema palpebral. La paciente sospecha alergia a la leche fresca porque en ocasiones los habones coinciden tras su ingesta; sin embargo, en otras oportunidades la tolera sin reacción. No hay relación con medicamentos, infecciones, o actividad física con la presentación de los síntomas. ¿Cuál es la conducta más apropiada respecto a la dieta y el manejo?
+#A. Restringir la leche en fresco y estimular el consumo de formas horneadas como tortas.
+#B. Restringir toda forma de leche y solicitar prick test de trofoalérgenos.
+#C. Restringir toda forma de leche y solicitar IgE específica para leche.
+#D. No realizar ninguna restricción dietética y estimular el consumo de leche en todas sus presentaciones.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQwjoyLVoflSIZcf5Lx9fbfAZ43BAAS2zLDu_5-H_3CaIg
+
+#3. Mujer de 29 años consulta por disuria de 2 días de evolución. Antecedente de dos infecciones urinarias en el último año, la última hace tres meses, tratadas con fosfomicina y resolución de los síntomas. Sexualmente activa, con nueva pareja, con la cual usa protección. Sin otros antecedentes de interés. Signos vitales normales, sin dolor abdominal ni lumbar. Uroanálisis con nitritos esterasa leucocitaria positivos y 40-60 leucocitos/campo.
+¿Cuál de las siguientes es la conducta más apropiada a seguir?
+#A. Urocultivo, nitrofurantoína oral y ajuste según antibiograma.
+#B. Urocultivo, meropenem IV y ajuste según antibiograma.
+#C. Fosfomicina oral sin solicitar urocultivo.
+#D. Urocultivo, ecografía renal y de vías urinarias, fosfomicina oral y ajuste según antibiograma.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSYXM1v3tmvRqiuoG8RgAuVAVU99URquTVyzkU-fR9iKPA
+
+#4. Hombre de 26 años consulta por dolor lumbar y glúteo de varios años de evolución, de inicio insidioso, acompañado de rigidez matutina, que mejora con el ejercicio, no se alivia con el reposo. Refiere que en ocasiones lo despierta durante la noche. Niega trauma. Las radiografías de articulaciones sacroilíacas y columna lumbar muestran irregularidades en los márgenes sacroilíacos, signos de anquilosis y presencia de sindesmofitos vertebrales.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Hiperostosis esquelética idiopática difusa.
+#B. Enfermedad de Paget
+#C. Espondilitis anquilosante.
+#D. Fractura por compresión vertebral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRRYkCuOgVATZZ5xs8Wfi3BAbpQs7FpSQ0spBb6oZ1iZAU
+
+#5. Mujer de 52 años consulta a urgencias por fiebre, dolor abdominal y diarrea de dos días de evolución, tras regresar de un viaje de 10 días a una zona rural del Chocó. Signos vitales: T 39,8 °C, PA 115/65 mmHg, FC 76 lpm. A la exploración se evidencian múltiples máculas color salmón en el tronco que palidecen a la digitopresión. Abdomen levemente distendido, doloroso a la palpación difusa, sin signos de irritación peritoneal. Laboratorios: leucocitos 14.200, plaquetas 190.000, ALT 342 y AST 398. Se toman muestras para hemocultivos.
+¿Cuál de las siguientes es la causa más probable de su cuadro clínico?
+#A. Plasmodium falciparum
+#B. Salmonella Typhi
+#C. Escherichia coli enterotoxigénica
+#D. Campylobacter jejuni
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTEKPNfz0XhSquJlY5cEj6dAR5rmgiu_qYUCMh9YIWC_cM
+
+#1. Niño de 4 años consulta por fiebre de 38,4 °C de un día de evolución y aumento de volumen cervical izquierdo. Sin antecedentes traumáticos, síntomas asociados ni contactos infecciosos conocidos. Esquema de vacunación al día. Al examen físico presenta una masa eritematosa, dolorosa y fluctuante de 2 cm en la cadena ganglionar cervical anterior izquierda, sin otros hallazgos.
+¿Cuál es el agente etiológico más probable?
+#A. Virus Epstein-Barr.
+#B. Bartonella henselae.
+#C. Staphylococcus aureus.
+#D. Adenovirus.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS8lhlYu-IfSqk_8f3qW7rCAbPugJH2uDWjwkaKkrRISZE
+
+#2. Niño de 6 años acude a consulta para revisión médica. En la historia clínica se registra preocupación materna por el comportamiento de su pareja actual hacia el menor. Antes del examen físico, la madre sale al baño y el niño refiere que alguien en casa le dio dinero para mantener en secreto que había visto sus partes íntimas. Luego señala sus nalgas y afirma: «Me tocó ahí anoche».
+¿Cuál de las siguientes preguntas es la más apropiada para hacerle al niño?
+#A. ¿Esto ha ocurrido más de una vez?
+#B. ¿Sabes por qué ha sucedido esto?
+#C. ¿Fue el novio de tu madre quien te tocó?
+#D. ¿Qué pasó después?
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSpQtrf5ak9SbX02vhSvOnNAU3KWlJuonmQh6mSwvTxIWg
+
+#3. Recién nacido de 2 días de vida, producto de gestación de 37 semanas sin controles prenatales, que presenta ictericia no descrita y ausencia bilateral del reflejo rojo, soplo continuo intenso en el segundo espacio intercostal izquierdo y hepatoesplenomegalia. No presenta lesiones cutáneas ni dificultad respiratoria. Se encuentra por debajo del percentil 5 para peso, talla y perímetro cefálico, y no superó el tamizaje auditivo bilateral. Durante el embarazo, la madre presentó un episodio autolimitado de fiebre baja y artralgias.
+¿Cuál es la etiología más probable del cuadro clínico?
+#A. Citomegalovirus
+#B. Toxoplasma gondii
+#C. Rubéola
+#D. Parvovirus B19
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRy4PIA_DkfQ7kmzfTfjAdmATx06zN36XCocEPlASSXaws
+
+#4. Niño de 15 meses, es llevado a consulta por una masa abdominal que se hizo más notorio cuando comenzó a caminar hace 2 semanas. Aumenta al llorar y desaparece cuando está acostado. Nació a las 39 semanas de gestación por cesárea. Ha cumplido todos los hitos del desarrollo. Ha sido amamantado desde su nacimiento. Parece sano y activo. Los signos vitales están dentro de los límites normales. La exploración muestra una masa abdominal media de 1 cm, no dolorosa y fácilmente reducible. El resto del examen no muestra anomalías. ¿Cuál de las siguientes es la mejor conducta?
+#A. Tranquilidad y observación
+#B. Programar para cirugía inmediata
+#C. Realizar ecografía abdominal
+#D. Cirugía electiva
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTVJ2f2wWOqRLBBLspcSkLZAcF-siDo0AAQIDIpHIDZXA0
+
+#5. Adolescente masculino de 13 años con antecedente de infecciones respiratorias recurrentes desde la infancia. Hace un mes recibió antibióticos por su séptimo episodio de sinusitis en el último año. Presenta esteatorrea y bajo peso persistente pese a una ingesta alimentaria adecuada. Al examen físico, peso en percentil 3 y múltiples pólipos nasales en la rinoscopia anterior.
+¿Cuál de las siguientes alteraciones es más probable encontrar en este paciente?
+#A. Situs inversus.
+#B. Deficiencia selectiva de IgA.
+#C. Hipersensibilidad a la aspirina.
+#D. Ausencia bilateral congénita de los conductos deferentes.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRmWnxZTrA8Q7wwWiat9nvbAbjLjWt-3j2QuenJqhflpwY
+
+#1. Masculino de 72 años con antecedente de hiperplasia prostática benigna, se encuentra programado para una resección transuretral de próstata. Sus signos vitales son normales y se encuentra asintomático.  Un urocultivo preoperatorio de rutina evidencia crecimiento de E. coli con recuento de 100.000 UFC/mL. Según estos hallazgos, ¿Cuál es la conducta adecuada?
+#A. Tratar con antibiótico oral una semana antes del procedimiento.
+#B. Tratar con antibiótico profiláctico el día del procedimiento.
+#C. Repetir urocultivo en dos semanas y definir la terapia antibiótica.
+#D. No tratar, es una bacteriuria asintomática.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS4zFz21lvJTL42IGoSV852ARJChd9yHsj-bACY0oq7HOo
+
+#2. Femenina de 58 años se encuentra hospitalizada por neumonía adquirida en la comunidad. A las 24 horas presenta deterioro respiratorio, evidenciándose con taquipnea, con una PaO2/FiO2 de 180 e infiltrados multilobares, por lo que requiere ventilación mecánica no invasiva con una PEEP de 6 cmH2O. La paciente permanece normotensa y sin requerimiento de vasopresores. La PCR de una muestra de esputo es positiva para influenza A. El médico de UCI decide iniciar manejo con corticoides sistémicos. ¿Cuál es la conducta adecuada con respecto al uso de corticoides en esta paciente?
+#A. Iniciar hidrocortisona 200 mg IV cada 24 horas por 7 días.
+#B. Administrar metilprednisolona 1 gr IV al día por 3 días.
+#C. Administrar dexametasona 6 mg al día por 7 días.
+#D. No administrar corticoesteroides.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQST3WINvhqBRaT6PmoZ83QpAd416KJaxi92r8TPK4iklnI
+
+#3. Masculino de 34 años es llevado a urgencias posterior a un intento suicida. Ingresa a urgencias 40 minutos después de la ingesta de una cantidad desconocida de ácido clorhídrico concentrado. Signos vitales: FC de 110 lpm, FR de 22 rpm, SatO2 del 96% oxigeno ambiente y PA de 118/76 mmHg. El paciente se encuentra consciente, su voz se encuentra conservada y sin estridor. Se evidencia sialorrea y quemaduras visibles en labios y mucosa oral. ¿Cuál es la conducta adecuada?
+#A. Administrar bicarbonato de sodio vía oral.
+#B. Inducir emesis y realizar lavado gástrico.
+#C. Administrar carbón activado por sonda nasogástrica y realizar endoscopia inmediata.
+#D. Iniciar hidratación IV, analgesia e indicar endoscopia en 24 horas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSLSlcHBLVFQIQCi7eUHuXFAdeoUkDQ81nzIMEgVf7kTy8
+
+#4. Masculino de 68 años se encuentra en UCI, conectado a ventilación mecánica posterior a una cirugía cardiaca. En el momento recibe infusión con fentanilo y propofol. Súbitamente desarrolla rigidez torácica y abdominal marcada, con incapacidad del ventilador para entregar volúmenes de corriente adecuados pese a presiones pico elevadas. No hay evidencia de obstrucción del circuito, neumotórax o cambios hemodinámicos agudos. Ante su sospecha diagnostica, ¿Cuál es el manejo adecuado?
+#A. Incrementar la sedación con Propofol y aumentar la PEEP.
+#B. Suspender la infusión de fentanilo e indicar cisatracurio.
+#C. Incrementar la dosis de fentanilo y suspender el Propofol.
+#D. Suspender la infusión de fentanilo y Propofol y esperar a la resolución espontanea.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSXDvKlCpeUSYH0UwSVKe8mAaJkxqBl-GSq6IhlzuV_pO0
+
+#5. Femenina de 45 años consulta a urgencias por cefalea pulsátil hemicraneal, de intensidad moderada a severa, asociada a fotofobia y náuseas, de 3 horas de evolución. Refiere episodios previos de características similares, sin aura ni otros síntomas neurológicos acompañantes. Tiene antecedente de angina de Prinzmetal y dislipidemia. Niega fiebre, trauma reciente o consumo de sustancias. Al examen neurológico no presenta déficit focal ni signos meníngeos. Signos vitales: FC 72 lpm, FR 16 rpm, TA 172/104 mmHg y SatO₂ 99% al aire ambiente. ¿Cuál de las siguientes terapias se encuentra contraindicada en esta paciente?
+#A. Sumatriptán 6 mg SC
+#B. Metoclopramida 10 mg IV
+#C. Naproxeno 500 mg VO
+#D. Acetaminofén 1 g VO
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSDaWB7xOibTYNd-r_NPYfRAekTMY6lg1wzTGT8vi24jto
+
 #1. Hombre de 38 años, es llevado a urgencias luego de un accidente de tránsito. A su llegada al servicio de urgencias: PA 78/48 mmHg, FC 116 lpm. Le administran cristaloides sin mejoría. El paciente responde a estímulos. Las pupilas son isocóricas y normorreactivas. A la inspección hay ingurgitación yugular, hematomas en región anterior del tórax y en hemiabdomen superior. La radiografía de tórax reporta un pequeño derrame pleural izquierdo y contornos cardíacos normales. ¿Cuál es el diagnóstico más probable?
 #A. Embolismo pulmonar masivo 
 #B. Pericarditis constrictiva
