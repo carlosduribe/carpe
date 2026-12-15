@@ -1,3 +1,217 @@
+#1. Hombre de 38 años, es llevado a urgencias luego de un accidente de tránsito. A su llegada al servicio de urgencias: PA 78/48 mmHg, FC 116 lpm. Le administran cristaloides sin mejoría. El paciente responde a estímulos. Las pupilas son isocóricas y normorreactivas. A la inspección hay ingurgitación yugular, hematomas en región anterior del tórax y en hemiabdomen superior. La radiografía de tórax reporta un pequeño derrame pleural izquierdo y contornos cardíacos normales. ¿Cuál es el diagnóstico más probable?
+#A. Embolismo pulmonar masivo 
+#B. Pericarditis constrictiva
+#C. Neumotórax  
+#D. Taponamiento cardíaco  
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRdcLeNjEdXS5qmpEMpm8s8ARx2qF86zW8rvl1kHO21Z4w?width=2468&height=1600
+
+#2. Mujer de 41 años, con antecedente de artritis reumatoide en manejo con metotrexato + ácido fólico. Consulta al servicio de urgencias por disnea progresiva de un mes de evolución. Al ingreso hemodinamicamente estable. Se evidencia alteraciones crónicas de artritis reumatoide en manos, muñecas y pies, sin signos de inflamación articular activa, además de disminución en la expansión torácica y reducción del murmullo vesicular en ambos campos pulmonares. La rx de tórax muestra signos de derrame pleural bilateral y linfadenopatía mediastínica prominente. Se realiza toracocentesis, drenándose 1 L de líquido de aspecto seroso.
+¿Qué examen se debe pedir en el líquido pleural para confirmar las sospechas?
+#A. Proteínas totales
+#B. Amilasa
+#C. Triglicéridos
+#D. Colesterol
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTqfqMTNHEgQpLJgwWeYSM7AS6a4bDcEqpKaPcw5AucnEw?width=1236&height=1600
+
+#3. Hombre de 56 años, hospitalizado en UCI desde hace tres semanas por pancreatitis aguda necrotizante, recibe nutrición parenteral a través de un catéter venoso central desde hace dos semanas. Durante su hospitalización presenta fiebre de nueva aparición, acompañada de disminución súbita de la agudeza visual en el ojo izquierdo. ¿Cuál es el diagnóstico más probable?
+#A. Trombosis de la vena central de la retina  
+#B. Endoftalmitis por Candida  
+#C. Retinitis por citomegalovirus  
+#D. Endoftalmitis por Pseudomonas
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRn4E09WklwTbjqx8-12ZVOAbmGA5znWQQu8xtY5MeRpFI?width=2470&height=1600
+
+#4. Mujer de 32 años, consulta al servicio de urgencias por fiebre y odinofagia de dos días de evolución. Tiene antecedente de enfermedad de Graves diagnosticada hace tres meses, en tratamiento con metimazol y beta-bloquedor. Examen físico: T 38,7 °C, PA 115/75 mmHg, FC 111 lpm, FR 18 rpm y SatO₂ 98% al aire ambiente. Se evidencia eritema faríngeo sin exudados, sin otros hallazgos al examen físico. 
+¿Cuál de las siguientes es la conducta más apropiada a seguir?
+#A. Administrar penicilina G benzatínica IM en dosis única.  
+#B. Suspender metimazol y sustituirlo por propiltiouracilo.  
+#C. Solicitar hemograma con recuento diferencial.  
+#D. Realizar prueba rápida de antígeno estreptocócico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQpaVnEfYsNRYi7MY6JMhZGASCniSBx7msNua9VpIipDUo?width=1236&height=1600
+
+#5. Niño de seis años, sin antecedentes de interés, traído al servicio de urgencias luego de desarrollar erupción cutánea generalizada muy pruriginosa. La madre acompañante refiere que, el cuadro inició 1 minuto después de consumir un alimento que le trajo de la calle. Al examen físico presenta PA 95/68 mmHg, FC 85 lpm, FR 14 rpm, SatO2 97%, RsCsRs, murmullo vesicular conservado, placas eritemato-edematosas de entre 2-5 cm de diámetro sin descamación con tendencia a adquirir una morfología anular. Pesa 18 kg. 
+¿Cuál es el tratamiento más adecuado para este paciente? 
+#A. Adrenalina 0.25 mg IM en dosis única
+#B. Loratadina 10 mg v.o diario
+#C. Adrenalina 0.2 mg IM en dosis única
+#D. Loratadina 5 mg v.o diario
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRjIFXFvOAFQ4dZE1x_BmgWAU_abDEbrgjN13dGrZdzES0?width=1237&height=1600
+
+#1. Niño de 9 años, llevado a urgencias por inflamación dolorosa del prepucio iniciada tras retraerlo para la higiene diaria en la ducha. Tiene pendiente una circuncisión debido a un anillo fimótico. Durante la exploración física, se observa glande edematoso y doloroso, prepucio retraído con edema intenso y una banda constrictiva evidente en el surco coronal. El resto del pene permanece flácido y sin alteraciones.
+¿Cuál es el diagnóstico más probable?
+#A. Balanitis  
+#B. Hipospadias  
+#C. Parafimosis  
+#D. Edema prepucial idiopático
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSvyzwS0M--Q6OQN74iOrU7AQeXVWFNzbJB_6WFHbGhVik?width=1237&height=1600
+
+#2. Lactante de 8 semanas, llevado a urgencias por tos paroxística de 7 días de evolución. El cuadro inició hace dos semanas con rinorrea y tos leve, por lo que fue diagnosticado con resfriado común. Posteriormente, presentó accesos prolongados de tos, acompañados de cianosis, vómitos postusivos y episodios de apnea. Durante la valoración, presenta un acceso de tos de 35 segundos, seguido de estridor inspiratorio y agotamiento. La madre refiere tos seca persistente durante el último mes. Hemograma: Hb 11,8 g/dL, Hto 34%, leucocitos 36.000/mm³, linfocitos 81% y plaquetas 430.000/mm³.
+¿Cuál es el agente etiológico más probable?
+#A. Virus sincitial respiratorio (VSR)  
+#B. Haemophilus influenzae tipo B  
+#C. Adenovirus  
+#D. Bordetella pertussis
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTZyPGn-Em9TrvxkV2hosUZAUNk_tApIxQ3Nn9MvuC6KQk?width=1234&height=1600
+
+#3. Niña de 4 años, previamente sana, consulta por enrojecimiento y edema del párpado superior derecho de 2 días de evolución, acompañados de fiebre y malestar general. La madre refiere que días antes tuvo rinorrea mucosa y tos leve. En la exploración se observa región periorbitaria derecha eritematosa, caliente y dolorosa, que limita parcialmente la apertura palpebral; no hay proptosis, alteración de la agudeza visual ni dolor con los movimientos oculares.
+¿Cuál es la conducta más apropiada en este momento?
+#A. Iniciar antibiótico sistémico oral ambulatorio con seguimiento estrecho
+#B. Indicar manejo hospitalario con antibióticos intravenosos de amplio espectro
+#C. Solicitar tomografía de órbitas con contraste antes de iniciar tratamiento
+#D. Prescribir tratamiento tópico con antibiótico y antiinflamatorio local
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT9VpFb8BLaS5JA59QTrs4yAdLXzqUf-ntIY3z2a03n3XI?width=2466&height=1600
+
+#4. Niño de 8 años, previamente sano, consulta por fiebre persistente, odinofagia y fatiga de una semana de evolución. Hace tres días le prescribieron amoxicilina por sospecha de faringitis bacteriana. Sin embargo, desde el día anterior presenta un exantema maculopapular generalizado, no pruriginoso, que afecta tronco, extremidades y cara, sin descamación ni compromiso de mucosas. Al examen físico se evidencian adenopatías cervicales bilaterales, esplenomegalia y amígdalas eritematosas con exudado blanquecino. ¿Cuál es el diagnóstico más probable?
+#A. Enfermedad de Kawasaki  
+#B. Mononucleosis infecciosa  
+#C. Sarampión  
+#D. Escarlatina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRQhWs-lv4bTb5kGBV6WTPLAZiwdtmX8f7cE8H-rtpoO5A?width=2466&height=1600
+
+#5. Recién nacido masculino, 3 semanas de vida. Es llevado por su madre a su consulta refiriendo dos semanas de aumento de ictericia mucocutánea, hipocolia y coluria. El paciente recibe alimentación con fórmula, cada 4 horas. Nació a término por vía vaginal. Al examen físico, con antropometría adecuada, con ictericia mucocutánea generalizada, hígado palpable 3,5 cm por debajo del reborde costal derecho, sin esplenomegalia. En los paraclínicos, con: AST 73, ALT 65, BT 16, BD 14.3, GGT 174, Grupo sanguíneo O, Rh B +. Trae una ecografía abdominal normal. ¿A qué condición predispone la patología que sospecha?
+#A. Cirrosis 
+#B. Kernícterus 
+#C. Carcinoma hepatocelular
+#D. Colecistitis
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSAUc_TUZHpR4_wbOn8zPkGAajF4jaTVCT87zA5zH8Vv3M?width=1232&height=1600
+
+#1. Mujer de 58 años, consulta a urgencias por disnea súbita y dolor torácico, el cual describe como punzante, localizado en el hemitórax derecho. Antecedentes de hipertensión, EPOC con disnea basal mMRC 1. Tiene historial de tabaquismo de dos paquetes diarios, suspendido hace dos meses. Recibe tratamiento inhalado con LABA, LAMA e ICS. Examen físico: PA 115/70 mmHg, FC 108 lpm, FR 22 rpm y SatO₂ 93 % al aire ambiente. A la auscultación presenta disminución del murmullo vesicular en el vértice derecho e hiperresonancia a la percusión. Resto del examen sin alteraciones. EKG: taquicardia sinusal.
+¿Cuál es el estudio inicial más apropiado para confirmar la sospecha diagnóstica?
+#A. AngioTC de tórax 
+#B. Dimero D 
+#C. Angio-TC de coronarias
+#D. Rx de tórax 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS0YrGbRJfTRLNFCA6L4XKUAVUVvlwrGBKmRgmjOh22UNI?width=2476&height=1600
+
+#2. Mujer de 51 años con obesidad mórbida (IMC 44 kg/m²), neumonía multilobar e insuficiencia respiratoria aguda consulta por disnea progresiva. Presenta FC 124 lpm, FR 32 rpm, PA 138/82 mmHg y SatO₂ 88% pese a mascarilla con reservorio a 15 L/min. Se decide realizar secuencia rápida de intubación en posición de rampa con ketamina y rocuronio. 
+¿Cuál de las siguientes estrategias reduce de manera más efectiva el riesgo de hipoxemia grave durante la intubación?
+#A. Aumentar la dosis de rocuronio
+#B. Iniciar ventilación mecánica tras la inducción
+#C. Preoxigenar ≥3 minutos y mantener oxigenación apneica con cánula nasal 
+#D. Administrar rápidamente los fármacos de inducción
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTLRlv2KFHFTb4KkLmecwOrATJbQyM5VVWnBlDY-gLhngo?width=2476&height=1600
+
+#3. Varón de 65 años, consulta a urgencias por disminución súbita de la visión en el ojo derecho, asociada a fotopsias y miodesopsias. Refiere que se encontraba bien durante la mañana y parte de la tarde, hasta que comenzó a percibir «moscas volantes y telarañas» en dicho ojo, acompañadas de destellos luminosos. Antecedentes de hipertensión y cirugía de catarata con implante de lente intraocular en el ojo derecho hace varios meses, sin complicaciones. Al examen físico presenta disminución del campo visual temporal derecho, con campos visuales conservados en el ojo izquierdo. Pupilas isocóricas y reactivas a la luz y acomodación. Agudeza visual de 20/60 en el ojo derecho y 20/20 en el izquierdo. Fondo de ojo sin dilatación pupilar, sin alteraciones evidentes.
+¿Cuál es el diagnóstico más probable?
+#A. Luxación del lente intraocular
+#B. Neuritis óptica 
+#C. Oclusión de la arteria central de la retina
+#D. Desprendimiento de retina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQQNYk47xh3Q7sICWkvLhR9AXxfvrAhUCIyX9QwDcVRUPc?width=2476&height=1600
+
+#4. Mujer de 26 años, consulta por lesiones cutáneas violáceas e indoloras en rostro, cuello y extremidades superiores, de tvarios meses de evolución. Antecedente de infección por VIH en estadio de SIDA, con último recuento de CD4 de 38 células/µL, sin TARV.  Al examen físico presenta nódulos violáceos de consistencia firme en el rostro y múltiples nódulos violáceos en el paladar.
+¿Cuál es la causa más probable del cuadro clínico de esta paciente?
+#A. Virus de Epstein-Barr
+#B. Citomegalovirus
+#C. Virus herpes humano tipo 8
+#D. Virus papiloma humano
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRlxk0Wq2--S7qEJ0vpV9sPAYzfrnlWR4ObaNYAxAvvK_0?width=2476&height=1600
+
+#5. Varón de 23 años, consulta por dolor abdominal tipo cólico de dos semanas de evolución, acompañado de episodios de vómito y dos deposiciones sanguinolentas. Al examen físico se observan máculas hiperpigmentadas de color marrón oscuro en labios, encías, mucosa oral, manos y pies. Refiere que su padre presenta lesiones pigmentadas similares, tiene antecedente de múltiples pólipos intestinales y fue diagnosticado con cáncer de páncreas a los 48 años. Labs: Hto 30%, VCM 72 fL. 
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Síndrome de poliposis juvenil
+#B. Síndrome de Laugier-Hunziker
+#C. Poliposis adenomatosa familiar
+#D. Síndrome de Peutz-Jeghers
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRYyVVru2_7TKaspzMlsI-MAWIJrma4dV9NFJ2ZAElsYCM?width=2476&height=1600
+
+#1. Valeria, 1 mes de vida, acude a su consulta para control de peso. Nació a término, sin complicaciones, y presenta adecuada ganancia ponderal. Su madre refiere dificultades persistentes durante la alimentación, llanto frecuente y despertares nocturnos que le generan agotamiento, pues esperaba que a esta edad durmiera toda la noche. Vive con su madre, padrastro y hermano gemelo. Durante el examen físico se identifica una lesión equimótica eritematoviolácea de aproximadamente 2 cm en la mejilla izquierda, sin edema significativo ni solución de continuidad. La madre niega caídas, golpes o cualquier antecedente traumático. La lactante está alerta, hemodinámicamente estable y sin otras lesiones externas evidentes. ¿Cuál es la conducta más adecuada?
+#A. Solicitar hemograma y pruebas de coagulación para descartar una alteración de la hemostasia antes de establecer otras intervenciones.
+#B. Solicitar una serie ósea completa y definir la conducta según la presencia de lesiones adicionales.
+#C. Brindar orientación sobre el llanto fisiológico del lactante y programar reevaluación clínica en 24 horas.
+#D. Documentar los hallazgos, activar la ruta de protección e iniciar la evaluación de lesiones ocultas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ2tIK51oojQJ6m13OF7ZmZAUTg2oPC0YCrkVuha-fUJTM?width=2476&height=1600
+
+#2. Luciana, 8 meses, ingresa a urgencias tras caer de una silla alta, aproximadamente 90 cm, y golpearse la cabeza contra un piso de madera. Inicialmente permanece aturdida, sin llanto inmediato, pero posteriormente llora vigorosamente. Durante la valoración presenta somnolencia progresiva, FC 160 lpm, PA 125/80 mmHg y aumento de volumen temporoparietal derecho. Su Glasgow es de 11/15, con menor movilidad espontánea del hemicuerpo izquierdo. La TAC simple evidencia una colección extraaxial hiperdensa, de morfología biconvexa, en la región temporoparietal derecha, asociada a efecto de masa sobre el parénquima adyacente. ¿Cuál es la conducta más adecuada?
+#A. Iniciar medidas de neuroprotección y realizar una tomografía de control en seis horas para determinar la progresión del hematoma.
+#B. Administrar solución salina hipertónica e ingresar a cuidados intensivos
+#C. Solicitar valoración neuroquirúrgica emergente y preparar una posible evacuación quirúrgica, mientras se estabiliza a la paciente y se instauran medidas de neuroprotección.
+#D. Iniciar vigilancia neurológica estrecha y profilaxis anticonvulsivante, considerando intervención según la evolución clínica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRIA5LNNwlYSqoc2DghyQqZAat8fhNWqwM-haLgywM6X5E?width=2476&height=1600
+
+#3.  Mariana, 8 años, llevada a consulta por una lesión en el dorso de la mano izquierda de dos meses de evolución. Inicialmente apareció como una pequeña elevación cutánea que aumentó progresivamente de tamaño hasta adquirir una configuración circular. Sus padres aplicaron clotrimazol tópico, sin mejoría. No presenta prurito, dolor ni síntomas sistémicos. Al examen físico se observa una placa anular de aproximadamente 3 cm, constituida por pápulas rosadas de superficie lisa, con borde elevado y firme a la palpación, aclaramiento central y ausencia de descamación. El resto del examen es normal. ¿Cuál es la conducta más adecuada?
+#A. Iniciar terbinafina oral ante la ausencia de respuesta al antifúngico tópico.
+#B. Indicar un corticoide tópico de alta potencia durante cuatro semanas.
+#C. Realizar biopsia cutánea para confirmar el diagnóstico antes de definir el tratamiento.
+#D. Explicar el curso benigno de la lesión y mantener observación clínica sin tratamiento farmacológico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTftRMMreHpSoXEKnMRUuUxAQ9HrAJS0UcDYQnqRglvCwo?width=2476&height=1600
+
+#4.  Samuel, 2 años, ingresa a urgencias 30 minutos después de que su madre lo encontrara llorando junto a un envase abierto de limpiador de hornos. Desconoce la cantidad ingerida y refiere que el producto contiene hidróxido de sodio. Desde entonces presenta sialorrea persistente, irritabilidad y rechazo a la vía oral. Al examen físico se encuentra alerta, con FC de 130 lpm, FR de 25 rpm, PA de 95/60 mmHg y saturación del 97% al aire ambiente. Presenta eritema perioral, sin estridor, disfonía ni dificultad respiratoria. La auscultación pulmonar es normal y el abdomen es blando, sin signos de irritación peritoneal. ¿Cuál es la conducta más adecuada?
+#A. Administrar carbón activado y mantener observación clínica para valorar la aparición de síntomas digestivos adicionales.
+#B. Realizar dilución oral con agua y administrar un agente neutralizante para limitar la progresión de la lesión química.
+#C. Mantener ayuno, vigilar la vía aérea y solicitar endoscopia digestiva alta durante las primeras 24 horas.
+#D. Mantener observación hospitalaria y reservar la endoscopia para la aparición de hematemesis, disfagia persistente o dolor torácico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS_knmQ9Mf3Q4HssVKWavnAAUxu59amNyEOfoaCbT_bJV4?width=2476&height=1600
+
+#5. Isabella, 16 meses, ingresa a urgencias después de tocar accidentalmente la puerta caliente de un horno mientras su madre preparaba alimentos. Consulta 40 minutos después del evento por dolor intenso y lesiones en el miembro superior derecho. Se encuentra irritable, con FC de 135 lpm, FR de 24 rpm, PA de 95/70 mmHg y saturación del 99% al aire ambiente. Al examen presenta áreas eritematosas con ampollas en la palma, muñeca y región antecubital, algunas con superficie pálida, menor sensibilidad y llenado capilar retardado. Las lesiones comprometen menos del 3 % de la superficie corporal y atraviesan pliegues articulares. Recibe analgesia con mejoría parcial. ¿Cuál es la conducta más adecuada?
+#A. Realizar limpieza, retirar el tejido desvitalizado y aplicar apósitos estériles, con seguimiento ambulatorio en 48 horas.
+#B. Solicitar valoración inmediata por un centro especializado en quemaduras para definir manejo y necesidad de traslado.
+#C. Iniciar antibiótico sistémico profiláctico y mantener hospitalización para vigilancia de infección y cicatrización.
+#D. Realizar curación con apósitos no adherentes y solicitar valoración especializada únicamente si aparecen signos de infección o limitación funcional.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQScITcgE6v1TI8CHTW2PMfNAR7OOvEyX1CE4CtC6vzjU3w?width=2476&height=1600
+
+#1. Femenina de 29 años, con diagnóstico de asma desde la adolescencia, acude a control ambulatorio. Refiere que usa su inhalador de rescate (salbutamol) aproximadamente 2 veces por semana en caso de disnea leve. Niega síntomas nocturnos, sin limitación de la actividad física y sin exacerbaciones en el último año. No ha recibido tratamiento controlador previo. Sus signos vitales y examen físico son normales.  Según la estrategia preferida de la GINA, ¿Cuál es la conducta terapéutica adecuada? 
+#A. Continuar salbutamol de rescate en monoterapia, sin otro manejo adicional. 
+#B. Iniciar budesónida – formoterol a dosis baja a demanda.
+#C. Iniciar corticoide inhalado a dosis baja con uso fijo diario + salbutamol de rescate por necesidad.
+#D. Iniciar budesónida - formoterol en dosis baja de uso fijo diario + salbutamol de rescate por necesidad. 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQD3AWNyxMsTL_VqQPxbMOSASGh6MpvioibioFu5jyChJg?width=2476&height=1600
+
+#2. Masculino de 55 años, sin antecedentes relevantes, consulta por dolor, edema y limitación funcional de la rodilla derecha de 3 días de evolución, sin antecedente traumático. Al examen presenta temperatura de 38,4 °C, eritema, calor local, derrame articular y dolor intenso con la movilización. Se realiza artrocentesis que evidencia líquido sinovial turbio, con 100.000 leucocitos/μL (92 % neutrófilos), cristales extracelulares en forma de aguja con birrefringencia negativa y tinción de Gram negativa. El cultivo sinovial se encuentra pendiente. ¿Cuál es la conducta más adecuada?
+#A. Esperar el resultado del cultivo sinovial antes de iniciar antibioticoterapia.
+#B. Iniciar antibioticoterapia empírica contra grampositivos, asociada a drenaje articular
+#C. Iniciar colchicina y AINE, considerando que la tinción de Gram descarta infección.
+#D. Solicitar resonancia magnética antes de definir tratamiento.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTFYfHp7GzVR6fgP7hqoHTfAQQNgPfbCMgEirQ-QjH9Xyw?width=2476&height=1600
+
+#3. Femenina de 29 años, sin antecedentes relevantes, consulta a urgencias por dos días de dolor anal intenso, de inicio insidioso y progresión gradual, que dificulta la sedestación. Refiere fiebre subjetiva y sensación de presión en la región perianal; niega sangrado rectal o cambios en el hábito intestinal. Signos vitales: T 37,5 °C, FC 98 lpm, PA 120/75 mmHg y FR 16 rpm. Al examen se observa una masa perianal derecha, eritematosa, caliente, fluctuante, de 3 cm, muy dolorosa a la palpación, con eritema y edema que se extienden alrededor de la lesión. ¿Cuál es la conducta más adecuada?
+#A. Realizar TAC contrastada de abdomen y pelvis
+#B. Proceder al drenaje quirúrgico sin antibioticoterapia.
+#C. Indicar drenaje quirúrgico asociado a tratamiento antibiótico
+#D. Administrar antibióticos intravenosos y observar la evolución
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQnxee8q3TvQ7ui9aYxK5yPAbC5owBoClkRhT6gl1CPzaI?width=2476&height=1600
+
+#4. Varón de 31 años, consulta con historial de cinco meses de evolución de un exantema pruriginoso localizado en las superficies flexoras de las muñecas, brazos y piernas. Como antecedente relevante, fue diagnóstico recientemente con infección por VHC. En las áreas descritas, con distribución simétrica, se observan múltiples lesiones papulares, planas, de superficie lisa y brillante, con morfología poligonal, algunas muy violáceas, con tendencia a la coalescencia. 
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Liquen plano
+#B. Psoriasis vulgar
+#C. Lupus pernio
+#D. Dermatitis atópica 
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSmItb38sDDTIvbKYQUel7pAYtEZqn3oXr-thI0kdpq0kY?width=2476&height=1600
+
+#5. Varón de 71 años es evaluado por un cuadro de fatiga y mareo, con episodios ocasionales de sensación de desmayo. Se realiza EKG: 
+¿Cuál es el diagnóstico más probable?
+https://1drv.ms/i/c/2cc078be4a32d93b/IQTUg8weTdAGQ5zQnJKjw70mAeMA5c6f_EYlBOVZjOlTdYo?width=882&height=316
+#A. Bradicardia sinusal
+#B. Bloqueo auriculoventricular completo
+#C. Bloqueo auriculoventricular de segundo grado tipo Mobitz II
+#D. Infarto de pared inferior
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTXEISFCNboQY2vxj_8ZG1RAQVmRit-7dLTs08u8QuhrCk?width=1238&height=1600
+
 #1. Lactante masculino de 12 meses con antecedente de síndrome de Down, llevado a consulta de crecimiento y desarrollo porque aún no logra sentarse sin apoyo ni ha iniciado el gateo. La madre refiere que gira sobre sí mismo, mantiene contacto visual adecuado, emite monosílabos y responde a estímulos auditivos. No presenta regresión del desarrollo ni signos neurológicos focales. Al examen físico se evidencia hipotonía axial leve, sin otras alteraciones.
 ¿Cuál es la interpretación más adecuada?
 #A. Sospecha de trastorno neuromuscular asociado.
