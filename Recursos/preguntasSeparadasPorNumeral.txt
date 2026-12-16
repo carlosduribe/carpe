@@ -1,3 +1,219 @@
+#1. Hombre de 47 años consulta por vértigo, refiere episodios recurrentes/intermitentes desde hace aproximadamente seis meses aproximadamente, indica se acompaña de cefalea, náuseas, vómitos y oscilopsia. Sin antecedentes de importancia. Consulta por nuevo episodio, al reinterrogar no indica desencadenantes o atenuantes del cuadro. Los signos vitales se encuentran dentro de rangos normales. Al examen físico, no hay evidencia de nistagmo ni signos de focalización aguda.
+¿Cuál es el diagnóstico más probable?
+#A. Síndrome vestibular agudo
+#B. Síndrome vestibular episódico desencadenado
+#C. Síndrome vestibular episódico esporádico
+#D. Síndrome vestibular crónico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTGGXDgnzQQRKbi9VqVL71FAQFR0kU_ivU4KQyO14zS3hQ
+
+#2. Mujer de 31 años consulta a urgencias por debilidad progresiva y parestesias de cuatro días de evolución, iniciadas en el pie derecho, con extensión hasta la cadera ipsilateral y posterior compromiso de la pierna izquierda. Actualmente presenta pie caído derecho y retención urinaria. Niega infecciones recientes, vacunación, traumatismos o episodios neurológicos previos. Antecedente de hipotiroidismo en manejo con levotiroxina. Al examen neurológico presenta fuerza 2/5 en dorsiflexión del pie derecho y 4/5 en flexión de la rodilla, con disminución de la sensibilidad vibratoria y al tacto ligero hasta el nivel del ombligo. La RM torácica evidencia una lesión medular dorsal a nivel de T10 con realce tras la administración de contraste, ovoidea y pequeña.
+¿Cuál es el siguiente estudio diagnóstico más adecuado?
+#A. Mielografía
+#B. RMN de encéfalo
+#C. Potenciales evocados visuales
+#D. No realizar estudios diagnósticos adicionales
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQkg_IN-Ti3T7kmB2rtjnjPAeAFQj1BWsSluXWoN70vdRY
+
+#3. Masculino de 62 años, con antecedente de obesidad grado II y sin otros antecedentes conocidos, consulta por edema local, mal sabor en la boca, dolor y fiebre subjetiva, posterior a una extracción del molar inferior derecho realizada hace una semana. Al examen físico presenta FC de 102 lpm, PA de 133/84 mmHg, SatO₂ de 94 % y FR de 18 rpm. Se evidencia edema del piso de la boca y de la región submaxilar, abundante salivación, secreción purulenta en el área de extracción del molar e incapacidad para tolerar el decúbito.
+¿Cuál es la conducta más apropiada en este paciente?
+#A. Administrar vancomicina IV, realizar lavado del área infectada con solución salina, administrar líquidos IV e intubación orotraqueal
+#B. Hospitalizar, mantener vigilancia de la vía aérea, tomar muestras de la secreción e iniciar antibioticoterapia guiada por cultivos
+#C. Realizar intubación orotraqueal por anestesiología, solicitar paraclínicos, iniciar ampicilina/sulbactam, realizar tomografía computarizada de cuello y drenaje quirúrgico
+#D. Solicitar tomografía computarizada de cuello y valoración prioritaria por odontología
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ1OIzZn_KBSaF1mvhb2zkdAQUtZimJFUMp157CIV5dNvo
+
+#4. Masculino de 17 años consulta por odinofagia de tres días de evolución, acompañada de fiebre subjetiva, sin síntomas nasales ni tos. No refiere antecedentes alérgicos. Al examen físico presenta FC de 92 lpm y temperatura de 38,4 °C. Se evidencian amígdalas grado III, eritematosas, con exudado blanquecino y adenopatías cervicales anteriores dolorosas. La úvula se encuentra centrada, sin dificultad respiratoria ni voz de papa caliente.
+¿Cuál es el tratamiento de elección?
+#A. Hidratación oral, analgesia y prueba rápida de detección de antígeno; si es positiva, administrar penicilina benzatínica 1,2 millones UI IM en dosis única
+#B. Hidratación oral, analgesia, tomografía simple de cuello para drenaje y penicilina V 500 mg VO cada 12 horas durante 10 días
+#C. Hidratación oral, analgesia y azitromicina 500 mg VO cada 24 horas durante 5 días
+#D. Drenaje de absceso periamigdalino y ampicilina/sulbactam 1,5 g IV cada 8 horas durante 8 días
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTnrwdDCnmRRbrgUKByYrbpAbBDEgAlB5N1rS1phFTaTqY
+
+#5. Mujer de 56 años, con tres partos vaginales e índice de masa corporal de 32 kg/m², consulta por escapes urinarios de ocho meses de evolución. La mayoría ocurre al toser, cargar bolsas o subir escaleras; ocasionalmente siente una urgencia intensa y pierde orina antes de llegar al baño. Los escapes con esfuerzo son los que más afectan sus actividades. Niega disuria, hematuria, sensación de vaciamiento incompleto y síntomas neurológicos. El uroanálisis es normal. En el examen, la tos con vejiga confortablemente llena reproduce el escape; no hay prolapso significativo. El residuo posmiccional es de 25 mL. No ha recibido tratamiento.
+¿Cuál es el manejo inicial más apropiado?
+#A. Terapias de fortalecimiento de piso pélvico al menos tres meses, asociado con medidas de estilo de vida
+#B. Iniciar oxibutinina
+#C. Solicitar urodinamia
+#D. Sling suburetral TOT o TVT
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQKA9yeelMQRoc02Xgm7_RuAd9IK6uH7fbknoT-S4czvsw
+
+#1. Varón de 80 años,  consulta a urgencias por cuadro de 8 horas de evolución consistente en dolor abdominal progresivo, distensión marcada y náuseas, sin deposiciones durante los últimos 3 días. Antecedente de estreñimiento crónico en manejo con laxantes, sin otros antecedentes relevantes. Examen físico: T 36,8 °C, PA 125/70 mmHg, FC 108 lpm, FR 19 rpm. Abdomen distendido, timpánico a la percusión y doloroso a la palpación, sin defensa ni signos de irritación peritoneal. Tacto rectal sin masas ni materia fecal en la ampolla rectal. Laboratorios: Hb 13,2 g/dL, leucocitos 8.600, plaquetas 245.000, Na 139 mEq/L, K 4,1 mEq/L y Cr 0,9 mg/dL. Rx de abdomen muestra un asa colónica marcadamente dilatada por gas, con hendidura central entre sus paredes mediales y extremo superior dirigido hacia el diafragma.
+¿Cuál es el diagnóstico más probable?
+#A. Megacolon tóxico
+#B. Vólvulo de sigmoides
+#C. Estenosis diverticular
+#D. Síndrome de Ogilvie
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTOKoROD6RKR5W_AIKKgWJgARMU_tr_wUzLibpoLdVO0K4
+
+#2. Masculino de 56 años, acude al programa de control. Hace tres meses fue diagnosticado con hipertensión arterial grado 1, por lo que inició tratamiento farmacológico en monoterapia con amlodipino 5 mg/día. Refiere que ha notado sus piernas más hinchadas en los miembros inferiores durante las últimas semanas, sin disnea, dolor torácico ni otra sintomatología asociada. Al examen físico: PA 148/88 mmHg, FC 78 lpm, edema bilateral y simétrico en miembros inferiores, grado 1+, con signo de Godet positivo, sin otros hallazgos relevantes
+¿Cuál es la conducta más apropiada en este paciente?
+#A. Solicitar proteinuria de 24 horas
+#B. Disminuir la dosis de amlodipino
+#C. Añadir furosemida oral
+#D. Añadir valsartán
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTwG-ZM9qFzT5x3fNQZJ5XvAXtirDaZsJEh39KvGrnQTsA
+
+#3. Mujer de 38 años, llevada a consulta por su esposo por un mes de aislamiento progresivo, insomnio, hiporexia con pérdida subjetiva de peso y marcado descuido del aseo personal. Antecedente de dos episodios depresivos tratados farmacológicamente, sin recordar los medicamentos utilizados y sin consumo de psicofármacos desde hace más de 2 años. Hace 2 semanas dejó de asistir al trabajo por la gravedad de los síntomas. Al examen mental: porte descuidado, mirada fija al suelo, ausencia de contacto visual, afecto hipotímico resonante, lenguaje bien articulado, ocasionalmente musitante, aumento de la latencia de respuesta y bradipsiquia. Afirma haber arruinado económicamente a su familia, pese a que sus familiares niegan dificultades financieras. Niega consumo de sustancias. Paraclínicos: VIH y VDRL no reactivos, Hb 12,3 g/dL y TSH 2,3 mUI/L.
+¿Cuál es el diagnóstico más probable?
+#A. Trastorno esquizoafectivo de polaridad depresiva
+#B. Trastorno depresivo mayor con características psicóticas
+#C. Trastorno bipolar tipo II, actual episodio depresivo con características mixtas
+#D. Distimia e hipotiroidismo subclínico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRkoE7PCHlFQ6LMyxppsudgAZh4CwMJHO9-fn5FjVtK14Y
+
+#4. Mujer de 31 años, estudiante de primer semestre de veterinaria, consulta porque desde que inició semestre se siente muy preocupada y ansiosa, el primer día de clases llegando a la universidad sintió “un vacío en la boca del estómago”, palpitaciones, falta de aire y sensación de que “todo era como una película”, en ese momento pensó que podía morir. El episodio duró aproximadamente 30 minutos. Desde eso evita ir a las clases presenciales a menos de que sea extremadamente necesario, cuando llega a la universidad siente miedo intenso de un nuevo episodio similar al primero y que sus compañeros crean que ella está enferma. Relata insomnio de conciliación asociado a rumiación sobre posibles episodios de ansiedad en la universidad, sin cambios en apetito, sin ideas de muerte. De las siguientes opciones, ¿Cuál sería la opción de tratamiento más adecuada?
+#A. Clonazepam solución oral 8 gotas dos veces al día por 1 mes e iniciar titulación de sertralina hasta 100 mg al día.
+#B. Clonazepam solución oral 8 gotas a necesidad e iniciar titulación de venlafaxina hasta 150 mg al día.
+#C. Clonazepam solución oral 8 gotas a necesidad y entrenar en técnicas de mindfulness.
+#D. Alprazolam tableta 0,25 mg en la noche e iniciar titulación de sertralina hasta 50 mg al día.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQxgWkSNvBBRYRSIFZWKWtGAbdbv6BcLpr6if1FRKmEqQI
+
+#5. Emilio, 36 horas de vida, nació a término tras un embarazo sin hallazgos ecográficos relevantes. Inició lactancia materna y eliminó meconio a las 12 horas. Desde la primera noche presenta vómitos repetidos, inicialmente alimenticios y luego verdes. El abdomen es blando, poco distendido y sin signos de irritación peritoneal; el ano es permeable. Se suspende la alimentación y se coloca una sonda orogástrica. La radiografía abdominal muestra dos imágenes aéreas redondeadas en el abdomen superior, una en el lado izquierdo y otra a la derecha de la columna, sin gas visible en las asas intestinales distales. ¿Cuál es el diagnóstico más probable?
+#A. Atresia duodenal.
+#B. Estenosis hipertrófica del píloro.
+#C. Atresia yeyunal.
+#D. Atresia colónica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRcf8rVLMp-Qp-Ropdg6wMVAUdr660iA-Hu7zibrfAD7pU
+
+#1. Femenina de 58 años que consultó al servicio de urgencias por dolor torácico, donde se descartó origen coronario. Durante la evaluación se realizó una radiografía de tórax que reveló incidentalmente un nódulo pulmonar en el lóbulo inferior izquierdo. Actualmente se encuentra asintomática. Tiene antecedente de tabaquismo de 20 paquetes-año, suspendido hace 8 años. El examen físico y los signos vitales son normales.
+¿Cuál de los siguientes estudios diagnósticos es el más apropiado para realizar a continuación?
+#A. TC tórax de alta resolución
+#B. TC sin contraste
+#C. PET/TC
+#D. Ningún estudio adicional, solo se debe tranquilizar a la paciente
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR9wmLObMKmTrwy8FISSkTMAUroYniPu2lbzPIBU6QwhYw
+
+#2. Masculino de 21 años, ciclista de alto rendimiento procedente de la región Caribe, quien hace varios meses se trasladó a Tunja para continuar su preparación para una competencia nacional. Consulta por episodios de disnea y opresión torácica durante el ejercicio, asociados con disminución de su rendimiento deportivo. Niega antecedentes personales o familiares de asma. Examen físico y signos vitales  normales. Se realizan mediciones del flujo espiratorio máximo (FEM), que evidencian una disminución superior al 20 % durante e inmediatamente después del ejercicio respecto al valor basal.
+¿Cuál de los siguientes tratamientos considera el más apropiado para este caso?
+#A. Fluticasona-salmeterol inhalados a dosis bajas, antes del ejercicio
+#B. Corticoide inhalado a dosis bajas, a demanda
+#C. Budesonida-formoterol inhalados a dosis bajas, a demanda o antes del ejercicio
+#D. SAMA inhalado en monoterapia, antes del ejercicio
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS7Sv4iF6Q3SocqGhrjcFB7AQTgPqa3E9QENrakjSFReZM
+
+#3. Masculino de 68 años, ingresa a urgencias por dolor torácico súbito, mareo y diaforesis. Los paramédicos refieren que durante el traslado le administraron nitroglicerina s.l, tras lo cual presentó hipotensión, con mejoría parcial después de recibir líquidos intravenosos. Tiene antecedentes de hipertensión y diabetes tipo 2. Examen físico: PA 85/50 mmHg, FC 118 lpm, FR 20 rpm, SatO₂ 96 % al aire ambiente, ingurgitación yugular, murmullo vesicular conservado, RsCsRs sin soplos,   extremidades frías al tacto sin edema. EKG evidencia elevación del segmento ST ≥1 mm en las derivaciones DII, DIII y aVF.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Embolia pulmonar
+#B. IAM del ventrículo derecho
+#C. Taponamiento cardíaco
+#D. Rotura del tabique interventricular
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR2nC4zqyEXRrVWJs6JcZlwAZe9i0On04liQs1RxFdWeDY
+
+#4. Masculino de 39 años, aficionado a las maratones, que consulta por episodios de palpitaciones de varios minutos de duración, inicialmente durante el ejercicio y ahora también en reposo, asociados con disminución de su rendimiento deportivo. Niega dolor torácico, síncope, disnea u otros síntomas. Sin antecedentes de interés. Examen físico: PA 115/70 mmHg, FC 52 lpm, sin otras alteraciones. Paraclinicos normales. EKG: bradicardia sinusal. Eco TT no evidencia alteraciones estructurales. Se solicita Holter de ritmo, que documenta episodios de FA con respuesta ventricular rápida (FC de 120–155 lpm), de 1 a 5 minutos de duración.
+¿Cuál considera que es la conducta terapéutica más apropiada?
+#A. Control del ritmo mediante cardioversión farmacológica
+#B. Ablación con catéter
+#C. Anticoagulación oral
+#D. Suspender el ejercicio físico intenso e iniciar tratamiento con un β-bloqueador oral
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQWOeanKXJmQLJNBGTvYVXFAUQanLVNui5ukesB-Y4lSBY
+
+#5. Mujer de 23 años consulta por aparición espontánea de equimosis. Refiere menstruaciones abundantes desde la menarquia, por las que ha recibido tratamiento con hierro oral debido a anemia microcítica ferropénica, además de cicatrización tardía de las heridas. Su madre y su tío materno también presentan antecedentes de sangrado, aunque no especifica de qué tipo. Ha tenido cirugías estéticas sin complicaciones hemorrágicas. Eco TV no evidencia alteraciones estructurales. En la exploración física se encuentran equimosis en las extremidades, sin otros hallazgos relevantes. Laboratorios: Hb 10,8 g/dL, VCM 72 fL, ferritina 9 ng/mL, leucocitos 7.200/mm³, plaquetas 148.000/mm³, TPT 39 s, TP 12,5 s y factor VIII al 42 %. Se observa alteración en una de las curvas de agregometría plaquetaria. ESP: plaquetas de tamaño y morfología normales.
+¿Cuál de los siguientes es el diagnóstico más probable?
+#A. Síndrome de Bernard-Soulier
+#B. Portadora de hemofilia A
+#C. Enfermedad de von Willebrand
+#D. Púrpura trombocitopénica inmune
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRkrYJv7EDbTrM-EmIhe73-Af34vvGVyd1LyD8KlXRvQFA
+
+#1. Masculino de 64 años, con antecedente de artroplastia de rodilla hace 12 días, es llevado a urgencias por disnea súbita, dolor torácico de características pleuríticas y un episodio presincopal. Signos vitales: PA de 78/46 mmHg, FC de 128 lpm, FR de 32 rpm y SaO2 de 86% al aire ambiente. El paciente persiste hipotenso a pesar de adecuada reanimación por lo que requiere manejo con noradrenalina para lograr metas. Paraclínicos: Lactato de 4.3 mmol/L y troponina elevada. Ecocardiograma con evidencia de relación VD/VI de 1.3 e hipocinesia de la pared libre del ventrículo derecho. La angiotomografía pulmonar confirma tromboembolismo pulmonar bilateral. ¿Cuál es la clasificación clínica del TEP según la guía AHA/ACC 2026?
+#A. Categoría C3.
+#B. Categoría D2.
+#C. Categoría E1.
+#D. Categoría E2.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQT_xkTVq3a-TKOl0PUxRcz7ATDwv87cfLuYmmQf1dwLXIw
+
+#2. Femenina de 42 años consulta a urgencias por disnea súbita y dolor torácico pleurítico de 6 horas de evolución. No tiene antecedentes de importancia. Signos vitales: PA de 118/76 mmHg, FC de 96 lpm, FR de 22 rpm, SatO2 del 96% al aire ambiente, T 36°C. El examen físico es normal. La radiografía de tórax no evidencia consolidaciones ni otras alteraciones significativas. El electrocardiograma es normal. Se calcula un Wells para TEP de 2.5 por lo que se solicita dímero D cuantitativo con un resultado de 720 ng/mL. Según el algoritmo YEARS, ¿Cuál es la conducta adecuada?
+#A. Descartar tromboembolismo pulmonar.
+#B. Solicitar angiotomografía de arterias pulmonares.
+#C. Iniciar anticoagulación terapéutica sin otras conductas.
+#D. Iniciar trombólisis IV.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRd4ILMoLtjTKSy47UINrRlAdnuhFmG5GTZn560vR2Cbqw
+
+#3. Varón de 45 años, agricultor, consulta por una lesión cutánea en la pierna derecha, de crecimiento lento y progresivo. Al examen físico se evidencia una placa verrugosa de 1 cm, elevada, de aspecto similar a una coliflor. El examen directo del raspado de la lesión con KOH al 10 % revela cuerpos muriformes.
+¿Cuál es el tratamiento más adecuado para este paciente?
+#A. Escisión quirúrgica seguida de itraconazol oral
+#B. Manejo antifímico: isoniazida, rifampicina, pirazinamida y etambutol
+#C. Anfotericina B intravenosa IV
+#D. Antimoniato de meglumina (Glucantime) IM
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQMYI21FhRoTJzuZBgXsFapAdYQjwHWXliHlMUmv4ZtOaM
+
+#4. Varón de 39 años,  sin antecedentes de interés, consulta por una erupción pruriginosa en la región periocular de dos meses de evolución. Utilizó hidrocortisona tópica durante más de un mes, sin mejoría y con mala adherencia debido al ardor que le producía el aplicársela. Al examen físico se observan placas ligeramente eritematosas, descamativas y liquenificadas en la región periocular bilateral.
+¿Cuál es el diagnóstico más probable?
+#A. Dermatitis seborreica.
+#B. Psoriasis facial.
+#C. Dermatitis atópica.
+#D. Dermatitis de contacto
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS5WHUherMpTKi7KxWTnzULAVlxlE6vWGvHIJw4C3UC2lE
+
+#5. Varón de 39 años,  sin antecedentes de interés, consulta por una erupción pruriginosa en la región periocular de dos meses de evolución. Utilizó hidrocortisona tópica durante más de un mes, sin mejoría y con mala adherencia debido al ardor que le producía el aplicársela. Al examen físico se observan placas ligeramente eritematosas, descamativas y liquenificadas en la región periocular bilateral.
+¿Cuál de los siguientes es el tratamiento más adecuado?
+#A. Corticoide oral
+#B. Tacrolimus tópico
+#C. Clobetasol tópico
+#D. Dupilumab
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQHl2Y4wjZ-RoWqTq34FdfCAaXwu94aeQ3DjMJlEoBmPhk
+
+#1. Elisa, de 4 años, ve dibujos animados después de llegar del jardín. Su hermano Martín, de 10 años, usa el computador una hora al día para hacer tareas y, al terminarlas, suele jugar en línea. Ambos duermen bien y realizan actividad física a diario. En consulta, sus padres piden una referencia de tiempo para cada uno y preguntan cómo contabilizar la hora de tareas de Martín. ¿Cuál es la orientación más adecuada?
+#A. Proponer menos de una hora al día para Elisa y una a dos horas de uso total para Martín, incluidas las tareas.
+#B. Proponer menos de una hora al día para Elisa y una a dos horas de entretenimiento para Martín, ajustables a su rutina.
+#C. Proponer una a dos horas al día para Elisa si el contenido es de calidad y una a dos horas de entretenimiento para Martín.
+#D. Proponer menos de una hora al día para Elisa y un máximo fijo de dos horas de entretenimiento para Martín.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSzRnW49wJUQp4EufyS780rAfMM6s7AvC67NJ8qv_H1yow
+
+#2. Lucía, 10 meses, continúa con lactancia materna, crece adecuadamente y acepta alimentos blandos en trozos. Su abuela quiere darle al almuerzo una sopa espesa de pollo, papa y verduras, sin sal añadida. Aproximadamente tres cuartas partes de la porción corresponden a sólidos. Su madre también pregunta si puede ofrecerle yogur natural pasteurizado, sin azúcar, como parte de la merienda y mantener las tomas de leche materna. ¿Cuál es la orientación más adecuada?
+#A. Ofrecer la sopa ocasionalmente desde ahora y añadir el yogur a la merienda.
+#B. Ofrecer la sopa ocasionalmente desde ahora y reservar el yogur hasta los 12 meses.
+#C. Servir los sólidos por separado y reservar el yogur hasta los 12 meses.
+#D. Servir los sólidos por separado y añadir el yogur a la merienda.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTBQJfyvduZTrUt1cvUWVLzAcznp7VWjejhbz13SSYGM9I
+
+#3. Mariana, 4 años, consulta en el sexto día de una diarrea que tuvo sangre durante los primeros tres días. Desde ayer solo ha presentado una deposición sin sangre y tolera líquidos, pero está pálida y ha orinado una sola vez en las últimas 12 horas. Está afebril, con mucosas húmedas, llenado capilar de dos segundos y leve edema palpebral. En el segundo día de enfermedad tenía hemoglobina de 13, plaquetas de 246.000 y creatinina de 0,32. Hoy tiene hemoglobina de 11,7, plaquetas de 94.000 y creatinina de 1,02. El uroanálisis muestra hematuria y proteinuria. El frotis de sangre periférica está pendiente. ¿Cuál es la conducta inicial más adecuada?
+#A. Administrar un bolo de cristaloide isotónico y decidir el ingreso según la respuesta de la diuresis.
+#B. Hospitalizar, iniciar ceftriaxona empírica y ajustar la conducta con el resultado del estudio de heces.
+#C. Observar con hidratación oral y decidir el ingreso si el frotis confirma hemólisis microangiopática.
+#D. Hospitalizar, vigilar de forma seriada la función renal y la diuresis, y solicitar valoración por nefrología.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSCriHaTq7mTImlH_ioNZRFAZ7E1yzSfiFWpDtIFCXvzyY
+
+#4. Isabel, de 6 meses, nació a término, sin complicaciones perinatales. Su perímetro cefálico descendió del percentil 40 al nacer al 15 a los 2 meses y cerca del 3 a los 4 meses. Actualmente se encuentra en −3,1 DE para la edad y el sexo, confirmado al repetir la medición. El peso y la longitud permanecen alrededor del percentil 50. Presenta fontanela anterior abierta y normotensa, sostiene la cabeza, alcanza objetos con ambas manos y balbucea, sin pérdida de habilidades ni alteraciones en el examen neurológico. La ecografía transfontanelar a los 4 meses fue normal. ¿Cuál es la conducta diagnóstica más apropiada?
+#A. Repetir la ecografía transfontanelar ahora y reservar la resonancia si aparecen hallazgos ecográficos.
+#B. Solicitar resonancia magnética cerebral y remitir a neuropediatría para estudio etiológico.
+#C. Medir el perímetro cefálico de ambos padres y decidir la neuroimagen según esas mediciones.
+#D. Repetir el perímetro cefálico en un mes y solicitar neuroimagen si aparecen alteraciones del desarrollo.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRW2R6ilEJgQ5gD9v9Jv5F8AaGND6I55YXbPRq6L_Rekvg
+
+#5. Jorge, 11 años, tiene enfermedad de células falciformes con genotipo HbSS y recibe hidroxiurea. Acude a control, se encuentra asintomático y no ha tenido fiebre, crisis dolorosas ni síntomas urinarios en las últimas semanas. La presión arterial es de 108/66 mmHg y ha estado en rango normal en los controles previos. La creatinina sérica es de 0,45 mg/dL y la tira reactiva es negativa para proteínas. Sin embargo, el cociente albúmina/creatinina urinaria fue de 82 mg/g y de 96 mg/g en dos muestras de la primera orina de la mañana, tomadas con tres meses de diferencia. Además de continuar el estudio renal, ¿cuál es la conducta más adecuada para evaluar su presión arterial?
+#A. Solicitar mediciones domiciliarias al despertar y antes de acostarse durante siete días.
+#B. Repetir la presión arterial en consulta en tres visitas antes de considerar un estudio ambulatorio.
+#C. Solicitar monitorización ambulatoria de la presión arterial de 24 horas, con registro durante el sueño.
+#D. Diferir la monitorización ambulatoria hasta que aumente la creatinina o aparezca proteinuria en la tira reactiva.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQyNDanflDIRpzhyQtLjWdoAQeyERtFGWXfsqd5iI33g18
+
 #1. Luciana, 7 años, es llevada a consulta porque su profesora ha observado que varias veces durante la jornada deja de escribir y permanece mirando un punto durante aproximadamente 10 segundos. En algunos episodios realiza movimientos de los labios y eleva discretamente los ojos. No responde cuando la llaman y, al terminar, continúa escribiendo desde donde se había detenido. ¿Cuál es el diagnóstico más probable y el tratamiento de primera elección?
 #A. Crisis focales con alteración de la conciencia; oxcarbazepina.
 #B. Ausencias típicas; ácido valproico.
