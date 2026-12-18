@@ -1,3 +1,217 @@
+#1. Tomás, 4 meses, se encuentra hospitalizado por desnutrición aguda severa, con puntaje Z de peso para la longitud de -3.5, sin edema. Recibe lactancia materna complementada con fórmula terapéutica F-75 mediante técnica de suplementación por succión, con acompañamiento diario por el equipo de nutrición. Al completar cinco días de tratamiento, ha recibido la totalidad del aporte nutricional prescrito, pero no presenta la ganancia ponderal esperada. Se encuentra alerta, con adecuada tolerancia enteral, sin alteraciones hidroelectrolíticas ni signos de infección activa. La madre manifiesta su deseo de continuar la lactancia materna. ¿Cuál es la conducta nutricional más adecuada en este momento?
+#A. Mantener la fórmula F-75 durante cinco días adicionales.
+#B. Iniciar transición progresiva a fórmula terapéutica F-100 y continuar la lactancia materna.
+#C. Iniciar transición a fórmula láctea de inicio y continuar la lactancia materna.
+#D. Iniciar fórmula terapéutica lista para el consumo y continuar la lactancia materna.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRGVPa1GTPBQpiyo4YHGZkyAaRn8c5u1S3XJ8MfkvDxazU
+
+#2. Isabella, de 7 años, consulta por congestión nasal y tos de ocho días de evolución. Durante los primeros tres días presentó fiebre hasta 38,5 °C, con posterior resolución y mejoría de los síntomas respiratorios. Desde hace 48 horas presenta nuevamente fiebre hasta 38,7 °C, incremento de la tos diurna y nocturna y rinorrea predominantemente hialina. Al examen físico se encuentra en buenas condiciones generales, con cornetes congestivos, sin dolor a la palpación de los senos paranasales, edema periorbitario ni alteraciones en la auscultación pulmonar. No ha recibido antibióticos durante los últimos tres meses. ¿Cuál es la conducta más adecuada?
+#A. Continuar manejo sintomático hasta completar diez días de evolución.
+#B. Realizar observación clínica durante 72 horas e iniciar antibiótico si persisten los síntomas.
+#C. Solicitar radiografía de senos paranasales para determinar la necesidad de antibioticoterapia.
+#D. Iniciar tratamiento antibiótico empírico por sinusitis bacteriana aguda.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQClTT4j-nAQ6IIYFVmAZtlAWKjNbNOBv1_TkdIKsz5rUk
+
+#3. Joel, 5 meses, previamente sano, llevado a urgencias por fiebre diaria de ocho días de evolución, con picos de hasta 39,2 °C, asociada inicialmente a rinorrea hialina y deposiciones blandas. Fue valorado hace cuatro días, cuando se documentó un panel molecular respiratorio positivo para Rinovirus/Enterovirus. A pesar de la resolución de los síntomas respiratorios y gastrointestinales, persiste febril y presenta irritabilidad intermitente. Al examen físico se encuentra hemodinámicamente estable, sin dificultad respiratoria, conjuntivitis, exantema, alteraciones de la mucosa oral, cambios en las extremidades ni adenopatías cervicales. El uroanálisis es normal y el urocultivo es negativo. ¿Cuál es el siguiente paso diagnóstico más adecuado?
+#A. Solicitar un nuevo panel molecular respiratorio para evaluar la persistencia de la infección viral.
+#B. Solicitar reactantes de fase aguda y estudios complementarios dirigidos a enfermedad de Kawasaki incompleto, con valoración ecocardiográfica oportuna.
+#C. Realizar seguimiento clínico durante 48 horas y ampliar los estudios si aparecen manifestaciones mucocutáneas.
+#D. Solicitar hemograma y hemocultivos e iniciar antibioticoterapia empírica por sospecha de bacteriemia oculta.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSYUAv9pV-3QZFBK28Jj4BsAQ7lSMpwDx06ZFvIgFb6l30
+
+#4. Nicolás, 9 años, con diagnóstico de anemia de células falciformes (HbSS) en tratamiento con hidroxiurea, consulta por dolor intenso en región lumbar y ambos miembros inferiores de 12 horas de evolución, sin mejoría tras la administración de ibuprofeno en casa. Refiere dolor de 9/10, similar al de episodios previos. Se encuentra afebril, FC 112 lpm, PA 108/65 mmHg y SatO2 98% al aire ambiente. Presenta mucosas húmedas, sin dificultad respiratoria, visceromegalias ni signos inflamatorios articulares. El hemograma reporta hemoglobina de 7,4 (basal de 7,8 g/dL) y reticulocitos del 9%.
+¿Cuál es la conducta inicial más adecuada?
+#A. Administrar un bolo de cristaloides de 20 mL/kg e iniciar hidratación intravenosa a 1,5 veces los requerimientos basales.
+#B. Realizar transfusión de glóbulos rojos para alcanzar una hemoglobina de 10 g/dL y continuar analgesia convencional.
+#C. Administrar analgesia con opioides de acción rápida, asociar analgesia no opioide y garantizar un aporte hídrico adecuado.
+#D. Administrar analgesia intravenosa no opioide y reservar el uso de morfina para la persistencia del dolor después de dos horas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQIP0mxjcFESr-WyJ9eHp7EAdGa669NYoh_D-S62Hv1teU
+
+#5. Lorenzo, 7 días de vida, nació a las 39 semanas de gestación, con peso de 3.250 g, sin complicaciones perinatales. Recibe lactancia materna exclusiva, con adecuada tolerancia a la vía oral y diuresis conservada. Su madre consulta para revisar los resultados del tamizaje neonatal, realizado mediante muestra de talón a las 60 horas de vida, que reporta 17-hidroxiprogesterona de 115 nmol/L. Al examen físico se encuentra activo, hidratado, normotenso, con genitales externos masculinos de apariencia normal y testículos descendidos. Los paraclínicos reportan sodio de 138, potasio de 4,8 y glucemia de 82. ¿Cuál es la conducta más adecuada en el contexto del programa de tamizaje neonatal colombiano?
+#A. Repetir el tamizaje neonatal a las dos semanas de vida antes de realizar estudios adicionales.
+#B. Solicitar cuantificación sérica de 17-hidroxiprogesterona y valoración urgente por endocrinología pediátrica.
+#C. Realizar seguimiento clínico y control de electrolitos en dos semanas, dada la ausencia de manifestaciones clínicas.
+#D. Iniciar tratamiento exclusivo con fludrocortisona para prevenir una eventual crisis perdedora de sal.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTL-PThsWQoS46J6B658EycAdHnpXUSI6N9-F3XXu8JQLk
+
+#1. Mujer de 58 años, sin antecedentes de importancia, quien consulta por cefalea intermitente de seis meses de evolución que no mejora con acetaminofén, asociada a disminución de la agudeza visual. Al examen físico se evidencian alteraciones en la campimetría por confrontación, por lo que se solicita RM cerebral simple y contrastada y valoración por oftalmología, identificándose un tumor hipofisario. ¿Cuál es la alteración del campo visual más probable?
+#A. Hemianopsia heterónima bitemporal.
+#B. Hemianopsia homónima derecha o izquierda.
+#C. Hemianopsia binasal.
+#D. Cuadrantopsia homónima.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRFjlHbX-S1QpxZk8Tnp8cDAY0y-JeefaqdwW_aVCyoEzI?width=1237&height=1600
+
+#2. Hombre de 76 años quien consulta por cuadro de una semana de evolución consistente en aparición de un nódulo eritematoso y doloroso en la región del canto medial del ojo derecho. Refiere lagrimeo unilateral derecho desde hace ocho meses. En la exploración oftalmológica se evidencia escasa secreción purulenta al presionar la lesión, con punto lagrimal inferior de tamaño normal, sin eritema ni edema. ¿Cuál es el diagnóstico más probable y la conducta inicial?
+#A. Dacriocistitis aguda – Compresas calientes y antibiótico tópico y oral.
+#B. Dacrioestenosis – Lavado y sondaje de la vía lagrimal.
+#C. Dacriocistitis crónica – Antibiótico oral y dacriocistorrinostomía prioritaria.
+#D. Canaliculitis – Antibiótico oral, tópico y canaliculotomía.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ5N_ktsbn8SLPQ_2iTNgCAAXo2sITCztA8qT_3ncKUbFg
+
+#3. Lactante de 6 meses llevado a consulta por su madre, quien refiere que diariamente amanece con abundante secreción en el ojo derecho, adherencia de los párpados por secreciones y lagrimeo constante. ¿Cuál es la conducta inicial más apropiada?
+#A. Masaje del saco lagrimal y antibiótico tópico según necesidad.
+#B. Antibiótico y corticoide tópicos cada 6 horas durante 2 meses.
+#C. Lavado y sondaje prioritario de la vía lagrimal.
+#D. Dacriocistorrinostomía.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRQu8OEukwfQr4hDPndDRfpAQVdiu4LOt7VvL9w30hyawM
+
+#4. Mujer de 42 años quien consulta por siete horas de evolución de entumecimiento en el brazo derecho y alteración del lenguaje. Refiere hipoestesia en el brazo derecho, dificultad para articular las palabras y babeo por la comisura labial derecha. Tiene antecedente de consumo intermitente de drogas IV desde hace ocho años. Signos vitales: T 39,5 °C, FC 124 lpm, FR 24 rpm y PA 118/76 mmHg. Al examen físico se evidencia borramiento del surco nasolabial derecho con sonrisa asimétrica. Puede elevar ambas cejas sin dificultad y el examen ocular bilateral es normal. Presenta pérdida de la sensibilidad en todo el miembro superior derecho y soplo a la auscultación cardíaca. El ECG muestra taquicardia sinusal.
+¿Cuál es la primera acción a realizar en este caso?
+#A. Realizar Gram y cultivo de líquido cefalorraquídeo.
+#B. Realizar RM cerebral simple y contrastada.
+#C. Realizar hemocultivos.
+#D. Trombólisis IV inmediata.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSskyLPLdkFTaY64qPKvwYiAX2NXT3cpjhRFiPavobLrq0
+
+#5. Hombre de 81 años quien asiste a consulta médica de control anual. Refiere solo dificultad ocasional para conciliar el sueño. Vive solo de manera independiente desde hace más de una década, realiza diariamente ejercicios de fuerza y caminatas, y se reúne frecuentemente con amigos para compartir juegos de mesa. Niega caídas, temor a caer o alteraciones de la marcha y el equilibrio. Es viudo y asiste acompañado de su hija, quien no refiere preocupaciones respecto a su salud. Tiene antecedentes de hipertensión y dislipidemia, en tratamiento con losartán y rosuvastatina. Al examen físico, los signos vitales y exploración son normales.
+¿Cuál de los siguientes instrumentos de tamización es el más apropiado para este paciente en este momento?
+#A. Montreal Cognitive Assessment (MoCA).
+#B. Geriatric Depression Scale (GDS).
+#C. Confusion Assessment Method (CAM).
+#D. Escala de Cornell.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRAE9T-lGKtTaJEEZbV1R5UAVN9SIhyV90YPrb1u2efkJc
+
+#1. Mujer de 31 años es trasladada a urgencias 30 minutos después de sufrir un accidente de tránsito de alta energía. A su ingreso presenta respiración irregular con episodios de apnea, PA 85/50 mmHg, FC 128 lpm y SatO₂ 86% al aire ambiente. Tiene abundante sangre en cavidad oral y fosas nasales. Al examen neurológico abre los ojos únicamente al dolor, emite sonidos incomprensibles y presenta flexión anormal ante estímulos dolorosos. Se decide realizar secuencia rápida de intubación. Su colega propone evitar succinilcolina por el antecedente de trauma reciente.
+¿Cuál de las siguientes afirmaciones es la más adecuada respecto al uso de succinilcolina en este momento?
+#A. Debe evitarse porque el trauma agudo produce inmediatamente regulación al alza de receptores nicotínicos y riesgo elevado de hiperpotasemia grave.
+#B. Debe evitarse porque el bloqueo neuromuscular elimina el movimiento de las cuerdas vocales y reduce la probabilidad de identificar la glotis en una vía aérea contaminada.
+#C. Puede utilizarse para secuencia rápida si no existen otras contraindicaciones, ya que el riesgo de hiperpotasemia asociado al trauma aumenta después de la fase aguda.
+#D. Debe reemplazarse siempre por rocuronio en pacientes con traumatismo craneoencefálico debido al riesgo de elevar la presión intracraneal
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQST0fG3d_TKSadGVI1Qz3MgAZUZ_WY3BebD2UbHhtOr1sM
+
+#2. Hombre de 45 años, sin antecedentes médicos relevantes, ingresa a urgencias por una fractura desplazada de radio distal. Se programa reducción cerrada bajo sedación y analgesia. Durante la preparación recibe 200 µg de fentanilo intravenoso administrados rápidamente. Segundos después presenta apnea, rigidez de la musculatura toracoabdominal y dificultad para la apertura mandibular. Se inicia ventilación con bolsa-válvula-mascarilla a dos operadores, encontrando resistencia marcada a la insuflación y escasa expansión torácica. La SatO₂ desciende progresivamente hasta 79%, pese a las maniobras de ventilación. El paciente conserva pulso central. Se administra naloxona intravenosa, sin conseguir una mejoría inmediata de las condiciones de ventilación.
+¿Cuál de las siguientes intervenciones es la más apropiada a continuación?
+#A. Repetir la administración de naloxona y continuar los intentos de ventilación facial.
+#B. Administrar propofol intravenoso para profundizar el plano anestésico y facilitar la ventilación.
+#C. Administrar succinilcolina y proceder al aseguramiento de la vía aérea mediante intubación orotraqueal.
+#D. Colocar un dispositivo supraglótico e iniciar ventilación con presión positiva.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRs31XEg1GnR7G9_x26HAc6ATkj8caaR1ZcuzQ66cNM8aE
+
+#3. Hombre de 57 años ingresa a urgencias por neumonía adquirida en la comunidad, con insuficiencia respiratoria hipoxémica aguda. A pesar del soporte respiratorio no invasivo, presenta deterioro progresivo del estado de conciencia y aumento del trabajo respiratorio, por lo que se decide realizar secuencia rápida de intubación. Previo a la inducción anestésica presenta PA 105/64 mmHg, FC 112 lpm y SatO₂ 90%. Inmediatamente después de administrar los medicamentos para la inducción, presenta PA 58/32 mmHg, FC 118 lpm y pulsos periféricos débiles, sin pérdida del pulso central. El equipo prepara una infusión continua de noradrenalina, que aún no está disponible.
+¿Cuál de las siguientes intervenciones es la más apropiada para el manejo inmediato del deterioro hemodinámico?
+#A. Administrar adrenalina intravenosa en bolos de 10–20 µg, titulados según la respuesta hemodinámica, mientras se inicia la infusión de noradrenalina.
+#B.  Administrar un bolo de cristaloides de 500 mL y reevaluar antes de iniciar vasopresores.
+#C. Administrar adrenalina intravenosa en bolo de 1 mg ante el riesgo inminente de paro cardíaco.
+#D. Iniciar una infusión continua de noradrenalina cuando esté disponible, sin administrar vasopresores en bolos.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQSIpwrrrT3QaO8MplyV75sAbBhUZEaFzOAEFJF-ILoDa0
+
+#4. Hombre de 34 años es trasladado a urgencias tras un accidente de motocicleta. Presenta trauma facial grave con fractura mandibular desplazada, múltiples laceraciones orales y abundante sangre en cavidad oral y fosas nasales. Al ingreso se encuentra somnoliento y responde únicamente a estímulos dolorosos. Presenta PA 92/58 mmHg, FC 126 lpm, FR 28 rpm y SatO₂ 78%. Se intenta ventilación con BVM con dos operadores, maniobras de apertura de la vía aérea y aspiración continua de sangre y secreciones. A pesar de estas medidas, no se obtiene expansión torácica efectiva y la SatO₂ permanece en 78% con tendencia al descenso. La apertura oral es limitada por la inestabilidad mandibular y la abundante hemorragia impide identificar adecuadamente las estructuras laríngeas.
+¿Cuál de las siguientes conductas es la más apropiada a continuación?
+#A. Realizar videolaringoscopia con aspiración continua e intentar intubación orotraqueal.
+#B. Colocar un dispositivo supraglótico como estrategia de rescate de oxigenación.
+#C. Realizar intubación orotraqueal con fibrobroncoscopio flexible.
+#D. Realizar cricotiroidotomía quirúrgica de emergencia.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRdlMi8--KwT7oefypF7PTGASZZLDyfnBKvEHnJC9EMNPc
+
+#5. Masculino de 61 años, sin antecedentes de interés, es sometido a microdiscectomía lumbar bajo anestesia general. Tras la inducción e intubación en decúbito supino con adecuada ventilación y oxigenación. Inmediatamente posterior a pronarlo, la SatO₂ disminuye progresivamente hasta 90%, aumenta la presión pico de la vía aérea y se observa una discreta disminución del EtCO₂. A la auscultación se encuentra murmullo vesicular conservado en el hemitórax derecho y marcadamente disminuido en el izquierdo.
+¿Cuál es la causa más probable de estos hallazgos?
+#A. Desplazamiento proximal del tubo endotraqueal con extubación parcial
+#B. Migración distal del tubo con intubación del bronquio principal derecho
+#C. Obstrucción parcial del tubo endotraqueal por acodamiento durante el posicionamiento
+#D. Broncoespasmo desencadenado durante el cambio a decúbito prono
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQacwhz8jvvS5oL4vumOVOOAc3V5rNK0WTDqWd-zI5w8ag
+
+#1. Masculino de 65 años consulta por palpitaciones intensas, disnea y mareo de inicio súbito hace 1 hora. No tiene antecedentes descritos. Signos vitales: PA de 80/50 mmHg, FC de 175 lpm, FR de 24 rpm y SatO2 del 94%. El electrocardiograma evidencia fibrilación auricular con respuesta ventricular rápida. Se decide realizar cardioversión eléctrica inmediata. ¿Cuál de las siguientes consideraciones durante el procedimiento es correcta?
+#A. El desfibrilador debe configurarse en modo asincrónico.
+#B. La descarga debe sincronizarse con la onda T.
+#C. El desfibrilador debe sincronizarse con la onda R.
+#D. La descarga debe administrarse con energía monofásica.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQhZvISBhE6SbnZHA6ZdpaFAb4abSUJq9GgsZE9w5KyUSM
+
+#2. Masculino de 39 años consulta por disnea progresiva, fiebre y tos seca desde hace 18 días. Tiene antecedente de infección por VIH sin adherencia a terapia antirretroviral. Signos vitales: PA de 112/70 mmHg, FC de 108 lpm, FR de 28 rpm y SatO2 del 88% con oxigeno ambiente. Paraclínicos: leucocitos de 5.200/µL, LDH de 480 U/L y recuento de CD4 de 65 células/µL. La radiografía de tórax evidencia infiltrados intersticiales bilaterales y la gasometría arterial, realizada al aire ambiente, muestra una PaO₂ de 62 mmHg. ¿Cuál es el manejo terapéutico adecuado?
+#A. Trimetroprim/sulfametoxazol + prednisona por 21 días.
+#B. Trimetroprim/sulfametoxazol por 21 días en monoterapia.
+#C. Ceftriaxona + azitromicina.
+#D.  Anfotericina B liposomal.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTQz4d7c5HsSIhOxgctlU2GAdWxtB7h_6cCCJA94busVA4
+
+#3. Masculino de 45 años es llevado a urgencias por cuadro de tres días dados por polidipsia, confusión, vómitos y episodios de disminución del estado de alerta. Tiene antecedente de TEC hace un mes y recibe manejo con ácido valproico. Sus signos vitales son normales. Al examen físico se evidencian mucosas secas y signos de deshidratación. Paraclínicos: sodio sérico de 118 mEq/L, osmolaridad plasmática de 268 mOsm/kg, osmolaridad urinaria de 480 mOsm/kg, sodio urinario de 112 mEq/L, hematocrito del 54% y creatinina normal. Se administran 100 mL de solución salina hipertónica al 3%, con mejoría clínica. Durante la hospitalización presenta una diuresis de 4.200 mL en 24 horas y permanece hemodinámicamente estable. ¿Cuál es el diagnóstico más probable?
+#A. Síndrome de secreción inadecuada de ADH
+#B. Diabetes insípida central
+#C. Síndrome cerebral perdedor de sal
+#D. Hiponatremia hipovolémica de causa extrarrenal
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS2I3UIpt1HQIS330CbwYhTAcUh5K3KXdpLjp1ecCQ1Z04
+
+#4. Mujer de 30 años, en tratamiento de su primer episodio depresivo con escitalopram 10 mg en la mañana y quetiapina 25 mg en la noche, lleva 8 semanas de tratamiento. Asiste a consulta de control expresando que se dio cuenta que está en embarazo, aporta ecografía y se calcula que hoy tiene 5+2 semanas de edad gestacional. Al inicio del tratamiento se aplicó la escala PHQ-9 con un puntaje de 18 puntos, se aplica nuevamente en la consulta y el resultado es de 10 puntos ¿Cuál de las siguientes es la conducta más adecuada con la paciente?
+#A. Suspender escitalopram por riesgo de teratogenicidad
+#B. Suspender quetiapina por riesgo de teratogenicidad
+#C. Continuar igual y control en 6 meses
+#D. Aumentar escitalopram a 20 mg
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR8xpm0lEoPRJxe9ndhZCI2AbcrIvmZLNCB_VJZUOK4J04
+
+#5. Niña de tres años, es traída a consulta por su madre, quien refiere que  desde pequeña es excesivamente inquieta, cambia rápidamente de un juego a otro y le cuesta mantener la atención. Presenta rabietas frecuentes cuando se le imponen límites. En el preescolar tiene problemas para esperar turnos, seguir indicaciones y participar de manera organizada en actividades grupales. Su desarrollo ha sido normal; mantiene buen contacto visual, interactúa adecuadamente con otros niños. El examen neurológico es normal. El entorno familiar se caracteriza por estrés, gritos frecuentes y horarios poco estructurados.
+Cuál de las siguientes sería la conducta más adecuada?
+#A. Aplicar M-CHAT-R/F y remitir a valoración especializada si el tamizaje resulta positivo.
+#B. Considerar TDAH tipo combinado como diagnóstico definitivo y derivar al paciente a psiquiatría infantil para iniciar estimulante lo antes posible.
+#C. Indicar manejo farmacológico de primera línea para trastorno bipolar de inicio en la infancia.
+#D. Solicitar una valoración completa del neurodesarrollo, indagar por conducta en otros contextos y orientación psicoeducativa con énfasis en pautas de crianza.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRScWdK6D_aRbm-shMBF7F7AZl0lBoAvWeMN6_SYjca5FA
+
+#1. Hombre de 50 años que acude a consulta de seguimiento por cifras elevadas de presión arterial (PA). Durante los últimos 3 meses ha registrado valores de PA en consulta entre 144/86 y 156/94 mmHg. Se realizó un monitoreo ambulatorio de la presión arterial (MAPA) de 24 horas, con el 85% de las mediciones válidas y una PA promedio de 120/74 mmHg. Esta mañana, antes de acudir a consulta, registró una PA domiciliaria de 122/78 mmHg. No tiene antecedentes personales de interés y siempre ha gozado de buena salud. En la consulta actual presenta PA de 148/91 mmHg, sin hallazgos relevantes al examen físico. El hemograma y el perfil metabólico básico no muestran alteraciones. EKG: ritmo sinusal, FC 90 lpm.
+¿Cuál de las siguientes conductas terapéuticas es la más apropiada en este paciente?
+#A. Carvedilol + clonidina.
+#B. Telmisartán + amlodipino.
+#C. Enalapril.
+#D. Indicar modificaciones en el estilo de vida sin tratamiento farmacológico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRlSHEJ-ursSZsqBOK3qCm0AWeFTwWBXln9cJLlzcZNHH0
+
+#2. Hombre de 72 años, consulta de seguimiento dos meses después de presentar un infarto agudo de miocardio sin elevación del ST, tratado mediante angioplastia coronaria con implante de un stent medicado, sin complicaciones. Completó satisfactoriamente la rehabilitación cardíaca, ha retomado su nivel habitual de actividad física y permanece asintomático. Tiene antecedentes de hipertensión y diabete tipo 2, en tratamiento con ASA, clopidogrel, empaglifozina, tirzepatide, losartán, rosuvastatina de alta intensidad. Signos vitales estables y exploración física sin alteraciones. Perfil lipídico: LDL-c 51, HDL-c 44, Colesterol no HDL 78,  y triglicéridos 198.
+¿Cuál de los siguientes fármacos está indicado según la ACC/AHA para reducir el riesgo de nuevos eventos cardiovasculares en este paciente?
+#A. Ezetimiba.
+#B. Icosapento de etilo.
+#C. Niacina.
+#D. Fenofibrato.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS6OY2zoaZXSIQHU1GcXpOUAR-O6WSsm3tBFhyOr2yshBg
+
+#3. Mujer de 58 años, consulta al programa de control tras ser diagnosticada recientemente con diabetes tipo 2. Tiene antecedentes de obesidad y se tiene previsto iniciar tratamiento con tirzepatida. Examen físico: PA de 124/78 mmHg, FC de 76 lpm, IMC de 34 kg/m² y perímetro abdominal de 105 cm, con abundante panículo adiposo abdominal. De resto, examen físico sin alteraciones. Labs: Hb 13,8 g/dL, leucocitos 7.200/mm³, plaquetas 258.000/mm³, Cr 0,9 mg/dL, glucemia en ayunas 168 mg/dL, HbA1c 8,6%, Na 139 mEq/L, K 4,2 mEq/L, AST 24 U/L y ALT 28 U/L.
+¿Cuál de las siguientes pruebas de tamización está indicada en esta paciente?
+#A. Ecografía hepática.
+#B. Uroanálisis.
+#C. Índice FIB-4.
+#D. EKG.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQEC8fEgJB8Ta8Mkgy90filAWuRQulhriloc_GgprrpNnw
+
+#4. Hombre de 62 años con diagnóstico de glaucoma primario de ángulo abierto, en tratamiento con latanoprost al 0,005% (una gota en ambos ojos cada noche) desde hace 18 meses. Durante el control oftalmológico refiere sensación de cuerpo extraño, ojo rojo, crecimiento y aumento de la pigmentación de las pestañas. Al examen oftalmológico presenta agudeza visual de 20/25 en ambos ojos, iris de color oscuro, tinción punteada difusa con fluoresceína, aumento de la longitud y el grosor de las pestañas y presión intraocular de 14 mmHg en ambos ojos.
+¿Cuál de los siguientes efectos adversos se relaciona con el uso crónico de latanoprost?
+#A. Hipopigmentación del iris, madarosis y disminución de la grasa periorbitaria.
+#B. Despigmentación de las pestañas, retracción palpebral y aumento de la grasa orbitaria.
+#C. Midriasis permanente, ptosis palpebral y atrofia del músculo elevador del párpado.
+#D. Hiperpigmentación del iris, hipertricosis de las pestañas y profundización del surco palpebral superior.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQLu5LozGk0TYmbdIl8SuolAe9aNABpEuUq1L_Qlwch_sE
+
+#5. Mujer de 76 años consulta a urgencias por desorientación de inicio reciente. Tiene antecedente de caída desde su propia altura con traumatismo craneoencefálico leve hace cinco días. Se realiza TC de cráneo, que evidencia calcificaciones en el tálamo, la glándula pineal, los plexos coroideos y la hoz del cerebro.
+¿Cuál de las siguientes localizaciones corresponde a una calcificación intracraneal anormal?
+#A. Glándula pineal.
+#B. Tálamo.
+#C. Plexos coroideos.
+#D. Hoz del cerebro.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ_A3b5HkrTRLGmf9Z2sbDoAQWm_6HPLbjI7ytIyT9d4Wg
+
 #1. Hombre de 47 años consulta por vértigo, refiere episodios recurrentes/intermitentes desde hace aproximadamente seis meses aproximadamente, indica se acompaña de cefalea, náuseas, vómitos y oscilopsia. Sin antecedentes de importancia. Consulta por nuevo episodio, al reinterrogar no indica desencadenantes o atenuantes del cuadro. Los signos vitales se encuentran dentro de rangos normales. Al examen físico, no hay evidencia de nistagmo ni signos de focalización aguda.
 ¿Cuál es el diagnóstico más probable?
 #A. Síndrome vestibular agudo
