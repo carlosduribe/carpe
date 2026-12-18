@@ -1,3 +1,175 @@
+#1. Julián, 11 meses, es llevado por su madre a urgencias porque hace seis horas notó eritema y edema del escroto izquierdo. En el siguiente cambio de pañal observó que el lado derecho también estaba edematizado. Julián llora cuando lo limpian, pero luego vuelve a jugar. No ha tenido fiebre ni vómito. A la inspección, el edema predomina en el hemiescroto izquierdo, el eritema alcanza el periné y la palpación produce molestia leve, difícil de localizar. La ecografía Doppler muestra hiperemia de la pared escrotal, un pequeño hidrocele izquierdo y flujo arterial intratesticular conservado en ambos lados.
+#A. Epididimitis aguda izquierda
+#B. Edema escrotal agudo idiopático
+#C. Torsión del apéndice testicular izquierdo
+#D. Torsión testicular izquierda incompleta
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQN7gl3be9ZSrQ7V1ugv7QYASLUn8lD6sbCktohL22lelM
+
+#2. Amalia, 22 meses, la lleva a urgencias en la noche por fiebre de 38,2°C y cinco deposiciones líquidas desde la mañana, la última con moco y sangre. Su hermano mayor también tiene diarrea. La madre cuenta que, en tres ocasiones, Amalia dejó de jugar, se puso pálida y lloró intensamente durante dos o tres minutos. Solo uno de los episodios coincidió con una deposición. Entre ellos volvía a jugar. Al examen está alerta, bien perfundida y tolera la palpación abdominal, sin defensa ni masas. La radiografía muestra gas hasta el recto, sin signos de obstrucción ni neumoperitoneo. La ecografía estará disponible a la mañana siguiente. ¿Cuál es la conducta más adecuada en este momento?
+#A. Solicitar estudio microbiológico de las heces e iniciar rehidratación oral bajo observación.
+#B. Mantener en ayuno con líquidos intravenosos y realizar la ecografía al iniciar el turno de la mañana.
+#C. Solicitar tomografía abdominal con contraste en la sede para definir la necesidad de traslado.
+#D. Mantener en ayuno, obtener acceso venoso y coordinar traslado urgente a un centro con ecografía y capacidad de reducción por enema.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRB7DgOcYDmQ4yQ9gqPQMe9AZwTYZP-mFrmwJnW7HllAek
+
+#3. Los padres de Inés, de 24 días, la llevan a control porque lo observan aún con ictericia escleral, aunque ha mejorado la ictericia cutánea con respecto a la semana pasada. Nació a las 39 semanas, recibe lactancia materna exclusiva y ha ganado 29 g al día desde que recuperó el peso de nacimiento. Hace cuatro deposiciones diarias, de color amarillo mostaza. Está alerta, succiona bien y tiene ictericia escleral leve, sin hepatomegalia. A los 5 días de vida tenía bilirrubina total de 15,2 mg/dL y directa de 0,6 mg/dL. En el control de hoy, la bilirrubina total es de 8,4 mg/dL y la directa de 1,3 mg/dL.
+¿Cuál es la conducta más adecuada en este momento?
+#A. Continuar la lactancia y repetir las bilirrubinas fraccionadas en una semana para confirmar la tendencia.
+#B. Contactar de forma urgente a gastroenterología pediátrica para coordinar el estudio de colestasis.
+#C. Solicitar ecografía hepatobiliar y decidir la remisión según la apariencia de la vesícula y la vía biliar.
+#D. Vigilar el color de las deposiciones y continuar los controles habituales mientras conserven pigmento.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRBHBG3kv7fRZSHh2W2XyiJAcJ7EaoHbD67T2mVT7sqAKg
+
+#4. Nicolás, 10 años, lo llevan a urgencias porque recibió un trauma contuso por un rodillazo cerca del ojo izquierdo durante un partido de fútbol. No perdió el conocimiento y recuerda la jugada. Ha vomitado dos veces y refiere cefalea leve. Nicolás niega visión doble. Al examen físico: alerta, con edema leve del párpado inferior izquierdo y agudeza visual conservada; sigue el dedo del examinador en todas las direcciones, aunque refiere dolor detrás del ojo izquierdo al mirar hacia arriba. El examen neurológico general es normal. Además de evaluar el riesgo de lesión intracraneal, ¿qué lesión debe descartarse y cuál es el estudio inicial más adecuado?
+#A. Fractura del piso orbitario con atrapamiento. Solicitar TAC de órbitas sin contraste y descartar atrapamiento si el informe describe un trazo sin desplazamiento.
+#B. Paresia traumática del cuarto par craneal. Priorizar resonancia cerebral y orbitaria para estudiar el trayecto del nervio.
+#C. Fractura del piso orbitario con posible atrapamiento de tejidos blandos. Solicitar TAC de órbitas sin contraste con cortes finos
+#D. Contusión del recto inferior con edema muscular. Indicar analgesia y solicitar imagen orbitaria si la diplopía persiste en el control de las 24 horas.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRoJMJqHGaKQoctKPbFqz8ZAeL9kOTonqz1H56lKLRwFGo
+
+#5.  Simón, 4 años, es llevado a urgencias tres horas después de encontrarlo masticando un artefacto pirotécnico que la familia conoce como “tote”. Le retiró algunos restos de la boca, pero desconoce cuánto alcanzó a ingerir. Poco después presentó dolor abdominal y dos episodios de vómito. Al llegar está despierto, conversa y dice que ya se siente bien. Los signos vitales son normales. El abdomen es blando, sin dolor a la palpación, y no se observan quemaduras en la boca. ¿Cuál es la conducta más adecuada al ingreso?
+#A. Valorar de inmediato y considerar el egreso si las transaminasas y el tiempo de protrombina iniciales son normales.
+#B. Clasificar como triage I e ingresar directamente a cuidado intensivo por el antecedente de ingestión, aun con estabilidad clínica.
+#C. Valorar de inmediato, clasificar el triage según el estado clínico e iniciar vigilancia hospitalaria con controles seriados.
+#D. Mantener en observación hasta identificar la composición del artefacto y solicitar estudios hepáticos si se confirma la exposición.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRSdG9sjigVS4x9grtrEf0_Addscvze3pRRLRHcd0A_JSM
+
+#1. Masculino de 63 años, quien presenta historial de cuadro clínico de varios meses de evolución consistente en episodios de dolor torácico desencadenados por esfuerzos físicos intensos, que ceden rápidamente con el reposo, sin otros síntomas asociados. Se le indicó una angio-TC coronaria, la cual reporta estenosis del 75% en el segmento distal de la arteria coronaria derecha, sin otras lesiones obstructivas significativas, con FEVI del 59%. Tiene antecedentes de dislipidemia, disfunción eréctil y osteoartrosis de rodilla. En tratamiento habitual con sildenafil y rosuvastatina. Al examen físico: PA 128/74 mmHg, FC 51 lpm y auscultación cardiopulmonar normal.
+¿Cuál de los siguientes esquemas farmacológicos es el más apropiado para iniciar en este paciente?
+#A. ASA y verapamilo.
+#B. ASA y mononitrato de isosorbida.
+#C. ASA y amlodipino.
+#D. ASA y metoprolol succinato.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ2zvJW7t7ARog5i3KFR7mfAZuHgtzc5GSDiAREs757LGo
+
+#2. Masculino de 68 años con antecedente de EPOC, en su quinto día de hospitalización por exacerbación caracterizada por incremento de la disnea y la tos. Recibió tratamiento con corticoide sistémico, antibiótico y nebulizaciones con SABA + SAMA. Durante los últimos 12 meses presentó otra exacerbación que requirió manejo ambulatorio con corticoide sistémico y antibiótico. Ante la evolución clínica favorable, se reinició su esquema habitual de mantenimiento con LABA + LAMA. Última espirometría con VEF1 del 56%. Ha completado cinco días de tratamiento con corticoide sistémico. Signos vitales normales. A la exploración física se evidencian sibilancias bilaterales difusas. Labs: Hb 14,2 g/dL, leucocitos 7800/µL, eosinófilos 5%, PLT 248 000/µL.
+¿Cuál es la conducta terapéutica más apropiada en este momento?
+#A. Adicionar roflumilast.
+#B. Iniciar azitromicina oral.
+#C. Añadir corticoide inhalado (ICS).
+#D. Continuar el esquema terapéutico actual.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRJi_Jk5-5NQaEDBo3iZCoiAYJ-IHT24jzX51Dh-cICGrM
+
+#3. Masculino de 39 años, es traído al servicio de urgencias tas presentar un primer episodio convulsivo, precedido por historial de varios días de cefalea, fiebre y alteración progresiva del estado mental. Tiene antecedente de infección por VIH, sin tratamiento antirretroviral. SV: PA 118/76 mmHg, FC 94 lpm, FR 20 rpm y T 38,4 °C. Se encuentra somnoliento con hemiparesia derecha. Último recuento de CD4 de 64 células/µL y carga viral de 4. 500 copias/mL. La RM cerebral contrastada evidencia múltiples lesiones con realce en anillo.
+¿Cuál es la causa más probable del cuadro clínico de este paciente?
+#A. M. tuberculosis.
+#B. T. gondii.
+#C. C. neoformans.
+#D. Linfoma primario del sistema nervioso central.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQR5wXTENNgoR55XfkQ_EBdMAb7LtgetsWznA41RA4AbNvU
+
+#4. Masculino de 61 años con antecedente de cirrosis de etiología alcohólica, hospitalizado hace dos días por hemorragia digestiva alta de origen variceal, por la cual recibió manejo con antibiótico y fármaco vasoactivo. La endoscopia digestiva alta evidenció una várice esofágica de gran tamaño con sangrado activo, lográndose la hemostasia mediante ligadura endoscópica. Se trata de su primer episodio y no ha presentado resangrado durante la hospitalización. Actualmente se encuentra hemodinámicamente estable y sin alteraciones al examen físico. Tiene un puntaje Child-Pugh de 5 (clase A) y se encuentra programado para una nueva sesión de ligadura endoscópica en quince días.
+¿Cuál es el tratamiento adicional más apropiado en este paciente?
+#A. Derivación portosistémica intrahepática transyugular (TIPS).
+#B. Remitir para esplenectomía.
+#C. Iniciar carvedilol.
+#D. No requiere tratamiento adicional.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ_-3WisknVT7iyFvqYtn7fAXR2p6GHLuYMgKBAjYn5CqU
+
+#5. Mujer de 56 años, sin antecedentes personales de interés, quien acude a consulta particular para un chequeo por recomendación de su esposa. Niega consumo de alcohol y tiene antecedente de tabaquismo con IPA de 20 paq/año, el cual suspendió hace diez años. Realiza pequeños recorridos trotando en zona dos durante 30 minutos, tres veces por semana. Padre con antecedente de IAM a los 65 años. Al examen físico, PA 122/74 mmHg, sin hallazgos relevantes a la exploración. Labs: CT 156 mg/dL, LDL 92 mg/dL, HDL 36 mg/dL, TG 102 mg/dL y HbA1c 5,5%.
+¿Cuál de las siguientes conductas considera más apropiada durante esta consulta?
+#A. Solicitar pletismografía de miembros inferiores.
+#B. Iniciar estatinas de moderada intensidad y perfil lipídico de control en seis semanas.
+#C. Calcular el riesgo cardiovascular mediante PREVENT.
+#D. Iniciar ASA a dosis bajas como prevención primaria.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSBmU06IwYaTbuvpOlb0dZRAQm1w-KkN6dLIy1rBuA3RW4?width=2474&height=1600
+
+#1. Masculino de 58 años, hospitalizado por bacteriemia persistente por Staphylococcus aureus, con hemocultivos positivos después de cinco días de tratamiento con oxacilina. El antibiograma reporta resistencia a oxacilina (CIM ≥4 µg/mL), tamizaje de cefoxitina positivo, resistencia a eritromicina y sensibilidad a clindamicina con prueba D positiva.
+¿Cuál de los siguientes antibióticos constituye una alternativa terapéutica con actividad frente al mecanismo de resistencia identificado?
+#A. Cefazolina
+#B. Ceftriaxona
+#C. Clindamicina
+#D. Ceftarolina
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQj60PIKlQISZTRC-trWZIqAUiPTS4O3jY6hKbtIWcBb-A
+
+#2. Masculino de 64 años se encuentra hospitalizado por NAC con criterios de gravedad. Al momento de la valoración presenta fiebre, tos productiva y disnea. Se realiza una radiografía de tórax con evidencia de consolidaciones multilobares bilaterales. El cultivo de secreción bronquial identifica un Staphylococcus aureus resistente a meticilina (SARM) con sensibilidad a vancomicina, linezolid y daptomicina. Se inicia manejo con vancomicina, sin embargo, desarrolla una reacción anafiláctica que contraindica su administración. ¿Cuál es una alternativa terapéutica apropiada?
+#A. Ceftriaxona.
+#B. Daptomicina.
+#C. Linezolid.
+#D. Oxacilina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSqLjYcYXUmRZxquFTca5HIAcuvteMSEEIC_aAlrkoCHGs
+
+#3. Masculino de 68 años, con antecedente de insuficiencia cardiaca con FEVI del 30%, en manejo médico óptimo, consulta por fatiga progresiva y disnea de pequeños esfuerzos, clase funcional NYHA III. Se encuentra hemodinámicamente estable, sin signos de congestión o sangrado activo. Dentro de los paraclínicos destaca: Hb 10,2 g/dL, VCM 76 fL, ferritina 65 ng/mL, saturación de transferrina del 14% y creatinina 1,0 mg/dL. ¿Cuál es el manejo adecuado para este paciente?
+#A. Iniciar sulfato ferroso por vía oral durante tres meses.
+#B. Administrar carboximaltosa férrica intravenosa.
+#C. Iniciar eritropoyetina subcutánea para aumentar la hemoglobina.
+#D. Transfundir dos unidades de concentrado eritrocitario para alcanzar una Hb mayor de 12 g/dL.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSOS8ld778ZR5IWjpkSeAyXAXe66CHyq2P0LZcp7WZt_ZI
+
+#4. Masculino de 65 años, hospitalizado en UCI por pancreatitis aguda grave, es portador de un catéter venoso central no tunelizado en vena yugular interna derecha hace 12 días. Durante su evolución presenta eritema, dolor y secreción purulenta en el sitio de inserción del dispositivo. Se encuentra hemodinámicamente estable y afebril. Se toman hemocultivos pareados, con retrocultivo positivo para Staphylococcus aureus sensible a meticilina (MSSA) y dos hemocultivos periféricos negativos. El paciente continúa requiriendo acceso venoso central para su tratamiento. ¿Cuál es la conducta más apropiada?
+#A. Mantener el catéter e iniciar vancomicina intravenosa durante 14 días.
+#B. Retirar el catéter e insertar uno nuevo en otro sitio anatómico e iniciar oxacilina intravenosa.
+#C. Conservar el catéter y realizar únicamente curaciones locales.
+#D. Retirar el catéter e insertar uno nuevo en otro sitio anatómico, sin necesidad de manejo antibiótico.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSS2QMjfY6bT5x5NynYUcESAf0UhzAoiuw_JHclEwrJq_A
+
+#5. Masculino de 72 años, quien acude a consulta de control. Tiene antecedente de DT2 diagnosticada hace ocho años, con complicaciones microvasculares (neuropatía y enfermedad renal diabética), e hipertensión. No ha tenido episodios de hipoglucemia. Actualmente recibe insulina glargina, metformina, empagliflozina, losartán, amlodipino y atorvastatina. Labs: TFGe 52 mL/min/1,73 m² y HbA1c 7,5 %. Trae registros de glucometrías preprandiales entre 95 y 124 mg/dL y posprandiales entre 142 y 168 mg/dL.
+¿Cuál de las siguientes conductas terapéuticas es la más apropiada?
+#A. Suspender la metformina e iniciar linagliptina
+#B. Continuar el tratamiento antidiabético actual
+#C. Aumentar la dosis de insulina basal
+#D. Añadir insulina prandial al esquema actual
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQWSgS_muWUTKvAEwRYY6ruAWkNFXKrO8GbpZelIjz0x_s
+
+#1. Femenina de 40 años consulta por un episodio único de sangrado rectal indoloro durante la defecación. Refiere deposiciones cada 2-3 días, de consistencia dura y superficie grumosa. Durante la última deposición observó sangre roja brillante en el agua del inodoro y en el papel higiénico, así como estrías de sangre sobre la superficie de las heces. Niega dolor abdominal o diarrea. Tiene antecedente familiar de cáncer de colon en su padre, diagnosticado a los 49 años. Colonoscopia de tamización realizada hace un año evidenció diverticulosis del colon descendente. La inspección de la región perianal revela pliegues cutáneos, sin presencia de hemorroides externas. Tacto rectal normal. Labs: Hto 40 %, leucocitos 6800/mm³ y plaquetas 256 000/mm³.
+¿Cuál es el origen más probable del sangrado en esta paciente?
+#A. Sangrado diverticular
+#B. Hemorroides internas
+#C. Cáncer de recto
+#D. Angioectasia colónica
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQtdiWZk3WpQJnk-LbM1jKYAbCQWlbquUYjdP-8asvrN4Q
+
+#2. Masculino de 58 años consulta por un nódulo tiroideo identificado incidentalmente en una ecografía Doppler carotídea realizada durante el estudio de un ataque isquémico transitorio. Niega síntomas asociados y antecedentes personales o familiares de interés. Tiene antecedente de hipertensión en tratamiento con telmisartán/amlodipino. Al examen físico no se evidencian nódulos tiroideos palpables. Labs: TSH 3,8 mUI/L. Ecografía tiroidea: nódulo anecoico de 6 mm en el lóbulo derecho, de bordes regulares, sin calcificaciones ni otras características ecográficas de riesgo.
+¿Cuál es la conducta más apropiada en este paciente?
+#A. Gammagrafía tiroidea
+#B. Repetir la ecografía en un año
+#C. Punción con aguja fina del nodulo
+#D. No realizar estudios adicionales
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRgsUTAp3SZR4NvTTaXuSTNAXv6x2RKymULKye_SFNF6R4
+
+#3. Femenina de 62 años consulta a urgencias por melenas de un día de evolución. Tiene antecedente de cirrosis secundaria a infección crónica por virus hepatitis C, con ascitis controlada con furosemida 40 mg/día y espironolactona 100 mg/día. Hace seis meses se le realizó una endoscopia digestiva alta de tamización que evidenció várices esofágicas pequeñas, por lo que se inició carvedilol 6,25 mg cada 12 horas, posteriormente suspendido por intolerancia. Signos vitales estables. A la exploración se evidencian arañas vasculares y edema + en miembros inferiores, sin dolor a la palpación abdominal ni ascitis clínicamente evidente. Labs: Hb 7.4, PLT 92 000 e INR de 1.4.
+¿Cuál es el manejo inicial más apropiado en esta paciente?
+#A. Vasoactivo, IBP y transfundir 1 U de GRE
+#B. Vasoactivo, IBP y antibiótico
+#C. Vasoactivo, IBP y plasma fresco congelado
+#D. Vasoactivo, IBP y transfundir plaquetas
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTSyt4PIj8nRp-ARAKQhCCrARcIhVB_IXcX5K6YW4uf1lU
+
+#4. Mujer de 35 años consulta por ojo rojo y sensación de cuerpo extraño en el ojo derecho de cuatro meses de evolución. Refiere crecimiento progresivo de una lesión blanquecina, gelatinosa y elevada en la conjuntiva bulbar nasal, con extensión hacia el limbo corneoescleral. Al examen oftalmológico se evidencia una lesión papiliforme con vasos nutricios y queratinización focal. Adicionalmente, refiere pérdida de peso reciente.
+¿Cuál de los siguientes estudios solicitaría para evaluar una posible condición subyacente asociada a esta lesión?
+#A. PCR para VHS en raspado corneal
+#B. ELISA de 4.ª generación para VIH
+#C. PCR para VPH en tejido conjuntival
+#D. Anticuerpos IgM contra el antígeno de la cápside viral del virus Epstein-Barr
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTY02ziKGKcRqUDlrGCsQiIAdRp13N69bfVJ-dBRx6sC14
+
+#5. En un estudio farmacoeconómico sobre quimioterapia en pacientes mayores de 65 años con cáncer de colon en estadio III, los resultados indicaron que el coste incremental de una pauta quimioterápica con FOLFOX frente a una pauta con 5-fluorouracilo fue de 188.218 dólares USA por año de vida ajustado por calidad. Indique el tipo de estudio farmacoeconómico realizado:
+#A. Minimización de costes.
+#B. Coste-utilidad.
+#C. Coste-beneficio.
+#D. Coste-efectividad.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRUAXqU9FWUTLf8sUYAiN-xAcygVG1aH-8MMAdBnPxNGJM
+
 #1. Tomás, 4 meses, se encuentra hospitalizado por desnutrición aguda severa, con puntaje Z de peso para la longitud de -3.5, sin edema. Recibe lactancia materna complementada con fórmula terapéutica F-75 mediante técnica de suplementación por succión, con acompañamiento diario por el equipo de nutrición. Al completar cinco días de tratamiento, ha recibido la totalidad del aporte nutricional prescrito, pero no presenta la ganancia ponderal esperada. Se encuentra alerta, con adecuada tolerancia enteral, sin alteraciones hidroelectrolíticas ni signos de infección activa. La madre manifiesta su deseo de continuar la lactancia materna. ¿Cuál es la conducta nutricional más adecuada en este momento?
 #A. Mantener la fórmula F-75 durante cinco días adicionales.
 #B. Iniciar transición progresiva a fórmula terapéutica F-100 y continuar la lactancia materna.
