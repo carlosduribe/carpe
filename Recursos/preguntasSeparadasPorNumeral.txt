@@ -1,3 +1,217 @@
+#1. Nicolás, 2 años y 12 kg, llega una hora después de que se le volteara una olla con agua caliente. Está alerta, bien perfundido y con signos vitales normales para la edad. En el tronco y los muslos tiene áreas rosadas, húmedas y con ampollas que ocupan el 22% de la superficie corporal según Lund y Browder. Otro 7% solo presenta eritema seco, sin ampollas. ¿Cuál es el esquema inicial de líquidos más apropiado?
+#A. Reanimar según 22% y añadir mantenimiento con glucosa.
+#B. Reanimar según 29% y añadir mantenimiento con glucosa.
+#C. Dar solo mantenimiento mientras la presión arterial sea normal.
+#D. Reanimar según 22%, sin líquidos de mantenimiento.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSnpmYoPNxqS5Eq-qe6R8iiAcTQqG1kUDtfvEkdwPf8zqU
+
+#2. Elisa, 9 años, tiene diagnóstico confirmado de meningitis por Neisseria meningitidis. Su hermano de 12 años vive con ella, no tiene síntomas y recibió una vacuna meningocócica hace seis meses. ¿Cuál es la conducta más apropiada para el hermano?
+#A. Observar porque ya fue vacunado.
+#B. Dar quimioprofilaxis cuanto antes.
+#C. Tomar un cultivo faríngeo y tratar si es positivo.
+#D. Aplicar un refuerzo como única medida.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRBvJ4mC6MhRoqtSBsotiPfAYfCPd7zu1rcVFS1MrtbP0k
+
+#3. Emilio, 8 años, consulta porque amaneció con edema bipalpebral. Su papá dice que desde ayer presenta oliguria y coluria. Tuvo fiebre y odinofagia hace 12 días, pero ya se le habían quitado. La presión arterial es de 132/86 mmHg, confirmada en una segunda toma. El uroanálisis muestra hematuria, proteinuria 1+ y cilindros hemáticos. El C3 está disminuido y el C4 es normal. ¿Cuál es el diagnóstico más probable?
+#A. Nefropatía por IgA.
+#B. Nefritis lúpica.
+#C. Glomerulonefritis posestreptocócica.
+#D. Glomerulopatía por C3.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRyKWVFNjHhSZIiejF794BwAbaVGRRkFERUIBMos-gJzEo
+
+#4. Martín nació a las 29 semanas y tiene 13 días de vida. Ayer aumentaron sus tomas por sonda. Hoy tiene el abdomen distendido y aparece sangre en una deposición. Está hemodinámicamente estable. La radiografía muestra pequeñas burbujas de gas en la pared intestinal, sin aire libre. ¿Cuál es el manejo inicial más apropiado?
+#A. Suspender las tomas, descomprimir e iniciar antibióticos IV.
+#B. Mantener las tomas y repetir la radiografía en seis horas.
+#C. Suspender las tomas y esperar el hemocultivo para tratar.
+#D. Indicar laparotomía inmediata por el gas en la pared.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTjSkyXxWtnSIirnv3sc9BuAajZIBzUfX28y0U7aFEV12c
+
+#5. Antonia, 5 años, residente en cabecera municipal, llevada a urgencias por petequias en las piernas y equimosis que aparecieron ayer. Hace dos semanas tuvo un resfriado. No tiene sangrado activo. Se le realizan paraclínicos: Plaquetas: 14.000; Hb y leucocitos normales; frotis sin blastos. ¿Cuál es la conducta inicial más apropiada?
+#A. Iniciar prednisona por el recuento de plaquetas.
+#B. Administrar inmunoglobulina intravenosa.
+#C. Transfundir plaquetas antes del egreso.
+#D. Seguimiento ambulatorio con signos de alarma.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRhRonbuH3gTLZrMtIM7e2nAUKiKXvJDunAE6rn4ierO7U
+
+#1.  Masculino de 48 años acude a consulta para el manejo de diabetes tipo 2 de reciente diagnóstico. Se encuentra asintomático y pregunta acerca de las modificaciones del estilo de vida para mejorar el control glucémico. Tiene antecedente de hipertensión y dislipidemia en tratamiento con hidroclorotiazida y atorvastatina. Examen físico:   signos vitales estables, IMC de 30 kg/m² y ningún otro hallazgo relevante a la exploración. H1bAc 7,2 %. Se inicia tratamiento con metformina y tirzepatida.
+¿Cuál de las siguientes intervenciones adicionales es la más adecuada?
+#A. Dieta cetogénica.
+#B. Entrenamiento de fuerza una vez por semana.
+#C. Ejercicio aeróbico de intensidad moderada durante 150 minutos/semana.
+#D. Ayuno intermitente.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQXT7vaAhk6RJMTE5qrybMHAbYqx0fHmMR97qolSsPIVWk
+
+#2. Masculino de 64 años acude al programa de control tras el diagnóstico reciente de diabetes tipo 2 por su médico de atención primaria. Tiene antecedentes de hipertensión e insuficiencia cardíaca con FEVI preservada. Recibe tratamiento con metformina, losartán, metoprolol succinato. Examen físico: signos vitales estables, IMC de 27 kg/m² y ningún otro hallazgo relevante. Labs: HbA1c de 7,2 % y TFG estimada de 70 mL/min/1,73 m².
+¿Cuál de los siguientes tratamientos debería añadirse al tratamiento actual de esta paciente?
+#A. Sitagliptina.
+#B. Empaglifozina.
+#C. Insulina glargina.
+#D. Pioglitazona.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSiOfrXWzgtQJvPraOttFRzAaSPH8bRBdT54m0otFDAOno?width=2474&height=1600
+
+#3. Masculino de 52 años acude al programa de control tras el diagnóstico de enfermedad coronaria crónica hace varios meses mediante angio-TC, solicitada por episodios de dolor torácico retroesternal opresivo desencadenado por el esfuerzo y que cedían con el reposo. Niega dolor torácico en reposo, ortopnea o edema de miembros inferiores. Tiene antecedentes de diabetes tipo 2 en tratamiento con metformina. Otros medicamentos: ASA, rosuvastatina alta intensidad, losartán y bisoprolol. Signos vitales estables, sin hallazgos a la exploración. Labs: HbA1c 6,4 %, LDL 49 mg/dL, TFG 85 mL/min. Actualmente se encuentra en programa de ejercicio físico adaptado a su condición clínica, con mejoría de los síntomas.
+¿Cuál de las siguientes es la conducta más apropiada?
+#A. Ezetemibe.
+#B. Mantener el tratamiento actual sin modificaciones.
+#C. Coronariografía.
+#D. Dapaglifozina.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRZygsPeQwtS4a-bzh33TdPAcQ3vy67vRNHL4MiVodpQJo?width=2474&height=1600
+
+#4. Femenina de 26 años, con antecedente de diabetes tipo 1, es llevada a urgencias por cuadro clínico de 2 días de evolución consistente en náuseas, vómitos, dolor abdominal difuso y taquipnea. Refiere suspensión de la insulinoterapia desde hace una semana por dificultades en la autorización por parte de su aseguradora. Signos vitales: FC 122 lpm, PA 98/60 mmHg, FR 32 rpm y temperatura de 36,7 °C. Al examen físico presenta mucosas secas y respiración de Kussmaul. Los paraclínicos reportan glucemia de 482 mg/dL, pH arterial de 7,15, HCO₃ de 11 mmol/L, anión gap aumentado, cetonuria positiva y potasio sérico de 3,1.
+¿Cuál es el manejo inicial adecuado para esta paciente?
+#A. Administrar bicarbonato intravenoso.
+#B. Iniciar insulina intravenosa en infusión continua.
+#C. Corregir el potasio sérico.
+#D. Administrar SSN al 0,9 % e iniciar insulina subcutánea.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQxl3xy0ZXmTb3xvrdv8gEbAYR2PrIb00nE2k7Oq_kooLI?width=2474&height=1600
+
+#5. Masculino de 67 años consulta con disnea progresiva de esfuerzo, ortopnea y edema de miembros inferiores de 3 semanas de evolución. Tiene antecedente de hipertensión y enfermedad coronaria. Sus signos vitales son normales. Al examen físico hay evidencia de ingurgitación yugular, crepitantes pulmonares bibasales y edema bilateral de miembros inferiores con fóvea. Se realiza un ecocardiograma que muestra dilatación ventricular izquierda con FEVI de 46%. Según la Sociedad Europea de Cardiología en su guía 2026. ¿Cómo se debe clasificar la insuficiencia cardiaca de este paciente?
+#A. Insuficiencia cardiaca con fracción de eyección reducida.
+#B. Insuficiencia cardiaca con fracción de eyección preservada.
+#C. Insuficiencia cardiaca con fracción de eyección levemente reducida.
+#D. Insuficiencia cardiaca con fracción de eyección mejorada.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQTqKfFiU0GTp4t7HBvvW-sAZP_lywfJbuMYiJi6DIQChM?width=1237&height=1600
+
+#1. Lactante de 7 meses, sin antecedentes patológicos y con PAI al día. Es llevado a consulta por su madre por presentar un cuadro de 10 días de evolución consistente en la aparición de placas rojas en las mejillas, codos y rodillas, que se intensifican después del baño o cuando llora. Refiere que hace una semana estuvo resfriado y le aplicó un ungüento comercial de eucalipto en el pecho y el cuello, tras lo cual las lesiones empeoraron. Presenta prurito intenso de predominio nocturno y rascado constante que dificulta el sueño. Al examen físico se evidencian placas eritematosas, secas y mal delimitadas, con excoriaciones y liquenificación leve en las regiones descritas. No presenta lesiones vesiculosas ni fiebre.
+¿Cuál es el diagnóstico más probable?
+#A. Dermatitis seborreica.
+#B. Dermatitis atópica.
+#C. Eczema herpético.
+#D. Dermatitis alérgica de contacto.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRGuymepMgwT5j4Xg2PsiF-Ae_bxP5w1W_kpNeejg19KUY
+
+#2. Niña de 5 años, sin comorbilidades, con esquema de vacunación completo para la edad, vive con sus padres y una tía gestante. Consulta por 4 días de fiebre alta que no cede con acetaminofén, tos seca, rinorrea y conjuntivitis con fotofobia. El día de hoy presenta un exantema maculopapular que inicia en la región retroauricular y en la línea de implantación del cabello, con posterior extensión cefalocaudal hacia el tronco y las extremidades, tornándose confluente en cara y cuello. La madre refiere haber observado el día anterior pequeñas lesiones blanquecinas en la mucosa yugal frente a los molares.
+¿Cuál es el diagnóstico y la conducta inmediata más adecuada?
+#A. Escarlatina: iniciar amoxicilina 50 mg/kg/día durante 10 días y aislamiento por gotas, sin necesidad de notificación urgente.
+#B. Rubéola: instaurar aislamiento por gotas, notificar y evitar el contacto con gestantes, sin indicación de vitamina A.
+#C. Roséola: manejo expectante, sin medidas de aislamiento específicas ni notificación obligatoria.
+#D. Sarampión: instaurar aislamiento por aerosoles, notificación inmediata, manejo sintomático y administración de vitamina A.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSKO3t10ZiKTqUxUH0BFg3aAYkG7-lOK4GbSzfkV2GJips
+
+#3. Adolescente de 16 años, previamente sana, acude a consulta tras recibir un diagnóstico de escoliosis durante una valoración escolar. Refiere menarquia a los 11 años. La revisión por sistemas y los antecedentes familiares no muestran hallazgos relevantes. Al examen físico presenta un estadio de maduración sexual Tanner 5 y ligera elevación del hombro derecho. En la prueba de flexión anterior de Adams se documenta un ángulo de rotación del tronco de 7° mediante escoliómetro. El resto del examen físico es normal. La radiografía anteroposterior de columna muestra un ángulo de Cobb de 15° y un estadio de Risser 5. La paciente manifiesta preocupación por el riesgo de progresión de la curvatura.
+¿Cuál es la recomendación más adecuada?
+#A. Indicar fisioterapia para disminuir el riesgo de progresión.
+#B. Recomendar evitar el uso de mochilas pesadas.
+#C. Tranquilizar a la paciente y explicarle que el riesgo de progresión es mínimo.
+#D. Indicar el uso de un corsé para prevenir la progresión.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQS9uXPYUDe3TLllZkwb-DZ_AVN2kTAxM3dvhaGLrXFvHYU
+
+#4. Niña de 4 años, previamente sana y sin antecedentes médicos de importancia, consulta por aparición súbita de petequias en miembros inferiores y equimosis en brazos en las últimas 24 horas. La madre refiere que hace 10 días presentó un cuadro viral autolimitado con rinorrea y tos seca. Al examen físico no se evidencian otros hallazgos patológicos. Paraclínicos: Hb 12,6 g/dL, leucocitos 7.400/mm³, plaquetas 14.000/mm³, extendido de sangre periférica con disminución del número de plaquetas, sin otras alteraciones morfológicas, función renal y pruebas de coagulación normales.
+¿Cuál es el diagnóstico más probable?
+#A. Síndrome urémico hemolítico.
+#B. Leucemia linfoblástica aguda.
+#C. Trombocitopenia inmune.
+#D. Vasculitis por IgA (púrpura de Schönlein-Henoch).
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRV405EuBG5T6ukv8oSzF3uAaIkU2Cg6hUN5g_J-nvETqY
+
+#5. Femenina de 58 años acude a consulta de seguimiento luego de que su médico de atención primaria detectara cifras tensionales elevadas (138/86 mmHg) hace cuatro semanas, por lo que indicó un MAPA que documentó una PA promedio de 24 horas de 128/79 mmHg. Tiene antecedente de tabaquismo activo con un IPA de 20 paquetes-año. Al examen físico: PA 136/84 mmHg, FC 76 lpm e IMC 28. Resto del examen físico sin alteraciones. Paraclínicos: colesterol total 190 mg/dL, LDL 120 mg/dL, HDL 45 mg/dL, triglicéridos 125 mg/dL, glucemia en ayunas 92 mg/dL y TFGe 90 mL/min/1,73 m². El riesgo cardiovascular estimado a 10 años mediante PREVENT-CVD es del 8,1 %.
+¿Cuál sería la conducta más adecuada según las recomendaciones vigentes de la AHA/ACC?
+#A. Reevaluar las cifras tensionales en tres meses.
+#B. Repetir el MAPA de 24 horas en seis meses.
+#C. Iniciar tratamiento con hidroclorotiazida.
+#D. Iniciar tratamiento combinado con losartán e hidroclorotiazida.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQSWKkok8-4WTrobX_HCs4LSAd_jNxUXH1sa8dJOxTwSUEE
+
+#1. Masculino de 68 años, consulta a urgencias por disnea y dolor torácico pleurítico de tres días de evolución. Tiene antecedentes de hipertensión y diabetes tipo 2, en tratamiento con telmisartán, amlodipino, rosuvastatina, metformina y empagliflozina. Signos vitales: T 36,8 °C, TA 105/62 mmHg, FC 112 lpm, FR 26 rpm y SatO₂ 93 % al aire ambiente. A la exploración física no se identifican hallazgos relevantes. La angio-TAC evidencia múltiples émbolos pulmonares segmentarios bilaterales y el ecocardiograma transtorácico muestra una relación VD/VI de 1,2. Paraclínicos: creatinina 0,8 mg/dL, BNP y troponina cardíaca de alta sensibilidad elevados. EKG: taquicardia sinusal.
+¿Cuál es el tratamiento inicial más apropiado?
+#A. Enoxaparina
+#B. Heparina no fraccionada IV
+#C. Dabigatrán
+#D. Rivaroxabán
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRz_Wjx3EvbRp9CXJfmemSNAVY0bhVR8IT_rHV5h2NOEn4
+
+#2. Femenina de 76 años, es traida a urgencias por cefalea de intensidad progresiva tras sufrir una caída desde su propia altura con golpe en la cabeza hace unas horas. Tiene antecedentes de hipertensión y fibrilación auricular, en tratamiento con losartán, carvedilol y apixabán, cuya última dosis fue administrada hace seis horas. Signos vitales estables. Al examen físico presenta edema y equimosis en la región temporal derecha y lentitud para responder preguntas, sin déficit neurológico focal. Labs: Hb 12.7 g/dL, leucocitos 6000, PLT 180.000/µL, TP 21 seg, INR 1,5. La TAC de cráneo evidencia un hematoma subdural agudo con desviación de la línea media. Se solicita valoración prioritaria por neurocirugía.
+¿Qué tratamiento adicional está indicado tras suspender el anticoagulante?
+#A. Idarucizumab.
+#B. Crioprecipitado.
+#C. Concentrado del complejo protrombínico de 4 factores (CCP-4F).
+#D. Ningún tratamiento adicional.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQZEH9pA4_lR6_FPBZ3ge4KAX_D4iOMl3rHZ_DjafSm2V8
+
+#3. Masculino de 67 años, quien desde hace varios días presenta fiebre no cuantificada, malestar general, cefalea y mialgias, con aparición reciente de dolor cutáneo urente y exantema progresivo en cara y tronco. Consulta a urgencias porque el prurito se ha tornado insoportable en las últimas 12 horas, además de notar hinchazón facial. Tiene antecedentes de hipertensión, diabetes tipo 2, hiperplasia prostática benigna y gota (diagnosticada hace 6 semanas), en tratamiento con losartán, metformina, tamsulosina y alopurinol. Signos vitales: T 39,1 °C, TA 115/68 mmHg y FC 108 lpm. Al examen físico presenta edema facial, eritema confluente en cara y cuello y pápulas morbiliformes en tórax, abdomen superior y región proximal de las extremidades, sin erosiones conjuntivales, orofaríngeas ni genitourinarias. Labs: Hb 12 g/dL, Leucocitos 19.200 (N 55 %, L 20 %, E 25 %), Cr 1.7,  ALT/AST : 125/112 U/L.
+¿Cuál es el diagnóstico más probable?
+#A. Síndrome de Stevens-Johnson.
+#B. Exantema medicamentoso.
+#C. Síndrome de hipersensibilidad inducida por fármacos.
+#D. Eritema multiforme mayor.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRZvM7NlpYuT7h1bJ6RPSiSAbWS2q6B5iBepz050mQdIwI
+
+#4. Masculino de 64 años, quien se encuentra hospitalizado desde hace 48 horas por insuficiencia cardíaca descompensada, con mejoría clínica tras terapia diurética. Tiene antecedentes de insuficiencia cardíaca con FEVI reducida, enfermedad coronaria e hipertensión, en tratamiento con sacubitrilo/valsartán, metoprolol, espironolactona, empagliflozina, ácido acetilsalicílico y atorvastatina. Signos vitales: PA 142/82 mmHg, FC 88 lpm y SatO₂ 95 % con oxígeno por cánula nasal a 2 L/min. Examen fisico: ingurgitación yugular, crépitos bibasales y edema bilateral de miembros inferiores con fóvea. Paraclínicos: Hb 10,2 g/dL, Hto 30,6 %, VCM 88 fL, leucocitos 7.800 con diferencial normal, PLT 265.000/µL y reticulocitos 1 %. Perfil ferrocinético: ferritina 320 ng/mL (VRL: 30–300 ng/mL), hierro sérico 22 µg/dL (VRL: 60–170 µg/dL), capacidad total de fijación del hierro (CTFH) 220 µg/dL (VRL: 250–450 µg/dL) y saturación de transferrina 10 % (VRL: 20–50 %). Extendido de sangre periférica normal.
+¿Cuál es la causa más probable de la anemia en este paciente?
+#A. Anemia ferropénica.
+#B. Síndrome mielodisplásico.
+#C. Anemia inflamatoria.
+#D. Anemia dilucional.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQl5CiBib0VS4DmhKSa3bWOAW44eNISdmAc2Ktll78xVgM
+
+#5. Femenina de 68 años consulta al servicio de urgencias por dolor torácico intenso, de carácter punzante y desgarrante, que irradia a la espalda, de dos horas de evolución. Tiene antecedentes de hipertensión, diabetes tipo 2 y tabaquismo, en tratamiento con telmisartán, amlodipino y metformina. Examen físico: PA 190/105 mmHg en el miembro superior izquierdo y 160/95 mmHg en el derecho, FC 108 lpm. Resto de signos vitales normales. Ruidos cardíacos rítmicos, taquicárdicos, sin soplos. El EKG evidencia taquicardia sinusal y la radiografía de tórax portátil muestra ensanchamiento mediastínico.
+¿Cuál sería la conducta inicial más adecuada mientras se confirma el diagnóstico?
+#A. Iniciar nitroprusiato IV
+#B. Iniciar esmolol IV
+#C. Coronariografía urgente
+#D. Realizar ecocardiograma transtorácico
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRIL4Hnz_75SqSRcLjTn9dZAWycl1oVBjEDdQ5s_noSqqw
+
+#1. Femenina de 43 años con antecedente de artritis reumatoide se encuentra en manejo con metotrexato e hidroxicloroquina. Debido a la persistencia de dolor articular, rigidez matutina prolongada y elevada actividad de la enfermedad, se plantea el inicio de tratamiento biológico con adalimumab. La paciente niega fiebre, tos, perdida de peso o sudoración nocturna. Niega otros antecedentes. ¿Cuál de los siguientes se encuentra indicado previo al inicio del tratamiento?
+#A. Radiografía de tórax, baciloscopia seriada de esputo y hemocultivos.
+#B. Prueba cutánea de tuberculina, radiografía de tórax, serologías para hepatitis B, C y VIH.
+#C. Anticuerpos IgG e IgM para citomegalovirus, toxoplasma y Epstein-Barr.
+#D. Radiografía de tórax, prueba de VIH y antígeno de superficie de hepatitis B.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQTVLXoxjm8kQ6_xmg9qVTBjAYk23uU5E_3LUK3j2PTDuc8
+
+#2. Masculino de 46 años consulta por cefalea persistente, alteración en la memoria y dificultad para concentrarse desde hace 2 meses. Tiene antecedente de infección por VIH en manejo antirretroviral, con un recuento de CD4 de 380 células/uL y carga viral indetectable. Al examen físico presenta desorientación temporal y marcha atáxica. Los estudios iniciales reportan VDRL sérico reactivo 1:64 y prueba treponémica positiva. Se realiza punción lumbar, con evidencia de pleocitosis de predominio linfocítico, hiperproteinorraquia y VDRL reactivo en líquido cefalorraquídeo. No tiene antecedentes de alergia a la penicilina. ¿Cuál es el manejo adecuado para este paciente?
+#A. Penicilina G benzatínica 2,4 millones de UI IM semanalmente durante 3 semanas.
+#B. Ceftriaxona 1 g IM cada 24 horas durante 3 días.
+#C. Penicilina G cristalina 4 millones de UI IV cada 4 horas durante 14 días.
+#D. Doxiciclina 100 mg VO cada 12 horas durante 28 días.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQStTqT0GdNnR5NvMp_owLY5AdUTPBcYTqkcDGY-wQelch4
+
+#3. Masculino de 62 años con antecedente de diabetes tipo 2 y enfermedad renal crónica estadio 3b, diagnosticado hace 7 semanas con tuberculosis pulmonar, actualmente en fase intensiva de tratamiento con isoniacida, rifampicina, pirazinamida y etambutol. Consulta por disminución progresiva e indolora de la agudeza visual bilateral y dificultad para diferenciar los colores rojo y verde durante las últimas 2 semanas. Al examen oftalmológico presenta disminución simétrica de la agudeza visual, escotomas centrales bilaterales y fondo de ojo sin alteraciones significativas. ¿Cuál de los siguientes debe suspenderse ante la sospecha de este efecto adverso?
+#A. Isoniacida.
+#B. Rifampicina.
+#C. Pirazinamida.
+#D. Etambutol.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQRRwEm0FBkGTqkifSBXNJ10AUPOwovdekJ99DHd6ATxMEo
+
+#4. Masculino de 72 años con antecedente de hipertensión y diabetes tipo 2, consulta para valoración de su riesgo cardiovascular. Durante la consulta, el médico considera iniciar un nuevo medicamento para la prevención de eventos cerebrovasculares. Al revisar la evidencia científica, encuentra un ensayo clínico aleatorizado en el que la incidencia de accidente cerebrovascular fue del 8 % en el grupo placebo y del 4 % en el grupo de intervención, después de 5 años de seguimiento. Los investigadores reportaron un número necesario a tratar (NNT) de 25. ¿Cuál es la interpretación correcta del número necesario a tratar en este estudio?
+#A. Por cada 25 pacientes que reciben el medicamento, se reduce en un 25 % el riesgo de presentar un accidente cerebrovascular.
+#B. Se deben tratar 25 pacientes durante 5 años para evitar todos los eventos cerebrovasculares en esta población.
+#C. Se deben tratar 25 pacientes durante 5 años para prevenir un accidente cerebrovascular adicional en comparación con el placebo.
+#D. Por cada 25 pacientes que reciben el medicamento, solamente uno presenta un accidente cerebrovascular durante el seguimiento.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQKY8h5cde_SbubHphNRyVRAW9k9QPabv-4igCy08Iyfp8
+
+#5. Femenina de 35 años consulta por fiebre, tos productiva, pérdida de peso y sudoración nocturna de 3 semanas de evolución. Ante la sospecha de tuberculosis pulmonar, el médico considera utilizar una nueva prueba de diagnóstico rápido. Al revisar la literatura, encuentra un estudio de validez diagnóstica en el que participaron 400 pacientes, de los cuales 200 tenían tuberculosis pulmonar confirmada mediante el método de referencia. Los investigadores reportaron que la nueva prueba presenta una sensibilidad del 90 % y una especificidad del 95 %. ¿Cuál es la interpretación correcta de la sensibilidad de esta prueba diagnóstica?
+#A. El 90 % de los pacientes con resultado positivo tiene tuberculosis pulmonar.
+#B. El 90 % de los pacientes que realmente tienen tuberculosis pulmonar presenta un resultado positivo
+#C. El 90 % de los pacientes que no tienen tuberculosis pulmonar presenta un resultado negativo.
+#D. El 90 % de los pacientes con resultado negativo no tiene tuberculosis pulmonar.
+#Respuesta correcta:
+#https://1drv.ms/i/c/2cc078be4a32d93b/IQQ4w0Fy_BTQRaTkjDLF5088ARdOhi7hjRQpysepMA_fFUg
+
 #1. Julián, 11 meses, es llevado por su madre a urgencias porque hace seis horas notó eritema y edema del escroto izquierdo. En el siguiente cambio de pañal observó que el lado derecho también estaba edematizado. Julián llora cuando lo limpian, pero luego vuelve a jugar. No ha tenido fiebre ni vómito. A la inspección, el edema predomina en el hemiescroto izquierdo, el eritema alcanza el periné y la palpación produce molestia leve, difícil de localizar. La ecografía Doppler muestra hiperemia de la pared escrotal, un pequeño hidrocele izquierdo y flujo arterial intratesticular conservado en ambos lados.
 #A. Epididimitis aguda izquierda
 #B. Edema escrotal agudo idiopático
